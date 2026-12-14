@@ -1,0 +1,19 @@
+---
+import Base from '../../layouts/Base.astro';
+import { allPapers, seriesList, firstYear, MATERIALS } from '../../lib/data';
+import { S, hasNonCalc } from '../../lib/site';
+const codes = [...new Set(allPapers.map((p) => p.paper))].sort();
+const cell = (series, code) => allPapers.find((p) => p.series === series && p.paper === code);
+---
+<Base title={`${S.label} past papers (${S.code} ${S.tier}) with mark schemes, question by question`} description={`Every ${S.label} ${S.tier} past paper since ${firstYear}: each question with its topic, marks and mark scheme, plus links to the PDFs on ${S.publisher}'s site.`} context="past-papers" leadLine="Would you like a past paper marked and talked through with you? Our tutor does exactly that.">
+  <h1>{S.label} past papers</h1>
+  <p>Every {S.tier === 'Extended' ? 'Extended' : 'Higher tier'} paper since {firstYear}. Tap a paper to see every question with its topic and mark scheme. Doing a full paper? Print the PDF from {S.publisher}'s site, set a timer, then come back here to mark it.</p>
+  <p><a class="btn" href={MATERIALS} rel="noopener">Past-paper PDFs on {S.publisher}'s site</a></p>
+
+  <div class="table-wrap"><table>
+    <thead><tr><th>Series</th>{codes.map((c) => <th>Paper {c}</th>)}</tr></thead>
+    <tbody>{seriesList.map((s) => <tr><td>{s}</td>{codes.map((c) => { const p = cell(s, c); return <td>{p ? <a href={`/past-papers/${p.slug}/`}>{!hasNonCalc ? 'Open' : p.calc ? 'Calculator' : 'Non-calc'}</a> : '—'}</td>; })}</tr>)}</tbody>
+  </table></div>
+  <p class="muted">{S.papersNote}</p>
+  <p class="muted">{S.secure}</p>
+</Base>

@@ -1,0 +1,23 @@
+{
+ "series": "Summer 2027",
+ "source": "Pearson Edexcel International GCSE summer 2027 examination timetable",
+ "papers": [
+  {
+   "code": "4MA1/1H and 1HR",
+   "name": "Paper 1H (calculator)",
+   "date": "2027-05-14",
+   "session": "Morning",
+   "length": "2 hours",
+   "marks": 100
+  },
+  {
+   "code": "4MA1/2H and 2HR",
+   "name": "Paper 2H (calculator)",
+   "date": "2027-05-27",
+   "session": "Morning",
+   "length": "2 hours",
+   "marks": 100
+  }
+ ],
+ "note": "The regional papers (1HR and 2HR) are sat on the same dates. Your school will tell you which version you sit."
+}

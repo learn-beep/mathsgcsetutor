@@ -1,0 +1,38 @@
+---
+import { waLink, an } from '../lib/site';
+import site from '../data/site.json';
+const S = site as any;
+const { context = 'site', line = `Would some one-to-one help make maths click? Our tutor teaches ${S.label} online.` } = Astro.props;
+---
+<section class="lead-block" id="tutor">
+  <h2>Want a hand from {an} {S.label} tutor?</h2>
+  <p>{line}</p>
+  <p class="muted" style="font-size:.95rem">Students: show this to a parent or carer. We set up lessons with them.</p>
+  <div class="btn-row">
+    <a class="btn btn-wa" href={waLink(context)} rel="noopener">Message us on WhatsApp</a>
+    <a class="btn" href="/tutors/">Meet the tutor</a>
+  </div>
+  <details class="form-toggle">
+    <summary>Prefer email? Send an enquiry</summary>
+    <form name="enquiry" method="POST" action="/thank-you/" data-netlify="true" netlify-honeypot="bot-field">
+      <input type="hidden" name="form-name" value="enquiry" />
+      <input type="hidden" name="source" value={context} />
+      <input type="hidden" name="board" value={S.label} />
+      <input type="hidden" name="subject" value="GCSE Maths tutor enquiry (%{submissionId})" data-remove-prefix />
+      <p class="hidden"><label>Leave this empty: <input name="bot-field" /></label></p>
+      <div class="two">
+        <label>Your name <input name="name" type="text" required autocomplete="name" /></label>
+        <label>Email <input name="email" type="email" required autocomplete="email" /></label>
+      </div>
+      <div class="two">
+        <label>You are a <select name="who"><option>Parent or carer</option><option>Student</option></select></label>
+        <label>School year <select name="year"><option>Year 9</option><option>Year 10</option><option selected>Year 11</option><option>Resitting</option><option>Other</option></select></label>
+      </div>
+      <label>Grade you're aiming for <input name="target" type="text" placeholder={S.gradeList[0] === 'A*' ? 'e.g. A' : 'e.g. 7'} /></label>
+      <label>Good times for lessons <input name="availability" type="text" placeholder="e.g. weekday evenings" /></label>
+      <label>Anything else <textarea name="message"></textarea></label>
+      <p class="muted" style="font-size:.9rem">If you are under 18, please add a parent or carer's contact details, because we arrange lessons with them. Enquiries go to {site.email} and are deleted once handled.</p>
+      <button class="btn btn-accent" type="submit">Send enquiry</button>
+    </form>
+  </details>
+</section>

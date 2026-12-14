@@ -1,0 +1,47 @@
+{
+ "title": "Formulae sheet",
+ "intro": "Page 2 of every Higher tier paper is a formulae sheet, so you don't have to memorise these. You still need to know when to use each one, and that is where the marks are.",
+ "given": [
+  [
+   "Algebra",
+   [
+    "Sum of an arithmetic series",
+    "The quadratic formula"
+   ]
+  ],
+  [
+   "Trigonometry (any triangle)",
+   [
+    "The sine rule",
+    "The cosine rule",
+    "Area of a triangle using ½ab sin C"
+   ]
+  ],
+  [
+   "Area and volume",
+   [
+    "Area of a trapezium",
+    "Volume of a prism",
+    "Volume and curved surface area of a cylinder",
+    "Volume and curved surface area of a cone",
+    "Volume and surface area of a sphere"
+   ]
+  ]
+ ],
+ "inq": [],
+ "inqNote": "",
+ "learn": [
+  "Pythagoras' theorem",
+  "sin, cos and tan in a right-angled triangle",
+  "Area and circumference of a circle",
+  "Area of a triangle (½ × base × height) and a parallelogram",
+  "Speed, density and pressure",
+  "The nth term of an arithmetic sequence",
+  "The rules for differentiating powers of x",
+  "The circle theorems and the intersecting chords rules",
+  "Angles in polygons and on parallel lines",
+  "The gradient and the equation of a straight line",
+  "The laws of indices",
+  "The probability rules for combined events"
+ ]
+}

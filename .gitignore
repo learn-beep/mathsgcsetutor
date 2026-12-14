@@ -1,0 +1,9 @@
+node_modules/
+dist/
+.astro/
+.netlify/
+.env
+.build/
+/past-papers/
+*.zip
+__pycache__/

@@ -1,0 +1,1626 @@
+[
+{
+"slug": "types-of-number",
+"name": "Factors, multiples, primes, HCF and LCM",
+"strand": "Number",
+"statements": [
+"1.1F-A",
+"1.1F-B",
+"1.1F-C",
+"1.1F-D",
+"1.1F-E",
+"1.1F-F",
+"1.1F-G",
+"1.1F-H",
+"1.4F-D",
+"1.4F-E"
+],
+"statementText": {
+"1.1F-A": "understand and use integers (positive, negative and zero)",
+"1.1F-B": "understand place value",
+"1.1F-C": "use directed numbers in practical situations",
+"1.1F-D": "order integers",
+"1.1F-E": "use the four rules of addition, subtraction, multiplication and division",
+"1.1F-F": "use brackets and the hierarchy of operations",
+"1.1F-G": "use the terms ‘odd’, ‘even’, ’prime numbers’, ‘factors’ and ‘multiples’",
+"1.1F-H": "identify prime factors, common factors and common multiples",
+"1.4F-D": "express integers as a product of powers of prime factors",
+"1.4F-E": "find highest common factors (HCF) and lowest common multiples (LCM)"
+},
+"levels": {
+"1.1F-A": "Both tiers",
+"1.1F-B": "Both tiers",
+"1.1F-C": "Both tiers",
+"1.1F-D": "Both tiers",
+"1.1F-E": "Both tiers",
+"1.1F-F": "Both tiers",
+"1.1F-G": "Both tiers",
+"1.1F-H": "Both tiers",
+"1.4F-D": "Both tiers",
+"1.4F-E": "Both tiers"
+},
+"parts": 42,
+"marks": 96,
+"papers": [
+"Paper 1H",
+"Paper 1HR",
+"Paper 2H",
+"Paper 2HR"
+]
+},
+{
+"slug": "fractions-and-decimals",
+"name": "Fractions, decimals and the four operations",
+"strand": "Number",
+"statements": [
+"1.2F-A",
+"1.2F-B",
+"1.2F-C",
+"1.2F-D",
+"1.2F-E",
+"1.2F-F",
+"1.2F-G",
+"1.2F-H",
+"1.2F-I",
+"1.3F-A",
+"1.3F-B",
+"1.3F-C",
+"1.3F-D",
+"1.3F-E"
+],
+"statementText": {
+"1.2F-A": "understand and use equivalent fractions, simplifying a fraction by cancelling common factors",
+"1.2F-B": "understand and use mixed numbers and vulgar fractions",
+"1.2F-C": "identify common denominators",
+"1.2F-D": "order fractions and calculate a given fraction of a given quantity",
+"1.2F-E": "express a given number as a fraction of another number",
+"1.2F-F": "use common denominators to add and subtract fractions and mixed numbers",
+"1.2F-G": "convert a fraction to a decimal or a percentage",
+"1.2F-H": "understand and use unit fractions as multiplicative inverses",
+"1.2F-I": "multiply and divide fractions and mixed numbers",
+"1.3F-A": "use decimal notation",
+"1.3F-B": "understand place value",
+"1.3F-C": "order decimals",
+"1.3F-D": "convert a decimal to a fraction or a percentage",
+"1.3F-E": "recognise that a terminating decimal is a fraction"
+},
+"levels": {
+"1.2F-A": "Both tiers",
+"1.2F-B": "Both tiers",
+"1.2F-C": "Both tiers",
+"1.2F-D": "Both tiers",
+"1.2F-E": "Both tiers",
+"1.2F-F": "Both tiers",
+"1.2F-G": "Both tiers",
+"1.2F-H": "Both tiers",
+"1.2F-I": "Both tiers",
+"1.3F-A": "Both tiers",
+"1.3F-B": "Both tiers",
+"1.3F-C": "Both tiers",
+"1.3F-D": "Both tiers",
+"1.3F-E": "Both tiers"
+},
+"parts": 34,
+"marks": 118,
+"papers": [
+"Paper 1H",
+"Paper 1HR",
+"Paper 2H",
+"Paper 2HR"
+]
+},
+{
+"slug": "recurring-decimals",
+"name": "Recurring decimals",
+"strand": "Number",
+"statements": [
+"1.3H-A"
+],
+"statementText": {
+"1.3H-A": "convert recurring decimals into fractions"
+},
+"levels": {
+"1.3H-A": "Higher only"
+},
+"parts": 17,
+"marks": 35,
+"papers": [
+"Paper 1H",
+"Paper 1HR",
+"Paper 2H",
+"Paper 2HR"
+]
+},
+{
+"slug": "indices",
+"name": "Powers, roots and the laws of indices",
+"strand": "Number",
+"statements": [
+"1.4F-A",
+"1.4F-B",
+"1.4F-C",
+"1.4H-C"
+],
+"statementText": {
+"1.4F-A": "identify square numbers and cube numbers",
+"1.4F-B": "calculate squares, square roots, cubes and cube roots",
+"1.4F-C": "use index notation and index laws for multiplication and division of positive and negative integer powers including zero",
+"1.4H-C": "use index laws to simplify and evaluate numerical expressions involving integer, fractional and negative powers"
+},
+"levels": {
+"1.4F-A": "Both tiers",
+"1.4F-B": "Both tiers",
+"1.4F-C": "Both tiers",
+"1.4H-C": "Higher only"
+},
+"parts": 56,
+"marks": 127,
+"papers": [
+"Paper 1H",
+"Paper 1HR",
+"Paper 2H",
+"Paper 2HR"
+]
+},
+{
+"slug": "surds",
+"name": "Surds",
+"strand": "Number",
+"statements": [
+"1.4H-A",
+"1.4H-B"
+],
+"statementText": {
+"1.4H-A": "understand the meaning of surds",
+"1.4H-B": "manipulate surds, including rationalising a denominator"
+},
+"levels": {
+"1.4H-A": "Higher only",
+"1.4H-B": "Higher only"
+},
+"parts": 32,
+"marks": 92,
+"papers": [
+"Paper 1H",
+"Paper 1HR",
+"Paper 2H",
+"Paper 2HR"
+]
+},
+{
+"slug": "standard-form",
+"name": "Standard form",
+"strand": "Number",
+"statements": [
+"1.9F-A",
+"1.9H-A"
+],
+"statementText": {
+"1.9F-A": "calculate with and interpret numbers in the form a × 10n where n is an integer and 1  a < 10",
+"1.9H-A": "solve problems involving standard form"
+},
+"levels": {
+"1.9F-A": "Both tiers",
+"1.9H-A": "Higher only"
+},
+"parts": 73,
+"marks": 116,
+"papers": [
+"Paper 1H",
+"Paper 1HR",
+"Paper 2H",
+"Paper 2HR"
+]
+},
+{
+"slug": "estimation-and-rounding",
+"name": "Rounding, estimation and using a calculator",
+"strand": "Number",
+"statements": [
+"1.8F-A",
+"1.8F-B",
+"1.8F-D",
+"1.11F-A"
+],
+"statementText": {
+"1.8F-A": "round integers to a given power of 10",
+"1.8F-B": "round to a given number of significant figures or decimal places",
+"1.8F-D": "use estimation to evaluate approximations to numerical calculations",
+"1.11F-A": "use a scientific electronic calculator to determine numerical results"
+},
+"levels": {
+"1.8F-A": "Both tiers",
+"1.8F-B": "Both tiers",
+"1.8F-D": "Both tiers",
+"1.11F-A": "Both tiers"
+},
+"parts": 3,
+"marks": 6,
+"papers": [
+"Paper 1H",
+"Paper 2H",
+"Paper 2HR"
+]
+},
+{
+"slug": "bounds",
+"name": "Upper and lower bounds",
+"strand": "Number",
+"statements": [
+"1.8F-C",
+"1.8H-A"
+],
+"statementText": {
+"1.8F-C": "identify upper and lower bounds where values are given to a degree of accuracy",
+"1.8H-A": "solve problems using upper and lower bounds where values are given to a degree of accuracy"
+},
+"levels": {
+"1.8F-C": "Both tiers",
+"1.8H-A": "Higher only"
+},
+"parts": 45,
+"marks": 109,
+"papers": [
+"Paper 1H",
+"Paper 1HR",
+"Paper 2H",
+"Paper 2HR"
+]
+},
+{
+"slug": "percentages",
+"name": "Percentages and reverse percentages",
+"strand": "Number",
+"statements": [
+"1.6F-A",
+"1.6F-B",
+"1.6F-C",
+"1.6F-D",
+"1.6F-E",
+"1.6F-F"
+],
+"statementText": {
+"1.6F-A": "understand that ‘percentage’ means ‘number of parts per 100’",
+"1.6F-B": "express a given number as a percentage of another number",
+"1.6F-C": "express a percentage as a fraction and as a decimal",
+"1.6F-D": "understand the multiplicative nature of percentages as operators",
+"1.6F-E": "solve simple percentage problems, including percentage increase and decrease",
+"1.6F-F": "use reverse percentages"
+},
+"levels": {
+"1.6F-A": "Both tiers",
+"1.6F-B": "Both tiers",
+"1.6F-C": "Both tiers",
+"1.6F-D": "Both tiers",
+"1.6F-E": "Both tiers",
+"1.6F-F": "Both tiers"
+},
+"parts": 66,
+"marks": 227,
+"papers": [
+"Paper 1H",
+"Paper 1HR",
+"Paper 2H",
+"Paper 2HR"
+]
+},
+{
+"slug": "compound-interest-growth-and-decay",
+"name": "Compound interest, growth and decay",
+"strand": "Number",
+"statements": [
+"1.6F-G",
+"1.6H-A",
+"1.6H-B"
+],
+"statementText": {
+"1.6F-G": "use compound interest and depreciation",
+"1.6H-A": "use repeated percentage change",
+"1.6H-B": "solve compound interest problems"
+},
+"levels": {
+"1.6F-G": "Both tiers",
+"1.6H-A": "Higher only",
+"1.6H-B": "Higher only"
+},
+"parts": 37,
+"marks": 115,
+"papers": [
+"Paper 1H",
+"Paper 1HR",
+"Paper 2H",
+"Paper 2HR"
+]
+},
+{
+"slug": "sets-and-venn-diagrams",
+"name": "Sets, set notation and Venn diagrams",
+"strand": "Number",
+"statements": [
+"1.5F-A",
+"1.5F-B",
+"1.5F-C",
+"1.5F-D",
+"1.5F-E",
+"1.5H-A",
+"1.5H-B",
+"1.5H-C",
+"1.5H-D",
+"6.3F-D"
+],
+"statementText": {
+"1.5F-A": "understand the definition of a set",
+"1.5F-B": "use the set notation ∪, ∩ and ∈ and ∉",
+"1.5F-C": "understand the concept of the universal set and the empty set and the symbols for these sets",
+"1.5F-D": "understand and use the complement of a set",
+"1.5F-E": "use Venn diagrams to represent sets",
+"1.5H-A": "understand sets defined in algebraic terms, and understand and use subsets",
+"1.5H-B": "use Venn diagrams to represent sets and the number of elements in sets",
+"1.5H-C": "use the notation n(A) for the number of elements in the set A",
+"1.5H-D": "use sets in practical situations",
+"6.3F-D": "find probabilities from a Venn diagram"
+},
+"levels": {
+"1.5F-A": "Both tiers",
+"1.5F-B": "Both tiers",
+"1.5F-C": "Both tiers",
+"1.5F-D": "Both tiers",
+"1.5F-E": "Both tiers",
+"1.5H-A": "Higher only",
+"1.5H-B": "Higher only",
+"1.5H-C": "Higher only",
+"1.5H-D": "Higher only",
+"6.3F-D": "Both tiers"
+},
+"parts": 91,
+"marks": 151,
+"papers": [
+"Paper 1H",
+"Paper 1HR",
+"Paper 2H",
+"Paper 2HR"
+]
+},
+{
+"slug": "ratio",
+"name": "Ratio",
+"strand": "Ratio and proportion",
+"statements": [
+"1.7F-A",
+"1.7F-B",
+"1.7F-C",
+"1.7F-D",
+"1.7F-E"
+],
+"statementText": {
+"1.7F-A": "use ratio notation, including reduction to its simplest form and its various links to fraction notation",
+"1.7F-B": "divide a quantity in a given ratio or ratios",
+"1.7F-C": "use the process of proportionality to evaluate unknown quantities",
+"1.7F-D": "calculate an unknown quantity from quantities that vary in direct proportion",
+"1.7F-E": "solve word problems about ratio and proportion"
+},
+"levels": {
+"1.7F-A": "Both tiers",
+"1.7F-B": "Both tiers",
+"1.7F-C": "Both tiers",
+"1.7F-D": "Both tiers",
+"1.7F-E": "Both tiers"
+},
+"parts": 29,
+"marks": 114,
+"papers": [
+"Paper 1H",
+"Paper 1HR",
+"Paper 2H",
+"Paper 2HR"
+]
+},
+{
+"slug": "direct-and-inverse-proportion",
+"name": "Direct and inverse proportion",
+"strand": "Ratio and proportion",
+"statements": [
+"2.5H-A"
+],
+"statementText": {
+"2.5H-A": "set up problems involving direct or inverse proportion and relate algebraic solutions to graphical representation of the equations"
+},
+"levels": {
+"2.5H-A": "Higher only"
+},
+"parts": 29,
+"marks": 79,
+"papers": [
+"Paper 1H",
+"Paper 1HR",
+"Paper 2H",
+"Paper 2HR"
+]
+},
+{
+"slug": "compound-measures-and-units",
+"name": "Speed, density, pressure, units and time",
+"strand": "Ratio and proportion",
+"statements": [
+"1.10F-A",
+"1.10F-B",
+"1.10F-C",
+"4.4F-B",
+"4.4F-C",
+"4.4F-F",
+"4.4F-G",
+"4.10F-F"
+],
+"statementText": {
+"1.10F-A": "use and apply number in everyday personal, domestic or community life",
+"1.10F-B": "carry out calculations using standard units of mass, length, area, volume and capacity",
+"1.10F-C": "understand and carry out calculations using time, and carry out calculations using money, including converting between currencies",
+"4.4F-B": "calculate time intervals in terms of the 24-hour and the 12-hour clock",
+"4.4F-C": "make sensible estimates of a range of measures",
+"4.4F-F": "understand and use the relationship between average speed, distance and time",
+"4.4F-G": "use compound measure such as speed, density and pressure",
+"4.10F-F": "convert between units of volume within the metric system"
+},
+"levels": {
+"1.10F-A": "Both tiers",
+"1.10F-B": "Both tiers",
+"1.10F-C": "Both tiers",
+"4.4F-B": "Both tiers",
+"4.4F-C": "Both tiers",
+"4.4F-F": "Both tiers",
+"4.4F-G": "Both tiers",
+"4.10F-F": "Both tiers"
+},
+"parts": 55,
+"marks": 182,
+"papers": [
+"Paper 1H",
+"Paper 1HR",
+"Paper 2H",
+"Paper 2HR"
+]
+},
+{
+"slug": "real-life-graphs",
+"name": "Real-life graphs, gradients and areas under graphs",
+"strand": "Ratio and proportion",
+"statements": [
+"3.3F-A",
+"3.3F-F",
+"3.3H-D"
+],
+"statementText": {
+"3.3F-A": "interpret information presented in a range of linear and non-linear graphs",
+"3.3F-F": "draw and interpret straight line conversion graphs",
+"3.3H-D": "find the gradients of non-linear graphs"
+},
+"levels": {
+"3.3F-A": "Both tiers",
+"3.3F-F": "Both tiers",
+"3.3H-D": "Higher only"
+},
+"parts": 7,
+"marks": 17,
+"papers": [
+"Paper 1H",
+"Paper 1HR",
+"Paper 2HR"
+]
+},
+{
+"slug": "scale-drawings-and-bearings",
+"name": "Scale drawings, maps and bearings",
+"strand": "Ratio and proportion",
+"statements": [
+"4.4F-A",
+"4.4F-D",
+"4.4F-E"
+],
+"statementText": {
+"4.4F-A": "interpret scales on a range of measuring instruments",
+"4.4F-D": "understand angle measure including three-figure bearings",
+"4.4F-E": "measure an angle to the nearest degree"
+},
+"levels": {
+"4.4F-A": "Both tiers",
+"4.4F-D": "Both tiers",
+"4.4F-E": "Both tiers"
+},
+"parts": 6,
+"marks": 26,
+"papers": [
+"Paper 1H",
+"Paper 1HR",
+"Paper 2H"
+]
+},
+{
+"slug": "expressions-and-substitution",
+"name": "Algebraic notation, expressions and substitution",
+"strand": "Algebra",
+"statements": [
+"2.1F-A",
+"2.1F-B",
+"2.1F-C",
+"2.1F-D",
+"2.1H-A",
+"2.2F-A",
+"2.3F-A",
+"2.3F-B",
+"2.3F-C",
+"2.3F-D"
+],
+"statementText": {
+"2.1F-A": "understand that symbols may be used to represent numbers in equations or variables in expressions and formulae",
+"2.1F-B": "understand that algebraic expressions follow the generalised rules of arithmetic",
+"2.1F-C": "use index notation for positive and negative integer powers (including zero)",
+"2.1F-D": "use index laws in simple cases",
+"2.1H-A": "use index notation involving fractional, negative and zero powers",
+"2.2F-A": "evaluate expressions by substituting numerical values for letters",
+"2.3F-A": "understand that a letter may represent an unknown number or a variable",
+"2.3F-B": "use correct notational conventions for algebraic expressions and formulae",
+"2.3F-C": "substitute positive and negative integers, decimals and fractions for words and letters in expressions and formulae",
+"2.3F-D": "use formulae from mathematics and other real-life contexts expressed initially in words or diagrammatic form and convert to letters and symbols"
+},
+"levels": {
+"2.1F-A": "Both tiers",
+"2.1F-B": "Both tiers",
+"2.1F-C": "Both tiers",
+"2.1F-D": "Both tiers",
+"2.1H-A": "Higher only",
+"2.2F-A": "Both tiers",
+"2.3F-A": "Both tiers",
+"2.3F-B": "Both tiers",
+"2.3F-C": "Both tiers",
+"2.3F-D": "Both tiers"
+},
+"parts": 90,
+"marks": 150,
+"papers": [
+"Paper 1H",
+"Paper 1HR",
+"Paper 2H",
+"Paper 2HR"
+]
+},
+{
+"slug": "expanding-and-factorising",
+"name": "Expanding brackets and factorising",
+"strand": "Algebra",
+"statements": [
+"2.2F-B",
+"2.2F-C",
+"2.2F-D",
+"2.2F-E",
+"2.2F-F",
+"2.2H-A",
+"2.2H-B"
+],
+"statementText": {
+"2.2F-B": "collect like terms",
+"2.2F-C": "multiply a single term over a bracket",
+"2.2F-D": "take out common factors",
+"2.2F-E": "expand the product of two simple linear expressions",
+"2.2F-F": "understand the concept of a quadratic expression and be able to factorise such expressions (limited to x2 + bx + c)",
+"2.2H-A": "expand the product of two or more linear expressions",
+"2.2H-B": "understand the concept of a quadratic expression and be able to factorise such expressions"
+},
+"levels": {
+"2.2F-B": "Both tiers",
+"2.2F-C": "Both tiers",
+"2.2F-D": "Both tiers",
+"2.2F-E": "Both tiers",
+"2.2F-F": "Both tiers",
+"2.2H-A": "Higher only",
+"2.2H-B": "Higher only"
+},
+"parts": 95,
+"marks": 212,
+"papers": [
+"Paper 1H",
+"Paper 1HR",
+"Paper 2H",
+"Paper 2HR"
+]
+},
+{
+"slug": "algebraic-fractions",
+"name": "Algebraic fractions",
+"strand": "Algebra",
+"statements": [
+"2.2H-C"
+],
+"statementText": {
+"2.2H-C": "manipulate algebraic fractions where the numerator and/or the denominator can be numeric, linear or quadratic"
+},
+"levels": {
+"2.2H-C": "Higher only"
+},
+"parts": 30,
+"marks": 103,
+"papers": [
+"Paper 1H",
+"Paper 1HR",
+"Paper 2H",
+"Paper 2HR"
+]
+},
+{
+"slug": "rearranging-formulae",
+"name": "Rearranging formulae",
+"strand": "Algebra",
+"statements": [
+"2.3F-F",
+"2.3H-A"
+],
+"statementText": {
+"2.3F-F": "change the subject of a formula where the subject appears once",
+"2.3H-A": "understand the process of manipulating formulae or equations to change the subject, to include cases where the subject may appear twice or a power of the subject occurs"
+},
+"levels": {
+"2.3F-F": "Both tiers",
+"2.3H-A": "Higher only"
+},
+"parts": 27,
+"marks": 95,
+"papers": [
+"Paper 1H",
+"Paper 1HR",
+"Paper 2H",
+"Paper 2HR"
+]
+},
+{
+"slug": "linear-equations",
+"name": "Linear equations and forming equations",
+"strand": "Algebra",
+"statements": [
+"2.3F-E",
+"2.4F-A",
+"2.4F-B"
+],
+"statementText": {
+"2.3F-E": "derive a formula or expression",
+"2.4F-A": "solve linear equations, with integer or fractional coefficients, in one unknown in which the unknown appears on either side or both sides of the equation",
+"2.4F-B": "set up simple linear equations from given data"
+},
+"levels": {
+"2.3F-E": "Both tiers",
+"2.4F-A": "Both tiers",
+"2.4F-B": "Both tiers"
+},
+"parts": 44,
+"marks": 149,
+"papers": [
+"Paper 1H",
+"Paper 1HR",
+"Paper 2H",
+"Paper 2HR"
+]
+},
+{
+"slug": "quadratic-equations",
+"name": "Quadratic equations and completing the square",
+"strand": "Algebra",
+"statements": [
+"2.2H-D",
+"2.7F-A",
+"2.7H-A",
+"2.7H-B",
+"2.7H-C"
+],
+"statementText": {
+"2.2H-D": "complete the square for a given quadratic expression",
+"2.7F-A": "solve quadratic equations by factorisation (limited to x2 + bx + c = 0)",
+"2.7H-A": "solve quadratic equations by factorisation",
+"2.7H-B": "solve quadratic equations by using the quadratic formula or completing the square",
+"2.7H-C": "form and solve quadratic equations from data given in a context"
+},
+"levels": {
+"2.2H-D": "Higher only",
+"2.7F-A": "Both tiers",
+"2.7H-A": "Higher only",
+"2.7H-B": "Higher only",
+"2.7H-C": "Higher only"
+},
+"parts": 64,
+"marks": 192,
+"papers": [
+"Paper 1H",
+"Paper 1HR",
+"Paper 2H",
+"Paper 2HR"
+]
+},
+{
+"slug": "simultaneous-equations",
+"name": "Simultaneous equations",
+"strand": "Algebra",
+"statements": [
+"2.6F-A",
+"2.6H-B",
+"2.7H-D"
+],
+"statementText": {
+"2.6F-A": "calculate the exact solution of two simultaneous equations in two unknowns",
+"2.6H-B": "interpret the equations as lines and the common solution as the point of intersection",
+"2.7H-D": "solve simultaneous equations in two unknowns, one equation being linear and the other being quadratic"
+},
+"levels": {
+"2.6F-A": "Both tiers",
+"2.6H-B": "Higher only",
+"2.7H-D": "Higher only"
+},
+"parts": 53,
+"marks": 224,
+"papers": [
+"Paper 1H",
+"Paper 1HR",
+"Paper 2H",
+"Paper 2HR"
+]
+},
+{
+"slug": "inequalities",
+"name": "Inequalities",
+"strand": "Algebra",
+"statements": [
+"2.8F-A",
+"2.8F-B",
+"2.8F-C",
+"2.8F-D",
+"2.8F-E",
+"2.8H-A",
+"2.8H-B"
+],
+"statementText": {
+"2.8F-A": "understand and use the symbols >,<, ",
+"2.8F-B": "understand and use the convention for open and closed intervals on a number line",
+"2.8F-C": "solve simple linear inequalities in one variable and represent the solution set on a number line",
+"2.8F-D": "represent simple linear inequalities on rectangular Cartesian graphs",
+"2.8F-E": "identify regions on rectangular Cartesian graphs defined by simple linear inequalities",
+"2.8H-A": "solve quadratic inequalities in one unknown and represent the solution set on a number line",
+"2.8H-B": "identify harder examples of regions defined by linear inequalities"
+},
+"levels": {
+"2.8F-A": "Both tiers",
+"2.8F-B": "Both tiers",
+"2.8F-C": "Both tiers",
+"2.8F-D": "Both tiers",
+"2.8F-E": "Both tiers",
+"2.8H-A": "Higher only",
+"2.8H-B": "Higher only"
+},
+"parts": 69,
+"marks": 172,
+"papers": [
+"Paper 1H",
+"Paper 1HR",
+"Paper 2H",
+"Paper 2HR"
+]
+},
+{
+"slug": "sequences",
+"name": "Sequences and the nth term",
+"strand": "Algebra",
+"statements": [
+"3.1F-A",
+"3.1F-B",
+"3.1F-C",
+"3.1H-A",
+"3.1H-B",
+"3.1H-C"
+],
+"statementText": {
+"3.1F-A": "generate terms of a sequence using term-to-term and position-to-term definitions of the sequence",
+"3.1F-B": "find subsequent terms of an integer sequence and the rule for generating it",
+"3.1F-C": "use linear expressions to describe the nth term of arithmetic sequences",
+"3.1H-A": "understand and use common difference (d) and first term (a) in an arithmetic sequence ( 1)",
+"3.1H-B": "know and use nth term = a + n − d",
+"3.1H-C": "find the sum of the first n terms of an arithmetic series (Sn)"
+},
+"levels": {
+"3.1F-A": "Both tiers",
+"3.1F-B": "Both tiers",
+"3.1F-C": "Both tiers",
+"3.1H-A": "Higher only",
+"3.1H-B": "Higher only",
+"3.1H-C": "Higher only"
+},
+"parts": 43,
+"marks": 161,
+"papers": [
+"Paper 1H",
+"Paper 1HR",
+"Paper 2H",
+"Paper 2HR"
+]
+},
+{
+"slug": "functions",
+"name": "Functions, composite and inverse functions",
+"strand": "Algebra",
+"statements": [
+"3.2H-A",
+"3.2H-B",
+"3.2H-C",
+"3.2H-D"
+],
+"statementText": {
+"3.2H-A": "understand the concept that a function is a mapping between elements of two sets",
+"3.2H-B": "use function notations of the form f(x) = … and f : x  …",
+"3.2H-C": "understand the terms ‘domain’ and ‘range’ and which values may need to be excluded from a domain",
+"3.2H-D": "understand and find the composite function fg and the inverse function f-1"
+},
+"levels": {
+"3.2H-A": "Higher only",
+"3.2H-B": "Higher only",
+"3.2H-C": "Higher only",
+"3.2H-D": "Higher only"
+},
+"parts": 63,
+"marks": 144,
+"papers": [
+"Paper 1H",
+"Paper 1HR",
+"Paper 2H",
+"Paper 2HR"
+]
+},
+{
+"slug": "algebraic-proof",
+"name": "Algebraic proof and identities",
+"strand": "Algebra",
+"statements": [
+"2.2H-E"
+],
+"statementText": {
+"2.2H-E": "use algebra to support and construct proofs"
+},
+"levels": {
+"2.2H-E": "Higher only"
+},
+"parts": 11,
+"marks": 35,
+"papers": [
+"Paper 1H",
+"Paper 1HR",
+"Paper 2H",
+"Paper 2HR"
+]
+},
+{
+"slug": "straight-line-graphs",
+"name": "Straight-line graphs, gradients and midpoints",
+"strand": "Algebra",
+"statements": [
+"3.3F-B",
+"3.3F-C",
+"3.3F-D",
+"3.3F-E",
+"3.3F-G",
+"3.3F-H",
+"3.3H-F",
+"3.3H-G"
+],
+"statementText": {
+"3.3F-B": "understand and use conventions for rectangular Cartesian coordinates",
+"3.3F-C": "plot points (x, y) in any of the four quadrants or locate points with given coordinates",
+"3.3F-D": "determine the coordinates of points identified by geometrical information",
+"3.3F-E": "determine the coordinates of the midpoint of a line segment, given the coordinates of the two end points",
+"3.3F-G": "find the gradient of a straight line",
+"3.3F-H": "recognise that equations of the form y = mx + c are straight line graphs with gradient m and intercept on the y-axis at the point (0, c)",
+"3.3H-F": "calculate the gradient of a straight line given the coordinates of two points",
+"3.3H-G": "find the equation of a straight line parallel to a given line; find the equation of a straight line perpendicular to a given line"
+},
+"levels": {
+"3.3F-B": "Both tiers",
+"3.3F-C": "Both tiers",
+"3.3F-D": "Both tiers",
+"3.3F-E": "Both tiers",
+"3.3F-G": "Both tiers",
+"3.3F-H": "Both tiers",
+"3.3H-F": "Higher only",
+"3.3H-G": "Higher only"
+},
+"parts": 57,
+"marks": 203,
+"papers": [
+"Paper 1H",
+"Paper 1HR",
+"Paper 2H",
+"Paper 2HR"
+]
+},
+{
+"slug": "graphs-of-functions",
+"name": "Quadratic, cubic, reciprocal, exponential and circle graphs",
+"strand": "Algebra",
+"statements": [
+"3.3F-I",
+"3.3H-A",
+"3.3H-E"
+],
+"statementText": {
+"3.3F-I": "recognise, generate points and plot graphs of linear and quadratic functions",
+"3.3H-A": "recognise, plot and draw graphs with equation: 3 2 y = Ax + Bx + Cx + D in which: (i) the constants are integers and some could be zero (ii) the letters x and y can be replaced with any other two letters or: E F y Ax 3 Bx 2 Cx D = + + + + + 2 x x in which: (i) the constants are numerical and at least three of them are zero (ii) the letters x and y can be replaced with any other two letters or: y = sin , x y = cos , x y = tan x for angles of any size (in degrees)",
+"3.3H-E": "find the intersection points of two graphs, one linear ( y ) and one 1 ( y ) non-linear , and and recognise that 2 the solutions correspond to the solutions of ( y − y ) = 0 2 1"
+},
+"levels": {
+"3.3F-I": "Both tiers",
+"3.3H-A": "Higher only",
+"3.3H-E": "Higher only"
+},
+"parts": 61,
+"marks": 126,
+"papers": [
+"Paper 1H",
+"Paper 1HR",
+"Paper 2H",
+"Paper 2HR"
+]
+},
+{
+"slug": "graph-transformations",
+"name": "Transformations of graphs",
+"strand": "Algebra",
+"statements": [
+"3.3H-B",
+"3.3H-C"
+],
+"statementText": {
+"3.3H-B": "apply to the graph of y = f(x) the transformations y = f(x) + a, y = f(ax), y = f(x + a), y = af(x) for linear, quadratic, sine and cosine functions",
+"3.3H-C": "interpret and analyse transformations of functions and write the functions algebraically"
+},
+"levels": {
+"3.3H-B": "Higher only",
+"3.3H-C": "Higher only"
+},
+"parts": 71,
+"marks": 119,
+"papers": [
+"Paper 1H",
+"Paper 1HR",
+"Paper 2H",
+"Paper 2HR"
+]
+},
+{
+"slug": "differentiation",
+"name": "Differentiation (IGCSE)",
+"strand": "Algebra",
+"statements": [
+"3.4H-A",
+"3.4H-B",
+"3.4H-C",
+"3.4H-D",
+"3.4H-E"
+],
+"statementText": {
+"3.4H-A": "understand the concept of a variable rate of change",
+"3.4H-B": "differentiate integer powers of x",
+"3.4H-C": "determine gradients, rates of change, stationary points, turning points (maxima and minima) by differentiation and relate these to graphs",
+"3.4H-D": "distinguish between maxima and minima by considering the general shape of the graph only",
+"3.4H-E": "apply calculus to linear kinematics and to other simple practical problems"
+},
+"levels": {
+"3.4H-A": "Higher only",
+"3.4H-B": "Higher only",
+"3.4H-C": "Higher only",
+"3.4H-D": "Higher only",
+"3.4H-E": "Higher only"
+},
+"parts": 46,
+"marks": 175,
+"papers": [
+"Paper 1H",
+"Paper 1HR",
+"Paper 2H",
+"Paper 2HR"
+]
+},
+{
+"slug": "angles-and-polygons",
+"name": "Angles, triangles, quadrilaterals and polygons",
+"strand": "Geometry",
+"statements": [
+"4.1F-A",
+"4.1F-B",
+"4.1F-C",
+"4.1F-D",
+"4.2F-A",
+"4.2F-B",
+"4.2F-C",
+"4.2F-D",
+"4.2F-E",
+"4.2F-F",
+"4.2F-G",
+"4.3F-A",
+"4.7F-A",
+"4.7H-A"
+],
+"statementText": {
+"4.1F-A": "distinguish between acute, obtuse, reflex and right angles",
+"4.1F-B": "use angle properties of intersecting lines, parallel lines and angles on a straight line",
+"4.1F-C": "understand the exterior angle of a triangle property and the angle sum of a triangle property",
+"4.1F-D": "understand the terms ‘isosceles’, ‘equilateral’ and ‘right-angled triangles’ and the angle properties of these triangles",
+"4.2F-A": "recognise and give the names of polygons",
+"4.2F-B": "understand and use the term ‘quadrilateral’ and the angle sum property of quadrilaterals",
+"4.2F-C": "understand and use the properties of the parallelogram, rectangle, square, rhombus, trapezium and kite",
+"4.2F-D": "understand the term ‘regular polygon’ and calculate interior and exterior angles of regular polygons",
+"4.2F-E": "understand and use the angle sum of polygons",
+"4.2F-F": "understand congruence as meaning the same shape and size",
+"4.2F-G": "understand that two or more polygons with the same shape and size are said to be congruent to each other",
+"4.3F-A": "identify any lines of symmetry and the order of rotational symmetry of a given two-dimensional figure",
+"4.7F-A": "give informal reasons, where required, when arriving at numerical solutions to geometrical problems",
+"4.7H-A": "provide reasons, using standard geometrical statements, to support numerical values for angles obtained in any geometrical context involving lines, polygons and circles"
+},
+"levels": {
+"4.1F-A": "Both tiers",
+"4.1F-B": "Both tiers",
+"4.1F-C": "Both tiers",
+"4.1F-D": "Both tiers",
+"4.2F-A": "Both tiers",
+"4.2F-B": "Both tiers",
+"4.2F-C": "Both tiers",
+"4.2F-D": "Both tiers",
+"4.2F-E": "Both tiers",
+"4.2F-F": "Both tiers",
+"4.2F-G": "Both tiers",
+"4.3F-A": "Both tiers",
+"4.7F-A": "Both tiers",
+"4.7H-A": "Higher only"
+},
+"parts": 54,
+"marks": 200,
+"papers": [
+"Paper 1H",
+"Paper 1HR",
+"Paper 2H",
+"Paper 2HR"
+]
+},
+{
+"slug": "constructions-and-loci",
+"name": "Constructions, loci, plans and elevations",
+"strand": "Geometry",
+"statements": [
+"4.5F-A",
+"4.5F-B",
+"4.5F-C",
+"4.5F-D"
+],
+"statementText": {
+"4.5F-A": "measure and draw lines to the nearest millimetre",
+"4.5F-B": "construct triangles and other two-dimensional shapes using a combination of a ruler, a protractor and compasses",
+"4.5F-C": "solve problems using scale drawings",
+"4.5F-D": "use straight edge and compasses to: (i) construct the perpendicular bisector of a line segment (ii) construct the bisector of an angle"
+},
+"levels": {
+"4.5F-A": "Both tiers",
+"4.5F-B": "Both tiers",
+"4.5F-C": "Both tiers",
+"4.5F-D": "Both tiers"
+},
+"parts": 12,
+"marks": 25,
+"papers": [
+"Paper 1H",
+"Paper 1HR",
+"Paper 2H",
+"Paper 2HR"
+]
+},
+{
+"slug": "congruence-and-similarity",
+"name": "Congruence and similarity",
+"strand": "Geometry",
+"statements": [
+"4.11F-A",
+"4.11F-B",
+"4.11H-A",
+"4.11H-B",
+"4.11H-C"
+],
+"statementText": {
+"4.11F-A": "understand and use the geometrical properties that similar figures have corresponding lengths in the same ratio but corresponding angles remain unchanged",
+"4.11F-B": "use and interpret maps and scale drawings",
+"4.11H-A": "understand that areas of similar figures are in the ratio of the square of corresponding sides",
+"4.11H-B": "understand that volumes of similar figures are in the ratio of the cube of corresponding sides",
+"4.11H-C": "use areas and volumes of similar figures in solving problems"
+},
+"levels": {
+"4.11F-A": "Both tiers",
+"4.11F-B": "Both tiers",
+"4.11H-A": "Higher only",
+"4.11H-B": "Higher only",
+"4.11H-C": "Higher only"
+},
+"parts": 44,
+"marks": 130,
+"papers": [
+"Paper 1H",
+"Paper 1HR",
+"Paper 2H",
+"Paper 2HR"
+]
+},
+{
+"slug": "transformations",
+"name": "Transformations: rotation, reflection, translation, enlargement",
+"strand": "Geometry",
+"statements": [
+"5.2F-A",
+"5.2F-B",
+"5.2F-C",
+"5.2F-D",
+"5.2F-E",
+"5.2F-F",
+"5.2F-G",
+"5.2F-H",
+"5.2F-I",
+"5.2F-J",
+"5.2F-K",
+"5.2F-L",
+"5.2F-M"
+],
+"statementText": {
+"5.2F-A": "understand that rotations are specified by a centre and an angle",
+"5.2F-B": "rotate a shape about a point through a given angle",
+"5.2F-C": "recognise that an anti-clockwise rotation is a positive angle of rotation and a clockwise rotation is a negative angle of rotation",
+"5.2F-D": "understand that reflections are specified by a mirror line",
+"5.2F-E": "construct a mirror line given an object and reflect a shape given a mirror line",
+"5.2F-F": "understand that translations are specified by a distance and direction",
+"5.2F-G": "translate a shape",
+"5.2F-H": "understand and use column vectors in translations",
+"5.2F-I": "understand that rotations, reflections and translations preserve length and angle so that a transformed shape under any of these transformations remains congruent to the original shape",
+"5.2F-J": "understand that enlargements are specified by a centre and a scale factor",
+"5.2F-K": "understand that enlargements preserve angles and not lengths",
+"5.2F-L": "enlarge a shape given the scale factor",
+"5.2F-M": "identify and give complete descriptions of transformations"
+},
+"levels": {
+"5.2F-A": "Both tiers",
+"5.2F-B": "Both tiers",
+"5.2F-C": "Both tiers",
+"5.2F-D": "Both tiers",
+"5.2F-E": "Both tiers",
+"5.2F-F": "Both tiers",
+"5.2F-G": "Both tiers",
+"5.2F-H": "Both tiers",
+"5.2F-I": "Both tiers",
+"5.2F-J": "Both tiers",
+"5.2F-K": "Both tiers",
+"5.2F-L": "Both tiers",
+"5.2F-M": "Both tiers"
+},
+"parts": 26,
+"marks": 53,
+"papers": [
+"Paper 1H",
+"Paper 1HR",
+"Paper 2H",
+"Paper 2HR"
+]
+},
+{
+"slug": "circle-theorems",
+"name": "Circle theorems",
+"strand": "Geometry",
+"statements": [
+"4.6F-A",
+"4.6F-B",
+"4.6H-A",
+"4.6H-B",
+"4.6H-C"
+],
+"statementText": {
+"4.6F-A": "recognise the terms ‘centre’, ‘radius’, ‘chord’, ‘diameter’, ‘circumference’, ‘tangent’, ‘arc’, ‘sector’ and ‘segment’ of a circle",
+"4.6F-B": "understand chord and tangent properties of circles",
+"4.6H-A": "understand and use the internal and external intersecting chord properties",
+"4.6H-B": "recognise the term ‘cyclic quadrilateral’",
+"4.6H-C": "understand and use angle properties of the circle including: (i) angle subtended by an arc at the centre of a circle is twice the angle subtended at any point on the remaining part of the circumference (ii) angle subtended at the circumference by a diameter is a right angle (iii) angles in the same segment are equal (iv) the sum of the opposite angles of a cyclic quadrilateral is 180° (v) the alternate segment theorem"
+},
+"levels": {
+"4.6F-A": "Both tiers",
+"4.6F-B": "Both tiers",
+"4.6H-A": "Higher only",
+"4.6H-B": "Higher only",
+"4.6H-C": "Higher only"
+},
+"parts": 49,
+"marks": 152,
+"papers": [
+"Paper 1H",
+"Paper 1HR",
+"Paper 2H",
+"Paper 2HR"
+]
+},
+{
+"slug": "area-and-perimeter",
+"name": "Area, perimeter, circles, arcs and sectors",
+"strand": "Geometry",
+"statements": [
+"4.9F-A",
+"4.9F-B",
+"4.9F-C",
+"4.9F-D",
+"4.9F-E",
+"4.9H-A"
+],
+"statementText": {
+"4.9F-A": "convert measurements within the metric system to include linear and area units",
+"4.9F-B": "find the perimeter of shapes made from triangles and rectangles",
+"4.9F-C": "find the area of simple shapes using the formulae for the areas of triangles and rectangles",
+"4.9F-D": "find the area of parallelograms and trapezia",
+"4.9F-E": "find circumferences and areas of circles using relevant formulae; find perimeters and areas of semicircles",
+"4.9H-A": "find perimeters and areas of sectors of circles"
+},
+"levels": {
+"4.9F-A": "Both tiers",
+"4.9F-B": "Both tiers",
+"4.9F-C": "Both tiers",
+"4.9F-D": "Both tiers",
+"4.9F-E": "Both tiers",
+"4.9H-A": "Higher only"
+},
+"parts": 71,
+"marks": 308,
+"papers": [
+"Paper 1H",
+"Paper 1HR",
+"Paper 2H",
+"Paper 2HR"
+]
+},
+{
+"slug": "volume-and-surface-area",
+"name": "Volume and surface area",
+"strand": "Geometry",
+"statements": [
+"4.10F-A",
+"4.10F-B",
+"4.10F-C",
+"4.10F-D",
+"4.10F-E",
+"4.10H-A"
+],
+"statementText": {
+"4.10F-A": "recognise and give the names of solids",
+"4.10F-B": "understand the terms ‘face’, ‘edge’ and ‘vertex’ in the context of 3D solids",
+"4.10F-C": "find the surface area of simple shapes using the area formulae for triangles and rectangles",
+"4.10F-D": "find the surface area of a cylinder",
+"4.10F-E": "find the volume of prisms, including cuboids and cylinders, using an appropriate formula",
+"4.10H-A": "find the surface area and volume of a sphere and a right circular cone using relevant formulae"
+},
+"levels": {
+"4.10F-A": "Both tiers",
+"4.10F-B": "Both tiers",
+"4.10F-C": "Both tiers",
+"4.10F-D": "Both tiers",
+"4.10F-E": "Both tiers",
+"4.10H-A": "Higher only"
+},
+"parts": 50,
+"marks": 216,
+"papers": [
+"Paper 1H",
+"Paper 1HR",
+"Paper 2H",
+"Paper 2HR"
+]
+},
+{
+"slug": "pythagoras-and-trigonometry",
+"name": "Pythagoras and right-angled trigonometry, including 3D",
+"strand": "Geometry",
+"statements": [
+"4.8F-A",
+"4.8F-B",
+"4.8F-C",
+"4.8H-B",
+"4.8H-D",
+"4.8H-F"
+],
+"statementText": {
+"4.8F-A": "know, understand and use Pythagoras’ theorem in two dimensions",
+"4.8F-B": "know, understand and use sine, cosine and tangent of acute angles to determine lengths and angles of a right-angled triangle",
+"4.8F-C": "apply trigonometrical methods to solve problems in two dimensions",
+"4.8H-B": "understand and use angles of elevation and depression",
+"4.8H-D": "use Pythagoras’ theorem in three dimensions",
+"4.8H-F": "apply trigonometrical methods to solve problems in three dimensions, including finding the angle between a line and a plane"
+},
+"levels": {
+"4.8F-A": "Both tiers",
+"4.8F-B": "Both tiers",
+"4.8F-C": "Both tiers",
+"4.8H-B": "Higher only",
+"4.8H-D": "Higher only",
+"4.8H-F": "Higher only"
+},
+"parts": 95,
+"marks": 397,
+"papers": [
+"Paper 1H",
+"Paper 1HR",
+"Paper 2H",
+"Paper 2HR"
+]
+},
+{
+"slug": "sine-and-cosine-rules",
+"name": "Sine rule, cosine rule and ½ab sin C",
+"strand": "Geometry",
+"statements": [
+"4.8H-C",
+"4.8H-E"
+],
+"statementText": {
+"4.8H-C": "understand and use the sine and cosine rules for any triangle",
+"4.8H-E": "understand and use the formula 1 ab sin C 2 for the area of a triangle"
+},
+"levels": {
+"4.8H-C": "Higher only",
+"4.8H-E": "Higher only"
+},
+"parts": 43,
+"marks": 201,
+"papers": [
+"Paper 1H",
+"Paper 1HR",
+"Paper 2H",
+"Paper 2HR"
+]
+},
+{
+"slug": "trigonometric-graphs-and-equations",
+"name": "Trigonometric graphs, equations and exact values",
+"strand": "Geometry",
+"statements": [
+"4.8H-A"
+],
+"statementText": {
+"4.8H-A": "understand and use sine, cosine and tangent of obtuse angles"
+},
+"levels": {
+"4.8H-A": "Higher only"
+},
+"parts": 1,
+"marks": 6,
+"papers": [
+"Paper 2H"
+]
+},
+{
+"slug": "vectors",
+"name": "Vectors",
+"strand": "Geometry",
+"statements": [
+"5.1H-A",
+"5.1H-B",
+"5.1H-C",
+"5.1H-D",
+"5.1H-E",
+"5.1H-F",
+"5.1H-G"
+],
+"statementText": {
+"5.1H-A": "understand that a vector has both magnitude and direction",
+"5.1H-B": "understand and use vector notation including column vectors",
+"5.1H-C": "multiply vectors by scalar quantities",
+"5.1H-D": "add and subtract vectors",
+"5.1H-E": "calculate the modulus (magnitude) of a vector",
+"5.1H-F": "find the resultant of two or more vectors",
+"5.1H-G": "apply vector methods for simple geometrical proofs"
+},
+"levels": {
+"5.1H-A": "Higher only",
+"5.1H-B": "Higher only",
+"5.1H-C": "Higher only",
+"5.1H-D": "Higher only",
+"5.1H-E": "Higher only",
+"5.1H-F": "Higher only",
+"5.1H-G": "Higher only"
+},
+"parts": 46,
+"marks": 143,
+"papers": [
+"Paper 1H",
+"Paper 1HR",
+"Paper 2H",
+"Paper 2HR"
+]
+},
+{
+"slug": "probability",
+"name": "Probability, relative frequency and expected outcomes",
+"strand": "Probability",
+"statements": [
+"6.3F-A",
+"6.3F-B",
+"6.3F-C",
+"6.3F-D",
+"6.3F-E",
+"6.3F-F",
+"6.3F-G",
+"6.3F-H",
+"6.3H-D"
+],
+"statementText": {
+"6.3F-A": "understand the language of probability",
+"6.3F-B": "understand and use the probability scale P(certainty) = 1",
+"6.3F-C": "understand and use estimates or measures of probability from theoretical models",
+"6.3F-D": "find probabilities from a Venn diagram",
+"6.3F-E": "understand the concepts of a sample space and an event, and how the probability of an event happening can be determined from the sample space",
+"6.3F-F": "list all the outcomes for single events and for two successive events in a systematic way",
+"6.3F-G": "estimate probabilities from previously collected data",
+"6.3F-H": "calculate the probability of the complement of an event happening",
+"6.3H-D": "apply probability to simple problems"
+},
+"levels": {
+"6.3F-A": "Both tiers",
+"6.3F-B": "Both tiers",
+"6.3F-C": "Both tiers",
+"6.3F-D": "Both tiers",
+"6.3F-E": "Both tiers",
+"6.3F-F": "Both tiers",
+"6.3F-G": "Both tiers",
+"6.3F-H": "Both tiers",
+"6.3H-D": "Higher only"
+},
+"parts": 54,
+"marks": 145,
+"papers": [
+"Paper 1H",
+"Paper 1HR",
+"Paper 2H",
+"Paper 2HR"
+]
+},
+{
+"slug": "tree-diagrams-and-conditional-probability",
+"name": "Tree diagrams, combined events and conditional probability",
+"strand": "Probability",
+"statements": [
+"6.3H-A",
+"6.3H-B",
+"6.3H-C"
+],
+"statementText": {
+"6.3H-A": "draw and use tree diagrams",
+"6.3H-B": "determine the probability that two or more independent events will occur",
+"6.3H-C": "use simple conditional probability when combining events"
+},
+"levels": {
+"6.3H-A": "Higher only",
+"6.3H-B": "Higher only",
+"6.3H-C": "Higher only"
+},
+"parts": 91,
+"marks": 257,
+"papers": [
+"Paper 1H",
+"Paper 1HR",
+"Paper 2H",
+"Paper 2HR"
+]
+},
+{
+"slug": "averages-and-spread",
+"name": "Averages, range, quartiles and sampling",
+"strand": "Statistics",
+"statements": [
+"6.2F-A",
+"6.2F-B",
+"6.2F-C",
+"6.2F-D",
+"6.2H-A",
+"6.2H-B",
+"6.2H-C",
+"6.2H-D"
+],
+"statementText": {
+"6.2F-A": "understand the concept of average",
+"6.2F-B": "calculate the mean, median, mode and range for a discrete data set",
+"6.2F-C": "calculate an estimate for the mean for grouped data",
+"6.2F-D": "identify the modal class for grouped data",
+"6.2H-A": "estimate the median from a cumulative frequency diagram",
+"6.2H-B": "understand the concept of a measure of spread",
+"6.2H-C": "find the interquartile range from a discrete data set",
+"6.2H-D": "estimate the interquartile range from a cumulative frequency diagram"
+},
+"levels": {
+"6.2F-A": "Both tiers",
+"6.2F-B": "Both tiers",
+"6.2F-C": "Both tiers",
+"6.2F-D": "Both tiers",
+"6.2H-A": "Higher only",
+"6.2H-B": "Higher only",
+"6.2H-C": "Higher only",
+"6.2H-D": "Higher only"
+},
+"parts": 88,
+"marks": 228,
+"papers": [
+"Paper 1H",
+"Paper 1HR",
+"Paper 2H",
+"Paper 2HR"
+]
+},
+{
+"slug": "charts-and-diagrams",
+"name": "Charts, tables and frequency polygons",
+"strand": "Statistics",
+"statements": [
+"6.1F-A",
+"6.1F-B",
+"6.1F-C"
+],
+"statementText": {
+"6.1F-A": "use different methods of presenting data Pictograms, bar charts",
+"6.1F-B": "use appropriate methods of tabulation to enable the construction of statistical diagrams",
+"6.1F-C": "interpret statistical diagrams"
+},
+"levels": {
+"6.1F-A": "Both tiers",
+"6.1F-B": "Both tiers",
+"6.1F-C": "Both tiers"
+},
+"parts": 5,
+"marks": 10,
+"papers": [
+"Paper 1HR",
+"Paper 2H"
+]
+},
+{
+"slug": "histograms",
+"name": "Histograms",
+"strand": "Statistics",
+"statements": [
+"6.1H-A"
+],
+"statementText": {
+"6.1H-A": "construct and interpret histograms"
+},
+"levels": {
+"6.1H-A": "Higher only"
+},
+"parts": 32,
+"marks": 99,
+"papers": [
+"Paper 1H",
+"Paper 1HR",
+"Paper 2H",
+"Paper 2HR"
+]
+},
+{
+"slug": "cumulative-frequency-and-box-plots",
+"name": "Cumulative frequency and box plots",
+"strand": "Statistics",
+"statements": [
+"6.1H-B",
+"6.1H-C"
+],
+"statementText": {
+"6.1H-B": "construct cumulative frequency diagrams from tabulated data",
+"6.1H-C": "use cumulative frequency diagrams"
+},
+"levels": {
+"6.1H-B": "Higher only",
+"6.1H-C": "Higher only"
+},
+"parts": 93,
+"marks": 179,
+"papers": [
+"Paper 1H",
+"Paper 1HR",
+"Paper 2H",
+"Paper 2HR"
+]
+}
+]

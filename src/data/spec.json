@@ -1,0 +1,1160 @@
+[
+{
+"code": "N-1",
+"title": "Structure and calculation",
+"area": "Number",
+"statements": [
+{
+"id": "N1",
+"short": "Order positive and negative integers, decimals and fractions",
+"text": "order positive and negative integers, decimals and fractions; use the symbols =, ≠, <, >, ≤, ≥",
+"guidance": "",
+"level": "Both tiers",
+"aLevelPart": "",
+"topics": [
+"fractions-and-decimals"
+]
+},
+{
+"id": "N2",
+"short": "Apply the four operations, including formal written methods, to …",
+"text": "apply the four operations, including formal written methods, to integers, decimals and simple fractions (proper and improper), and mixed numbers – all both positive and negative; understand and use place value (e.g. when working with very large or very small numbers, and when calculating with decimals)",
+"guidance": "",
+"level": "Both tiers",
+"aLevelPart": "",
+"topics": [
+"fractions-and-decimals"
+]
+},
+{
+"id": "N3",
+"short": "Recognise and use relationships between operations, including in…",
+"text": "recognise and use relationships between operations, including inverse operations (e.g. cancellation to simplify calculations and expressions); use conventional notation for priority of operations, including brackets, powers, roots and reciprocals",
+"guidance": "",
+"level": "Both tiers",
+"aLevelPart": "",
+"topics": [
+"fractions-and-decimals"
+]
+},
+{
+"id": "N4",
+"short": "Use the concepts and vocabulary of prime numbers, factors",
+"text": "use the concepts and vocabulary of prime numbers, factors (divisors), multiples, common factors, common multiples, highest common factor, lowest common multiple, prime factorisation, including using product notation and the unique factorisation theorem",
+"guidance": "",
+"level": "Both tiers",
+"aLevelPart": "",
+"topics": [
+"types-of-number"
+]
+},
+{
+"id": "N5",
+"short": "Apply systematic listing strategies, including use of the produc…",
+"text": "apply systematic listing strategies, including use of the product rule for counting (i.e. if there are m ways of doing one task and for each of these, there are n ways of doing another task, then the total number of ways the two tasks can be done is m × n ways)",
+"guidance": "",
+"level": "Partly Higher only",
+"aLevelPart": "including use of the product rule for counting (i.e. if there are m ways of doing one task and for each of these, there are n ways of doing another task, then the total number of ways the two tasks can be done is m × n ways)",
+"topics": [
+"counting-and-listing"
+]
+},
+{
+"id": "N6",
+"short": "Use positive integer powers and associated real roots",
+"text": "use positive integer powers and associated real roots (square, cube and higher), recognise powers of 2, 3, 4, 5; estimate powers and roots of any given positive number",
+"guidance": "",
+"level": "Partly Higher only",
+"aLevelPart": "estimate powers and roots of any given positive number",
+"topics": [
+"indices"
+]
+},
+{
+"id": "N7",
+"short": "Calculate with roots, and with integer and fractional indices",
+"text": "calculate with roots, and with integer and fractional indices",
+"guidance": "",
+"level": "Partly Higher only",
+"aLevelPart": "and fractional",
+"topics": [
+"indices"
+]
+},
+{
+"id": "N8",
+"short": "Calculate exactly with fractions, surds and multiples of π",
+"text": "calculate exactly with fractions, surds and multiples of π; simplify surd expressions involving squares (e.g. √12 = √(4 × 3) = √4 × √3 = 2√3) and rationalise denominators",
+"guidance": "",
+"level": "Partly Higher only",
+"aLevelPart": "surds simplify surd expressions involving squares (e.g. √12 = √(4 × 3) = √4 × √3 = 2√3) and rationalise denominators",
+"topics": [
+"surds"
+]
+},
+{
+"id": "N9",
+"short": "Calculate with and interpret standard form A × 10n, where 1 ≤ A …",
+"text": "calculate with and interpret standard form A × 10n, where 1 ≤ A < 10 and n is an integer",
+"guidance": "",
+"level": "Both tiers",
+"aLevelPart": "",
+"topics": [
+"standard-form"
+]
+}
+]
+},
+{
+"code": "N-2",
+"title": "Fractions, decimals and percentages",
+"area": "Number",
+"statements": [
+{
+"id": "N10",
+"short": "Work interchangeably with terminating decimals and their corresp…",
+"text": "work interchangeably with terminating decimals and their corresponding fractions (such as 3.5 and 7 2 or 0.375 or 3 8 ); change recurring decimals into their corresponding fractions and vice versa",
+"guidance": "",
+"level": "Partly Higher only",
+"aLevelPart": "change recurring decimals into their corresponding fractions and vice versa",
+"topics": [
+"recurring-decimals"
+]
+},
+{
+"id": "N11",
+"short": "Identify and work with fractions in ratio problems",
+"text": "identify and work with fractions in ratio problems",
+"guidance": "",
+"level": "Both tiers",
+"aLevelPart": "",
+"topics": [
+"ratio"
+]
+},
+{
+"id": "N12",
+"short": "Interpret fractions and percentages as operators",
+"text": "interpret fractions and percentages as operators",
+"guidance": "",
+"level": "Both tiers",
+"aLevelPart": "",
+"topics": [
+"percentages"
+]
+}
+]
+},
+{
+"code": "N-3",
+"title": "Measures and accuracy",
+"area": "Number",
+"statements": [
+{
+"id": "N13",
+"short": "Use standard units of mass, length, time, money and other measur…",
+"text": "use standard units of mass, length, time, money and other measures (including standard compound measures) using decimal quantities where appropriate",
+"guidance": "",
+"level": "Both tiers",
+"aLevelPart": "",
+"topics": [
+"compound-measures-and-units"
+]
+},
+{
+"id": "N14",
+"short": "Estimate answers",
+"text": "estimate answers; check calculations using approximation and estimation, including answers obtained using technology",
+"guidance": "",
+"level": "Both tiers",
+"aLevelPart": "",
+"topics": [
+"estimation-and-rounding"
+]
+},
+{
+"id": "N15",
+"short": "Round numbers and measures to an appropriate degree of accuracy",
+"text": "round numbers and measures to an appropriate degree of accuracy (e.g. to a specified number of decimal places or significant figures); use inequality notation to specify simple error intervals due to truncation or rounding",
+"guidance": "",
+"level": "Both tiers",
+"aLevelPart": "",
+"topics": [
+"estimation-and-rounding"
+]
+},
+{
+"id": "N16",
+"short": "Apply and interpret limits of accuracy, including upper and lowe…",
+"text": "apply and interpret limits of accuracy, including upper and lower bounds",
+"guidance": "",
+"level": "Partly Higher only",
+"aLevelPart": "including upper and lower bounds",
+"topics": [
+"bounds"
+]
+}
+]
+},
+{
+"code": "A-1",
+"title": "Notation, vocabulary and manipulation",
+"area": "Algebra",
+"statements": [
+{
+"id": "A1",
+"short": "Use and interpret algebraic manipulation, including",
+"text": "use and interpret algebraic manipulation, including: • ab in place of a × b • 3y in place of y + y + y and 3 × y • a2 in place of a × a, a3 in place of a × a × a, a2b in place of a × a × b • a b in place of a ÷ b ● coefficients written as fractions rather than as decimals ● brackets",
+"guidance": "",
+"level": "Both tiers",
+"aLevelPart": "",
+"topics": [
+"expressions-and-substitution"
+]
+},
+{
+"id": "A2",
+"short": "Substitute numerical values into formulae and expressions, inclu…",
+"text": "substitute numerical values into formulae and expressions, including scientific formulae",
+"guidance": "",
+"level": "Both tiers",
+"aLevelPart": "",
+"topics": [
+"expressions-and-substitution"
+]
+},
+{
+"id": "A3",
+"short": "Understand and use the concepts and vocabulary of expressions, e…",
+"text": "understand and use the concepts and vocabulary of expressions, equations, formulae, identities, inequalities, terms and factors",
+"guidance": "",
+"level": "Both tiers",
+"aLevelPart": "",
+"topics": [
+"expressions-and-substitution"
+]
+},
+{
+"id": "A4",
+"short": "Simplify and manipulate algebraic expressions",
+"text": "simplify and manipulate algebraic expressions (including those involving surds and algebraic fractions) by: ● collecting like terms ● multiplying a single term over a bracket ● taking out common factors ● expanding products of two or more binomials ● factorising quadratic expressions of the form x2 + bx + c, including the difference of two squares; factorising quadratic expressions of the form ax2 + bx + c ● simplifying expressions involving sums, products and powers, including the laws of indices",
+"guidance": "",
+"level": "Partly Higher only",
+"aLevelPart": "and algebraic fractions or more factorising quadratic expressions of the form ax 2 + bx + c",
+"topics": [
+"expanding-and-factorising"
+]
+},
+{
+"id": "A5",
+"short": "Understand and use standard mathematical formulae",
+"text": "understand and use standard mathematical formulae; rearrange formulae to change the subject",
+"guidance": "",
+"level": "Both tiers",
+"aLevelPart": "",
+"topics": [
+"rearranging-formulae"
+]
+},
+{
+"id": "A6",
+"short": "Know the difference between an equation and an identity",
+"text": "know the difference between an equation and an identity; argue mathematically to show algebraic expressions are equivalent, and use algebra to support and construct arguments and proofs",
+"guidance": "",
+"level": "Partly Higher only",
+"aLevelPart": "and proofs",
+"topics": [
+"algebraic-proof"
+]
+},
+{
+"id": "A7",
+"short": "Where appropriate, interpret simple expressions as functions wit…",
+"text": "where appropriate, interpret simple expressions as functions with inputs and outputs; interpret the reverse process as the ‘inverse function’; interpret the succession of two functions as a ‘composite function’ (the use of formal function notation is expected)",
+"guidance": "",
+"level": "Partly Higher only",
+"aLevelPart": "; interpret the reverse process as the ‘inverse function’; interpret the succession of two functions as a ‘composite function’ (the use of formal function notation is expected)",
+"topics": [
+"functions"
+]
+}
+]
+},
+{
+"code": "A-2",
+"title": "Graphs",
+"area": "Algebra",
+"statements": [
+{
+"id": "A8",
+"short": "Work with coordinates in all four quadrants",
+"text": "work with coordinates in all four quadrants",
+"guidance": "",
+"level": "Both tiers",
+"aLevelPart": "",
+"topics": [
+"straight-line-graphs"
+]
+},
+{
+"id": "A9",
+"short": "Plot graphs of equations that correspond to straight-line graphs…",
+"text": "plot graphs of equations that correspond to straight-line graphs in the coordinate plane; use the form y = mx + c to identify parallel and perpendicular lines; find the equation of the line through two given points or through one point with a given gradient",
+"guidance": "",
+"level": "Partly Higher only",
+"aLevelPart": "and perpendicular lines",
+"topics": [
+"straight-line-graphs"
+]
+},
+{
+"id": "A10",
+"short": "Identify and interpret gradients and intercepts of linear functi…",
+"text": "identify and interpret gradients and intercepts of linear functions graphically and algebraically",
+"guidance": "",
+"level": "Both tiers",
+"aLevelPart": "",
+"topics": [
+"straight-line-graphs"
+]
+},
+{
+"id": "A11",
+"short": "Identify and interpret roots, intercepts, turning points of quad…",
+"text": "identify and interpret roots, intercepts, turning points of quadratic functions graphically; deduce roots algebraically and turning points by completing the square",
+"guidance": "",
+"level": "Partly Higher only",
+"aLevelPart": "and turning points by completing the square",
+"topics": [
+"graphs-of-functions"
+]
+},
+{
+"id": "A12",
+"short": "Recognise, sketch and interpret graphs of linear functions, quad…",
+"text": "recognise, sketch and interpret graphs of linear functions, quadratic functions, simple cubic functions, the reciprocal function 1 y x = with x ≠ 0, exponential functions y = kx for positive values of k, and the trigonometric functions (with arguments in degrees) y = sin x, y = cos x and y = tan x for angles of any size",
+"guidance": "",
+"level": "Partly Higher only",
+"aLevelPart": "exponential functions y = k x for positive values of k , and the trigonometric functions (with arguments in degrees) y = sin x , y = cos x and y = tan x for angles of any size",
+"topics": [
+"graphs-of-functions"
+]
+},
+{
+"id": "A13",
+"short": "Sketch translations and reflections of a given function",
+"text": "sketch translations and reflections of a given function",
+"guidance": "",
+"level": "Higher only",
+"aLevelPart": "sketch translations and reflections of a given function",
+"topics": [
+"graph-transformations"
+]
+},
+{
+"id": "A14",
+"short": "Plot and interpret graphs",
+"text": "plot and interpret graphs (including reciprocal graphs and exponential graphs) and graphs of non-standard functions in real contexts to find approximate solutions to problems such as simple kinematic problems involving distance, speed and acceleration",
+"guidance": "",
+"level": "Partly Higher only",
+"aLevelPart": "and exponential graphs",
+"topics": [
+"graphs-of-functions"
+]
+},
+{
+"id": "A15",
+"short": "Calculate or estimate gradients of graphs and areas under graphs",
+"text": "calculate or estimate gradients of graphs and areas under graphs (including quadratic and other non-linear graphs), and interpret results in cases such as distance-time graphs, velocity-time graphs and graphs in financial contexts (this does not include calculus)",
+"guidance": "",
+"level": "Higher only",
+"aLevelPart": "calculate or estimate gradients of graphs and areas under graphs (including quadratic and other non-linear graphs), and interpret results in cases such as distance-time graphs, velocity-time graphs and graphs in financial contexts (this does not include calculus)",
+"topics": [
+"real-life-graphs"
+]
+},
+{
+"id": "A16",
+"short": "Recognise and use the equation of a circle with centre at the or…",
+"text": "recognise and use the equation of a circle with centre at the origin; find the equation of a tangent to a circle at a given point",
+"guidance": "",
+"level": "Higher only",
+"aLevelPart": "recognise and use the equation of a circle with centre at the origin; find the equation of a tangent to a circle at a given point",
+"topics": [
+"graphs-of-functions"
+]
+}
+]
+},
+{
+"code": "A-3",
+"title": "Solving equations and inequalities",
+"area": "Algebra",
+"statements": [
+{
+"id": "A17",
+"short": "Solve linear equations in one unknown algebraically",
+"text": "solve linear equations in one unknown algebraically (including those with the unknown on both sides of the equation); find approximate solutions using a graph",
+"guidance": "",
+"level": "Both tiers",
+"aLevelPart": "",
+"topics": [
+"linear-equations"
+]
+},
+{
+"id": "A18",
+"short": "Solve quadratic equations",
+"text": "solve quadratic equations (including those that require rearrangement) algebraically by factorising, by completing the square and by using the quadratic formula; find approximate solutions using a graph",
+"guidance": "",
+"level": "Partly Higher only",
+"aLevelPart": "including those that require rearrangement by completing the square and by using the quadratic formula",
+"topics": [
+"quadratic-equations"
+]
+},
+{
+"id": "A19",
+"short": "Solve two simultaneous equations in two variables",
+"text": "solve two simultaneous equations in two variables (linear/linear or linear/quadratic) algebraically; find approximate solutions using a graph",
+"guidance": "",
+"level": "Partly Higher only",
+"aLevelPart": "or linear/quadratic",
+"topics": [
+"simultaneous-equations"
+]
+},
+{
+"id": "A20",
+"short": "Find approximate solutions to equations numerically using iterat…",
+"text": "find approximate solutions to equations numerically using iteration",
+"guidance": "",
+"level": "Higher only",
+"aLevelPart": "find approximate solutions to equations numerically using iteration",
+"topics": [
+"iteration"
+]
+},
+{
+"id": "A21",
+"short": "Translate simple situations or procedures into algebraic express…",
+"text": "translate simple situations or procedures into algebraic expressions or formulae; derive an equation (or two simultaneous equations), solve the equation(s) and interpret the solution",
+"guidance": "",
+"level": "Both tiers",
+"aLevelPart": "",
+"topics": [
+"linear-equations"
+]
+},
+{
+"id": "A22",
+"short": "Solve linear inequalities in one or two variable",
+"text": "solve linear inequalities in one or two variable(s), and quadratic inequalities in one variable; represent the solution set on a number line, using set notation and on a graph",
+"guidance": "",
+"level": "Partly Higher only",
+"aLevelPart": "or two (s) and quadratic inequalities in one variable; using set notation and on a graph",
+"topics": [
+"inequalities"
+]
+}
+]
+},
+{
+"code": "A-4",
+"title": "Sequences",
+"area": "Algebra",
+"statements": [
+{
+"id": "A23",
+"short": "Generate terms of a sequence from either a term-to-term or a pos…",
+"text": "generate terms of a sequence from either a term-to-term or a position-to- term rule",
+"guidance": "",
+"level": "Both tiers",
+"aLevelPart": "",
+"topics": [
+"sequences"
+]
+},
+{
+"id": "A24",
+"short": "Recognise and use sequences of triangular, square and cube numbe…",
+"text": "recognise and use sequences of triangular, square and cube numbers, simple arithmetic progressions, Fibonacci type sequences, quadratic sequences, and simple geometric progressions (rn where n is an integer, and r is a rational number > 0 or a surd) and other sequences",
+"guidance": "",
+"level": "Partly Higher only",
+"aLevelPart": "or a surd and other sequences",
+"topics": [
+"sequences"
+]
+},
+{
+"id": "A25",
+"short": "Deduce expressions to calculate the nth term of linear and quadr…",
+"text": "deduce expressions to calculate the nth term of linear and quadratic sequences",
+"guidance": "",
+"level": "Partly Higher only",
+"aLevelPart": "and quadratic",
+"topics": [
+"sequences"
+]
+}
+]
+},
+{
+"code": "R-1",
+"title": "Ratio, proportion and rates of change",
+"area": "Ratio, proportion and rates of change",
+"statements": [
+{
+"id": "R1",
+"short": "Change freely between related standard units",
+"text": "change freely between related standard units (e.g. time, length, area, volume/capacity, mass) and compound units (e.g. speed, rates of pay, prices, density, pressure) in numerical and algebraic contexts",
+"guidance": "",
+"level": "Both tiers",
+"aLevelPart": "",
+"topics": [
+"compound-measures-and-units"
+]
+},
+{
+"id": "R2",
+"short": "Use scale factors, scale diagrams and maps",
+"text": "use scale factors, scale diagrams and maps",
+"guidance": "",
+"level": "Both tiers",
+"aLevelPart": "",
+"topics": [
+"scale-drawings-and-bearings"
+]
+},
+{
+"id": "R3",
+"short": "Express one quantity as a fraction of another, where the fractio…",
+"text": "express one quantity as a fraction of another, where the fraction is less than 1 or greater than 1",
+"guidance": "",
+"level": "Both tiers",
+"aLevelPart": "",
+"topics": [
+"ratio"
+]
+},
+{
+"id": "R4",
+"short": "Use ratio notation, including reduction to simplest form",
+"text": "use ratio notation, including reduction to simplest form",
+"guidance": "",
+"level": "Both tiers",
+"aLevelPart": "",
+"topics": [
+"ratio"
+]
+},
+{
+"id": "R5",
+"short": "Divide a given quantity into two parts in a given part:part or p…",
+"text": "divide a given quantity into two parts in a given part:part or part:whole ratio; express the division of a quantity into two parts as a ratio; apply ratio to real contexts and problems (such as those involving conversion, comparison, scaling, mixing, concentrations)",
+"guidance": "",
+"level": "Both tiers",
+"aLevelPart": "",
+"topics": [
+"ratio"
+]
+},
+{
+"id": "R6",
+"short": "Express a multiplicative relationship between two quantities as …",
+"text": "express a multiplicative relationship between two quantities as a ratio or a fraction",
+"guidance": "",
+"level": "Both tiers",
+"aLevelPart": "",
+"topics": [
+"ratio"
+]
+},
+{
+"id": "R7",
+"short": "Understand and use proportion as equality of ratios",
+"text": "understand and use proportion as equality of ratios",
+"guidance": "",
+"level": "Both tiers",
+"aLevelPart": "",
+"topics": [
+"ratio"
+]
+},
+{
+"id": "R8",
+"short": "Relate ratios to fractions and to linear functions",
+"text": "relate ratios to fractions and to linear functions",
+"guidance": "",
+"level": "Both tiers",
+"aLevelPart": "",
+"topics": [
+"ratio"
+]
+},
+{
+"id": "R9",
+"short": "Define percentage as ‘number of parts per hundred’",
+"text": "define percentage as ‘number of parts per hundred’; interpret percentages and percentage changes as a fraction or a decimal, and interpret these multiplicatively; express one quantity as a percentage of another; compare two quantities using percentages; work with percentages greater than 100%; solve problems involving percentage change, including percentage increase/decrease and original value problems, and simple interest including in financial mathematics",
+"guidance": "",
+"level": "Both tiers",
+"aLevelPart": "",
+"topics": [
+"percentages"
+]
+},
+{
+"id": "R10",
+"short": "Solve problems involving direct and inverse proportion, includin…",
+"text": "solve problems involving direct and inverse proportion, including graphical and algebraic representations",
+"guidance": "",
+"level": "Both tiers",
+"aLevelPart": "",
+"topics": [
+"direct-and-inverse-proportion"
+]
+},
+{
+"id": "R11",
+"short": "Use compound units such as speed, rates of pay, unit pricing, de…",
+"text": "use compound units such as speed, rates of pay, unit pricing, density and pressure",
+"guidance": "",
+"level": "Both tiers",
+"aLevelPart": "",
+"topics": [
+"compound-measures-and-units"
+]
+},
+{
+"id": "R12",
+"short": "Compare lengths, areas and volumes using ratio notation",
+"text": "compare lengths, areas and volumes using ratio notation; make links to similarity (including trigonometric ratios) and scale factors",
+"guidance": "",
+"level": "Both tiers",
+"aLevelPart": "",
+"topics": [
+"congruence-and-similarity"
+]
+},
+{
+"id": "R13",
+"short": "Understand that X is inversely proportional to Y is equivalent t…",
+"text": "understand that X is inversely proportional to Y is equivalent to X is proportional to 1 Y ; construct and interpret equations that describe direct and inverse proportion",
+"guidance": "",
+"level": "Partly Higher only",
+"aLevelPart": "construct and",
+"topics": [
+"direct-and-inverse-proportion"
+]
+},
+{
+"id": "R14",
+"short": "Interpret the gradient of a straight line graph as a rate of cha…",
+"text": "interpret the gradient of a straight line graph as a rate of change; recognise and interpret graphs that illustrate direct and inverse proportion",
+"guidance": "",
+"level": "Both tiers",
+"aLevelPart": "",
+"topics": [
+"real-life-graphs"
+]
+},
+{
+"id": "R15",
+"short": "Interpret the gradient at a point on a curve as the instantaneou…",
+"text": "interpret the gradient at a point on a curve as the instantaneous rate of change; apply the concepts of average and instantaneous rate of change (gradients of chords and tangents) in numerical, algebraic and graphical contexts (this does not include calculus)",
+"guidance": "",
+"level": "Higher only",
+"aLevelPart": "interpret the gradient at a point on a curve as the instantaneous rate of change; apply the concepts of average and instantaneous rate of change (gradients of chords and tangents) in numerical, algebraic and graphical contexts (this does not include calculus)",
+"topics": [
+"real-life-graphs"
+]
+},
+{
+"id": "R16",
+"short": "Set up, solve and interpret the answers in growth and decay prob…",
+"text": "set up, solve and interpret the answers in growth and decay problems, including compound interest and work with general iterative processes",
+"guidance": "",
+"level": "Partly Higher only",
+"aLevelPart": "and work with general iterative processes",
+"topics": [
+"compound-interest-growth-and-decay"
+]
+}
+]
+},
+{
+"code": "G-1",
+"title": "Properties and constructions",
+"area": "Geometry and measures",
+"statements": [
+{
+"id": "G1",
+"short": "Use conventional terms and notations",
+"text": "use conventional terms and notations: points, lines, vertices, edges, planes, parallel lines, perpendicular lines, right angles, polygons, regular polygons and polygons with reflection and/or rotation symmetries; use the standard conventions for labelling and referring to the sides and angles of triangles; draw diagrams from written description",
+"guidance": "",
+"level": "Both tiers",
+"aLevelPart": "",
+"topics": [
+"angles-and-polygons"
+]
+},
+{
+"id": "G2",
+"short": "Use the standard ruler and compass constructions",
+"text": "use the standard ruler and compass constructions (perpendicular bisector of a line segment, constructing a perpendicular to a given line from/at a given point, bisecting a given angle); use these to construct given figures and solve loci problems; know that the perpendicular distance from a point to a line is the shortest distance to the line",
+"guidance": "",
+"level": "Both tiers",
+"aLevelPart": "",
+"topics": [
+"constructions-and-loci"
+]
+},
+{
+"id": "G3",
+"short": "Apply the properties of angles at a point, angles at a point on …",
+"text": "apply the properties of angles at a point, angles at a point on a straight line, vertically opposite angles; understand and use alternate and corresponding angles on parallel lines; derive and use the sum of angles in a triangle (e.g. to deduce and use the angle sum in any polygon, and to derive properties of regular polygons)",
+"guidance": "",
+"level": "Both tiers",
+"aLevelPart": "",
+"topics": [
+"angles-and-polygons"
+]
+},
+{
+"id": "G4",
+"short": "Derive and apply the properties and definitions of",
+"text": "derive and apply the properties and definitions of: special types of quadrilaterals, including square, rectangle, parallelogram, trapezium, kite and rhombus; and triangles and other plane figures using appropriate language",
+"guidance": "",
+"level": "Both tiers",
+"aLevelPart": "",
+"topics": [
+"angles-and-polygons"
+]
+},
+{
+"id": "G5",
+"short": "Use the basic congruence criteria for triangles",
+"text": "use the basic congruence criteria for triangles (SSS, SAS, ASA, RHS)",
+"guidance": "",
+"level": "Both tiers",
+"aLevelPart": "",
+"topics": [
+"congruence-and-similarity"
+]
+},
+{
+"id": "G6",
+"short": "Apply angle facts, triangle congruence, similarity and propertie…",
+"text": "apply angle facts, triangle congruence, similarity and properties of quadrilaterals to conjecture and derive results about angles and sides, including Pythagoras’ theorem and the fact that the base angles of an isosceles triangle are equal, and use known results to obtain simple proofs",
+"guidance": "",
+"level": "Both tiers",
+"aLevelPart": "",
+"topics": [
+"angles-and-polygons"
+]
+},
+{
+"id": "G7",
+"short": "Identify, describe and construct congruent and similar shapes, i…",
+"text": "identify, describe and construct congruent and similar shapes, including on coordinate axes, by considering rotation, reflection, translation and enlargement (including fractional and negative scale factors)",
+"guidance": "",
+"level": "Partly Higher only",
+"aLevelPart": "and negative",
+"topics": [
+"transformations"
+]
+},
+{
+"id": "G8",
+"short": "Describe the changes and invariance achieved by combinations of …",
+"text": "describe the changes and invariance achieved by combinations of rotations, reflections and translations",
+"guidance": "",
+"level": "Higher only",
+"aLevelPart": "describe the changes and invariance achieved by combinations of rotations, reflections and translations",
+"topics": [
+"transformations"
+]
+},
+{
+"id": "G9",
+"short": "Identify and apply circle definitions and properties, including",
+"text": "identify and apply circle definitions and properties, including: centre, radius, chord, diameter, circumference, tangent, arc, sector and segment",
+"guidance": "",
+"level": "Both tiers",
+"aLevelPart": "",
+"topics": [
+"circle-theorems"
+]
+},
+{
+"id": "G10",
+"short": "Apply and prove the standard circle theorems concerning angles, …",
+"text": "apply and prove the standard circle theorems concerning angles, radii, tangents and chords, and use them to prove related results",
+"guidance": "",
+"level": "Higher only",
+"aLevelPart": "apply and prove the standard circle theorems concerning angles, radii, tangents and chords, and use them to prove related results",
+"topics": [
+"circle-theorems"
+]
+},
+{
+"id": "G11",
+"short": "Solve geometrical problems on coordinate axes",
+"text": "solve geometrical problems on coordinate axes",
+"guidance": "",
+"level": "Both tiers",
+"aLevelPart": "",
+"topics": [
+"straight-line-graphs"
+]
+},
+{
+"id": "G12",
+"short": "Identify properties of the faces, surfaces, edges and vertices o…",
+"text": "identify properties of the faces, surfaces, edges and vertices of: cubes, cuboids, prisms, cylinders, pyramids, cones and spheres",
+"guidance": "",
+"level": "Both tiers",
+"aLevelPart": "",
+"topics": [
+"volume-and-surface-area"
+]
+},
+{
+"id": "G13",
+"short": "Construct and interpret plans and elevations of 3D shapes",
+"text": "construct and interpret plans and elevations of 3D shapes",
+"guidance": "",
+"level": "Both tiers",
+"aLevelPart": "",
+"topics": [
+"constructions-and-loci"
+]
+}
+]
+},
+{
+"code": "G-2",
+"title": "Mensuration and calculation",
+"area": "Geometry and measures",
+"statements": [
+{
+"id": "G14",
+"short": "Use standard units of measure and related concepts",
+"text": "use standard units of measure and related concepts (length, area, volume/capacity, mass, time, money, etc.)",
+"guidance": "",
+"level": "Both tiers",
+"aLevelPart": "",
+"topics": [
+"compound-measures-and-units"
+]
+},
+{
+"id": "G15",
+"short": "Measure line segments and angles in geometric figures, including…",
+"text": "measure line segments and angles in geometric figures, including interpreting maps and scale drawings and use of bearings",
+"guidance": "",
+"level": "Both tiers",
+"aLevelPart": "",
+"topics": [
+"scale-drawings-and-bearings"
+]
+},
+{
+"id": "G16",
+"short": "Know and apply formulae to calculate",
+"text": "know and apply formulae to calculate: area of triangles, parallelograms, trapezia; volume of cuboids and other right prisms (including cylinders)",
+"guidance": "",
+"level": "Both tiers",
+"aLevelPart": "",
+"topics": [
+"area-and-perimeter"
+]
+},
+{
+"id": "G17",
+"short": "Know the formulae",
+"text": "know the formulae: circumference of a circle = 2πr = πd , area of a circle = πr2; calculate: perimeters of 2D shapes, including circles; areas of circles and composite shapes; surface area and volume of spheres, pyramids, cones and composite solids",
+"guidance": "",
+"level": "Both tiers",
+"aLevelPart": "",
+"topics": [
+"area-and-perimeter"
+]
+},
+{
+"id": "G18",
+"short": "Calculate arc lengths, angles and areas of sectors of circles",
+"text": "calculate arc lengths, angles and areas of sectors of circles",
+"guidance": "",
+"level": "Both tiers",
+"aLevelPart": "",
+"topics": [
+"area-and-perimeter"
+]
+},
+{
+"id": "G19",
+"short": "Apply the concepts of congruence and similarity, including the r…",
+"text": "apply the concepts of congruence and similarity, including the relationships between lengths, areas and volumes in similar figures",
+"guidance": "",
+"level": "Partly Higher only",
+"aLevelPart": "areas and volumes",
+"topics": [
+"congruence-and-similarity"
+]
+},
+{
+"id": "G20",
+"short": "Know the formulae for",
+"text": "know the formulae for: Pythagoras’ theorem a2 + b2 = c2, and the trigonometric ratios, sin θ = opposite hypotenuse , cos θ = adjacent hypotenuse and tan θ = opposite adjacent ; apply them to find angles and lengths in right-angled triangles and, where possible, general triangles in two and three dimensional figures",
+"guidance": "",
+"level": "Partly Higher only",
+"aLevelPart": "and, where possible, general triangles and three",
+"topics": [
+"pythagoras-and-trigonometry"
+]
+},
+{
+"id": "G21",
+"short": "Know the exact values of sin θ and cos θ for θ = 0°, 30°, 45°, 6…",
+"text": "know the exact values of sin θ and cos θ for θ = 0°, 30°, 45°, 60° and 90°; know the exact value of tan θ for θ = 0°, 30°, 45° and 60°",
+"guidance": "",
+"level": "Both tiers",
+"aLevelPart": "",
+"topics": [
+"trigonometric-graphs-and-equations"
+]
+},
+{
+"id": "G22",
+"short": "Know and apply the sine rule a sin A = b sin B = c sin C , and c…",
+"text": "know and apply the sine rule a sin A = b sin B = c sin C , and cosine rule a2 = b2 + c2 – 2bc cos A, to find unknown lengths and angles",
+"guidance": "",
+"level": "Higher only",
+"aLevelPart": "know and apply the sine rule a sin A = b sin B = c sin C , and cosine rule a 2 = b 2 + c 2 – 2 bc cos A , to find unknown lengths and angles",
+"topics": [
+"sine-and-cosine-rules"
+]
+},
+{
+"id": "G23",
+"short": "Know and apply Area = C ab sin 2 1 to calculate the area, sides …",
+"text": "know and apply Area = C ab sin 2 1 to calculate the area, sides or angles of any triangle",
+"guidance": "",
+"level": "Higher only",
+"aLevelPart": "know and apply Area = C ab sin 2 1 to calculate the area, sides or angles of any triangle",
+"topics": [
+"sine-and-cosine-rules"
+]
+}
+]
+},
+{
+"code": "G-3",
+"title": "Vectors",
+"area": "Geometry and measures",
+"statements": [
+{
+"id": "G24",
+"short": "Describe translations as 2D vectors",
+"text": "describe translations as 2D vectors",
+"guidance": "",
+"level": "Both tiers",
+"aLevelPart": "",
+"topics": [
+"transformations"
+]
+},
+{
+"id": "G25",
+"short": "Apply addition and subtraction of vectors, multiplication of vec…",
+"text": "apply addition and subtraction of vectors, multiplication of vectors by a scalar, and diagrammatic and column representations of vectors; use vectors to construct geometric arguments and proofs",
+"guidance": "",
+"level": "Partly Higher only",
+"aLevelPart": "use vectors to construct geometric arguments and proofs",
+"topics": [
+"vectors"
+]
+}
+]
+},
+{
+"code": "P-1",
+"title": "Probability",
+"area": "Probability",
+"statements": [
+{
+"id": "P1",
+"short": "Record, describe and analyse the frequency of outcomes of probab…",
+"text": "record, describe and analyse the frequency of outcomes of probability experiments using tables and frequency trees",
+"guidance": "",
+"level": "Both tiers",
+"aLevelPart": "",
+"topics": [
+"probability"
+]
+},
+{
+"id": "P2",
+"short": "Apply ideas of randomness, fairness and equally likely events to…",
+"text": "apply ideas of randomness, fairness and equally likely events to calculate expected outcomes of multiple future experiments",
+"guidance": "",
+"level": "Both tiers",
+"aLevelPart": "",
+"topics": [
+"probability"
+]
+},
+{
+"id": "P3",
+"short": "Relate relative expected frequencies to theoretical probability,…",
+"text": "relate relative expected frequencies to theoretical probability, using appropriate language and the 0-1 probability scale",
+"guidance": "",
+"level": "Both tiers",
+"aLevelPart": "",
+"topics": [
+"probability"
+]
+},
+{
+"id": "P4",
+"short": "Apply the property that the probabilities of an exhaustive set o…",
+"text": "apply the property that the probabilities of an exhaustive set of outcomes sum to one; apply the property that the probabilities of an exhaustive set of mutually exclusive events sum to one",
+"guidance": "",
+"level": "Both tiers",
+"aLevelPart": "",
+"topics": [
+"probability"
+]
+},
+{
+"id": "P5",
+"short": "Understand that empirical unbiased samples tend towards theoreti…",
+"text": "understand that empirical unbiased samples tend towards theoretical probability distributions, with increasing sample size",
+"guidance": "",
+"level": "Both tiers",
+"aLevelPart": "",
+"topics": [
+"probability"
+]
+},
+{
+"id": "P6",
+"short": "Enumerate sets and combinations of sets systematically, using ta…",
+"text": "enumerate sets and combinations of sets systematically, using tables, grids, Venn diagrams and tree diagrams",
+"guidance": "",
+"level": "Both tiers",
+"aLevelPart": "",
+"topics": [
+"sets-and-venn-diagrams"
+]
+},
+{
+"id": "P7",
+"short": "Construct theoretical possibility spaces for single and combined…",
+"text": "construct theoretical possibility spaces for single and combined experiments with equally likely outcomes and use these to calculate theoretical probabilities",
+"guidance": "",
+"level": "Both tiers",
+"aLevelPart": "",
+"topics": [
+"probability"
+]
+},
+{
+"id": "P8",
+"short": "Calculate the probability of independent and dependent combined …",
+"text": "calculate the probability of independent and dependent combined events, including using tree diagrams and other representations, and know the underlying assumptions",
+"guidance": "",
+"level": "Both tiers",
+"aLevelPart": "",
+"topics": [
+"tree-diagrams-and-conditional-probability"
+]
+},
+{
+"id": "P9",
+"short": "Calculate and interpret conditional probabilities through repres…",
+"text": "calculate and interpret conditional probabilities through representation using expected frequencies with two-way tables, tree diagrams and Venn diagrams",
+"guidance": "",
+"level": "Higher only",
+"aLevelPart": "calculate and interpret conditional probabilities through representation using expected frequencies with two-way tables, tree diagrams and Venn diagrams",
+"topics": [
+"tree-diagrams-and-conditional-probability"
+]
+}
+]
+},
+{
+"code": "S-1",
+"title": "Statistics",
+"area": "Statistics",
+"statements": [
+{
+"id": "S1",
+"short": "Infer properties of populations or distributions from a sample, …",
+"text": "infer properties of populations or distributions from a sample, while knowing the limitations of sampling",
+"guidance": "",
+"level": "Both tiers",
+"aLevelPart": "",
+"topics": [
+"averages-and-spread"
+]
+},
+{
+"id": "S2",
+"short": "Interpret and construct tables, charts and diagrams, including f…",
+"text": "interpret and construct tables, charts and diagrams, including frequency tables, bar charts, pie charts and pictograms for categorical data, vertical line charts for ungrouped discrete numerical data, tables and line graphs for time series data and know their appropriate use",
+"guidance": "",
+"level": "Both tiers",
+"aLevelPart": "",
+"topics": [
+"charts-and-diagrams"
+]
+},
+{
+"id": "S3",
+"short": "Construct and interpret diagrams for grouped discrete data and c…",
+"text": "construct and interpret diagrams for grouped discrete data and continuous data, i.e. histograms with equal and unequal class intervals and cumulative frequency graphs, and know their appropriate use",
+"guidance": "",
+"level": "Higher only",
+"aLevelPart": "construct and interpret diagrams for grouped discrete data and continuous data, i.e. histograms with equal and unequal class intervals and cumulative frequency graphs, and know their appropriate use",
+"topics": [
+"charts-and-diagrams"
+]
+},
+{
+"id": "S4",
+"short": "Interpret, analyse and compare the distributions of data sets fr…",
+"text": "interpret, analyse and compare the distributions of data sets from univariate empirical distributions through: ● appropriate graphical representation involving discrete, continuous and grouped data, including box plots ● appropriate measures of central tendency (median, mean, mode and modal class) and spread (range, including consideration of outliers, quartiles and inter-quartile range)",
+"guidance": "",
+"level": "Partly Higher only",
+"aLevelPart": "including box plots quartiles and inter-quartile range",
+"topics": [
+"averages-and-spread"
+]
+},
+{
+"id": "S5",
+"short": "Apply statistics to describe a population",
+"text": "apply statistics to describe a population",
+"guidance": "",
+"level": "Both tiers",
+"aLevelPart": "",
+"topics": [
+"averages-and-spread"
+]
+},
+{
+"id": "S6",
+"short": "Use and interpret scatter graphs of bivariate data",
+"text": "use and interpret scatter graphs of bivariate data; recognise correlation and know that it does not indicate causation; draw estimated lines of best fit; make predictions; interpolate and extrapolate apparent trends while knowing the dangers of so doing",
+"guidance": "",
+"level": "Both tiers",
+"aLevelPart": "",
+"topics": [
+"scatter-graphs"
+]
+}
+]
+}
+]

@@ -1,0 +1,33 @@
+---
+import Base from '../../layouts/Base.astro';
+import QuestionCard from '../../components/QuestionCard.astro';
+import { allPapers, byId, topicByslug, MATERIALS } from '../../lib/data';
+import { S } from '../../lib/site';
+import Icon from '../../components/Icon.astro';
+export function getStaticPaths() {
+  return allPapers.map((p) => ({ params: { slug: p.slug }, props: { paper: p } }));
+}
+const { paper } = Astro.props;
+const qs = paper.questions.map((id) => byId.get(id)).filter(Boolean);
+const title = `${paper.series} Paper ${paper.paper} (${paper.spec}/${paper.paper})`;
+const anyRated = qs.some((q) => q.difficulty);
+---
+<Base title={`${S.label} ${title}: questions and mark scheme, question by question`} description={`Every question in ${S.label} ${title} with its topic and marks, the mark scheme and the examiner's comments.`} context={`paper:${paper.slug}`} leadLine="Would you like this paper marked and talked through with you? Our tutor does exactly that.">
+  <h1>{paper.series}: {paper.name}</h1>
+  <p class="muted">{paper.total} marks · {paper.calc ? 'Calculator allowed' : 'Non-calculator'} · {qs.length} question parts · <a href={MATERIALS} rel="noopener">Question paper, mark scheme and examiners' report on {S.publisher}'s site</a></p>
+
+  <h2 class="h-ico"><Icon name="checklist" />Question by question</h2>
+  <div class="table-wrap"><table>
+    <thead><tr><th>Q</th><th>Topic</th><th>Marks</th>{anyRated && <th>Difficulty</th>}</tr></thead>
+    <tbody>{qs.map((q) => <tr>
+      <td><a href={`#${q.id}`}>{q.question}</a></td>
+      <td>{q.topics.map((t, i) => <>{i ? ', ' : ''}<a href={`/questions/${t}/`}>{topicByslug.get(t)?.name ?? t}</a></>)}</td>
+      <td>{q.marks}</td>
+      {anyRated && <td>{q.difficulty ? <span class={`pill pill-${q.difficulty.toLowerCase()}`}>{q.difficulty}</span> : <span class="muted">—</span>}</td>}
+    </tr>)}</tbody>
+  </table></div>
+
+  <h2 class="h-ico"><Icon name="pen" />The questions</h2>
+  <div class="jump">{qs.map((q) => <a href={`#${q.id}`}>{q.question}</a>)}</div>
+  {qs.map((q) => <QuestionCard q={q} showTopics={true} />)}
+</Base>

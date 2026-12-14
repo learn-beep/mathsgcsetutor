@@ -1,0 +1,17 @@
+---
+import site from '../data/site.json';
+import family from '../data/family.json';
+const sisters = family.filter((f) => !f.url.includes('mathsgcsetutor.com'));
+const year = new Date().getFullYear();
+const S = site as any;
+---
+<footer class="site-footer">
+  <div class="wrap">
+    <div>{S.spec}</div>
+    <div>Past-paper questions, mark schemes and examiners' comments are © {S.owner} and are shown free for study. <a href="/about/">About this site</a></div>
+    <div><a href="/privacy/">Privacy</a> · <a href="/privacy/#cookies" data-cookie-settings>Cookie settings</a> · <a href="/terms/">Terms</a> · <a href="/report/">Report a mistake</a></div>
+    <div>Part of <a href="https://www.aleveltutors.online/">aleveltutors.online</a>, online tutors for GCSE and A-level</div>
+    <div>Our other free revision sites: {sisters.map((f, i) => <>{i > 0 && ' · '}<a href={f.url}>{f.gcse ? f.name : `A-level ${f.name}`}</a></>)}</div>
+    <div>© {year} {site.company} · Company no. {site.companyNumber}, registered in England and Wales · <a href={`mailto:${site.email}`}>{site.email}</a></div>
+  </div>
+</footer>

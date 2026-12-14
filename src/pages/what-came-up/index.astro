@@ -1,0 +1,18 @@
+---
+import Base from '../../layouts/Base.astro';
+import { allPapers, byId, topicByslug, seriesList } from '../../lib/data';
+import { S } from '../../lib/site';
+const latest = seriesList[0];
+const papers = allPapers.filter((p) => p.series === latest).sort((a, b) => a.paper.localeCompare(b.paper));
+---
+<Base title={`What came up in ${S.label} ${latest}: every question by topic and marks`} description={`A question-by-question summary of the ${latest} ${S.label} ${S.tier} papers: the topic and marks for every question.`} context="what-came-up" leadLine="Would you like to go through the latest papers with someone? Our tutor does exactly that.">
+  <h1>What came up: {latest}</h1>
+  <p>Here is the most recent series, question by question, so you can see the mix of topics in a real set of papers. The <a href="/analysis/">analysis page</a> shows how it compares with earlier years.</p>
+  <p class="muted">{latest} is the latest series on this site. {S.secure}</p>
+  {papers.map((p) => { const qs = p.questions.map((id) => byId.get(id)).filter(Boolean); return <>
+    <h2><a href={`/past-papers/${p.slug}/`}>{p.name}</a> <span class="muted">({p.total} marks)</span></h2>
+    <div class="table-wrap"><table><thead><tr><th>Q</th><th>Topic</th><th>Marks</th></tr></thead>
+      <tbody>{qs.map((q) => <tr><td><a href={`/past-papers/${p.slug}/#${q.id}`}>{q.question}</a></td><td>{q.topics.map((t, i) => <>{i ? ', ' : ''}<a href={`/questions/${t}/`}>{topicByslug.get(t)?.name ?? t}</a></>)}</td><td>{q.marks}</td></tr>)}</tbody></table></div>
+  </>; })}
+  <p class="muted">This page updates when the next series is added.</p>
+</Base>

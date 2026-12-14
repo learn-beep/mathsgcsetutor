@@ -1,0 +1,21 @@
+---
+import Base from '../../layouts/Base.astro';
+import Heatmap from '../../components/Heatmap.astro';
+import weighting from '../../data/weighting.json';
+import { allPapers, allTopics, seriesList, firstYear } from '../../lib/data';
+import { S } from '../../lib/site';
+const areas = Object.entries(weighting.areas);
+const series = [...seriesList].reverse();
+const marks = (s, area) => allPapers.filter((p) => p.series === s).reduce((n, p) => n + (weighting.byPaper[p.id]?.[area] || 0), 0);
+const big = [...allTopics].sort((a, b) => b.marks - a.marks).slice(0, 10);
+const short = (s) => s.replace('June ', 'Jun ').replace('November ', 'Nov ').replace('January ', 'Jan ').replace('March ', 'Mar ').replace(' 20', ' ');
+---
+<Base title={`What comes up in ${S.label}: marks by topic area, ${firstYear} to ${series[series.length - 1].slice(-4)}`} context="analysis">
+  <h1>What comes up, paper by paper</h1>
+  <p>This shows how many marks each area of maths was worth in every {S.label} {S.tier === 'Extended' ? 'Extended' : 'Higher tier'} series, counted from the mark schemes. Darker boxes mean more marks. The good news: the pattern is steady from year to year, so the big areas are well worth your time.</p>
+  <Heatmap areas={areas} series={series} value={marks} title="Marks by area of maths by series" short={short} />
+  <p class="muted">A question that tests two areas is counted under both. {S.secure}</p>
+  <h2>The ten topics worth the most marks</h2>
+  <ol>{big.map((t) => <li><a href={`/questions/${t.slug}/`}>{t.name}</a> <span class="muted">({t.marks} marks since {firstYear})</span></li>)}</ol>
+  <p><a href="/what-came-up/">What came up in the latest papers</a> · <a href="/timeline/">Every paper as a timeline</a></p>
+</Base>

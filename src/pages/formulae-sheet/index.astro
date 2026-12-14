@@ -1,0 +1,22 @@
+---
+import Base from '../../layouts/Base.astro';
+import f from '../../data/formulae.json';
+import { S } from '../../lib/site';
+import Icon from '../../components/Icon.astro';
+import { topicByslug } from '../../lib/data';
+const links = [['quadratic-equations', 'the quadratic formula'], ['sine-and-cosine-rules', 'the sine and cosine rules'], ['volume-and-surface-area', 'volume and surface area'], ['area-and-perimeter', 'area and circles'], ['pythagoras-and-trigonometry', 'Pythagoras and trigonometry'], ['compound-interest-growth-and-decay', 'compound interest']].filter(([s]) => topicByslug.has(s));
+---
+<Base title={`${S.label} ${f.title.toLowerCase()}: what you're given and what to learn (${S.tier})`} description={`What is on the ${S.label} ${S.tier} ${f.title.toLowerCase()}, what isn't, and the formulae worth learning by heart, with links to exam questions that use them.`} context="formulae-sheet" leadLine="Know the formulae but not sure when to use them? That's a quick fix with a tutor.">
+  <h1>{f.title}: what you're given</h1>
+  <p>{f.intro}</p>
+  <h2 class="h-ico"><Icon name="check" />Given to you in the exam</h2>
+  {f.given.map(([head, items]) => <><h3>{head}</h3><ul>{items.map((i) => <li>{i}</li>)}</ul></>)}
+  {f.inq.length > 0 && <><h2 class="h-ico"><Icon name="file" />Printed in the question when you need it</h2><ul>{f.inq.map((i) => <li>{i}</li>)}</ul><p>{f.inqNote}</p></>}
+  <h2 class="h-ico"><Icon name="lightbulb" />Not given: worth learning by heart</h2>
+  <p>These aren't given, so they are the ones to practise until you just know them. A good trick is to write them out from memory once a day for a week.</p>
+  <ul>{f.learn.map((i) => <li>{i}</li>)}</ul>
+  <h2 class="h-ico"><Icon name="target" />Practise using them</h2>
+  <p>Knowing a formula is half the job. Picking the right one is the other half, and that comes from trying real questions:</p>
+  <ul>{links.map(([s, label]) => <li><a href={`/questions/${s}/`}>Exam questions on {label}</a></li>)}</ul>
+  <p class="muted">This page is our own summary and is being checked by our tutor. The official version is in {S.publisher}'s exam materials: <a href={S.materials} rel="noopener">{S.publisher}'s site</a>.</p>
+</Base>

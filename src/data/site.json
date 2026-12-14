@@ -1,0 +1,65 @@
+{
+ "name": "Maths GCSE Tutor",
+ "domain": "https://www.mathsgcsetutor.com",
+ "whatsapp": "447888786687",
+ "email": "enquiries@mathsgcsetutor.com",
+ "company": "aleveltutors.online Limited",
+ "companyNumber": "14401016",
+ "registeredOffice": "5 Northbrook Court, Northbrook Avenue, Winchester SO23 0JP",
+ "examYear": 2027,
+ "board": "edexcel",
+ "boardName": "Edexcel",
+ "label": "Edexcel GCSE Maths",
+ "qual": "GCSE",
+ "code": "1MA1",
+ "tier": "Higher tier",
+ "spec": "Pearson Edexcel GCSE (9–1) Mathematics 1MA1, Higher tier.",
+ "publisher": "Pearson",
+ "owner": "Pearson Education Ltd",
+ "materials": "https://qualifications.pearson.com/en/qualifications/edexcel-gcses/mathematics-2015.coursematerials.html#filterQuery=category:Pearson-UK:Category%2FExam-materials",
+ "specUrl": "https://qualifications.pearson.com/en/qualifications/edexcel-gcses/mathematics-2015.html",
+ "waBoard": "Edexcel GCSE Maths",
+ "key": "mgt",
+ "total": 240,
+ "papers": [
+  [
+   "1H",
+   "Paper 1 (non-calculator)",
+   80,
+   false
+  ],
+  [
+   "2H",
+   "Paper 2 (calculator)",
+   80,
+   true
+  ],
+  [
+   "3H",
+   "Paper 3 (calculator)",
+   80,
+   true
+  ]
+ ],
+ "paperLength": "1 hour 30 minutes",
+ "grades": "9–1",
+ "secure": "Pearson keeps each summer's papers secure for schools until the following spring, so the June 2026 papers are expected in 2027 and will be added then.",
+ "formulae": "formulae-sheet",
+ "formulaeName": "Formulae sheet",
+ "short": "Edexcel",
+ "long": "Pearson Edexcel GCSE (9–1) Mathematics (1MA1), Higher tier",
+ "since": 2017,
+ "yearGroups": "Year 10 and Year 11",
+ "gradeList": [
+  "9",
+  "8",
+  "7",
+  "6",
+  "5",
+  "4",
+  "3"
+ ],
+ "path": "/",
+ "papersNote": "There were no summer exams in 2020 or 2021. The November 2020 and November 2021 papers are included instead.",
+ "pace": 68
+}

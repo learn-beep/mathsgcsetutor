@@ -1,0 +1,22 @@
+---
+import Base from '../layouts/Base.astro';
+import site from '../data/site.json';
+import { BOARDS } from '../lib/site';
+---
+<Base title="About this site" context="about" description="Who runs mathsgcsetutor.com and where the questions, mark schemes and ratings come from.">
+  <h1>About this site</h1>
+  <p>mathsgcsetutor.com is run by {site.company}, a tutoring business with a small team of specialist tutors. We built it so that GCSE maths students can practise real exam questions, sorted by topic, for free and without signing up. If you'd like more help, we can also introduce you to a tutor.</p>
+  <p>The site covers the Higher tier of four courses, each in its own section:</p>
+  <ul>{BOARDS.map((b) => <li><a href={b[1]}>{b[3]}</a></li>)}</ul>
+  <h2>Where the material comes from</h2>
+  <ul>
+    <li><strong>Questions, mark schemes and examiners' comments</strong> come from the exam boards' published past papers: Pearson Edexcel, AQA and Cambridge. Each question part has been matched to the point of the specification it tests. We don't add the most recent papers until the board has made them public.</li>
+    <li><strong>Difficulty ratings</strong> are only given where the examiners' report says how students did on a question. Most questions have no rating.</li>
+    <li><strong>The tools</strong> (practice, mini-mocks, the planner and the checklist) are our own.</li>
+    <li><strong>Grade boundaries and exam dates</strong> are the exam boards' published figures.</li>
+  </ul>
+  <h2>Your privacy</h2>
+  <p>You don't need an account. Your ticks and practice scores are saved on your own device and are never sent to us. The <a href="/privacy/">privacy notice</a> has the details.</p>
+  <h2>Mistakes</h2>
+  <p>If you spot one, please tell us on the <a href="/report/">report a mistake</a> page. We really appreciate it, and fixes usually go live the same week.</p>
+</Base>

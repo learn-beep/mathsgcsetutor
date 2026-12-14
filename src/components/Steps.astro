@@ -1,0 +1,12 @@
+---
+// "New here? Three easy steps": the same block on the GCSE Maths and GCSE Science sites.
+import Icon from './Icon.astro';
+const { subject = 'topic', checklist = '/specification/' } = Astro.props;
+---
+<h2>New here? Three easy steps</h2>
+<ol class="steps">
+  <li><Icon name="book" /><div><strong>Pick one topic</strong><span>Choose one you've done in class. Start with one you feel OK about.</span></div></li>
+  <li><Icon name="pen" /><div><strong>Try three or four questions</strong><span>Work them out on paper. Getting stuck is fine: that's how you find out what to work on.</span></div></li>
+  <li><Icon name="check" /><div><strong>Open the mark scheme</strong><span>See where the marks are, then tick the topic off on the {checklist ? <a href={checklist}>checklist</a> : 'checklist'}.</span></div></li>
+</ol>
+<p>A little and often beats one long session. Twenty minutes a day adds up fast.</p>

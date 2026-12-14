@@ -1,0 +1,48 @@
+---
+import Base from '../../layouts/Base.astro';
+import b from '../../data/boundaries.json';
+import { S } from '../../lib/site';
+import Icon from '../../components/Icon.astro';
+const grades = b.grades;
+// one of each paper number for the calculator (Cambridge and the regional papers share the same marks)
+const inputs = S.board === 'igcse-cambridge' ? [['Paper 2', S.papers[0][2]], ['Paper 4', S.papers[3][2]]] : S.papers.filter((p) => !/R$/.test(p[0])).map((p) => [p[1], p[2]]);
+---
+<Base title={`${S.label} grade boundaries (${S.tier}) and grade calculator`} description={`${S.label} ${S.tier} grade boundaries, with a calculator that turns your paper marks into a grade and shows how many more marks you need for the next one.`} context="grade-boundaries" leadLine="A few marks short of the grade you want? A tutor can show you exactly where to find them.">
+  <h1>Grade boundaries and grade calculator</h1>
+  <p>The boundaries are for all your papers added together, out of {b.max}. They change a little every year, depending on how hard the papers were, so treat them as a guide. Here's the encouraging part: the next grade up is often only a handful of marks away.</p>
+
+  <h2 class="h-ico"><Icon name="calculator" />Grade calculator</h2>
+  <div class="calc" id="calc">
+    {inputs.map(([name, max], i) => <label>{name} mark (out of {max}) <input type="number" min="0" max={max} id={`p${i + 1}`} inputmode="numeric" /></label>)}
+    <label>Compare with <select id="series">{b.rows.map((r) => <option value={r.series}>{r.series} boundaries</option>)}</select></label>
+    <div class="result" id="result">Type in your marks</div>
+    <div class="muted" id="next"></div>
+  </div>
+
+  <h2 class="h-ico"><Icon name="chart" />{S.tier}, out of {b.max}</h2>
+  <div class="table-wrap"><table>
+    <thead><tr><th>Series</th>{grades.map((g) => <th>{g}</th>)}</tr></thead>
+    <tbody>{b.rows.map((r) => <tr><td>{r.series}</td>{grades.map((g) => <td>{r[g]}</td>)}</tr>)}</tbody>
+  </table></div>
+  <p class="muted">{b.source} {b.more}</p>
+
+  <script define:vars={{ rows: b.rows, grades, max: b.max, n: inputs.length }}>
+    const ids = Array.from({ length: n }, (_, i) => 'p' + (i + 1));
+    const out = document.getElementById('result'), next = document.getElementById('next'), sel = document.getElementById('series');
+    const lowest = grades[grades.length - 1];
+    function update() {
+      const marks = ids.map((i) => Number(document.getElementById(i).value));
+      if (marks.some((m) => Number.isNaN(m)) || marks.every((m) => m === 0)) { out.textContent = 'Type in your marks'; next.textContent = ''; return; }
+      const total = marks.reduce((a, c) => a + c, 0);
+      const row = rows.find((r) => r.series === sel.value);
+      let grade = null;
+      for (const g of grades) { if (total >= row[g]) { grade = g; break; } }
+      const idx = grade === null ? grades.length : grades.indexOf(grade);
+      if (idx === 0) { out.textContent = `${total}/${max}: grade ${grade} on the ${row.series} boundaries`; next.textContent = `Brilliant. That's ${total - row[grade]} marks above the top boundary.`; return; }
+      const nextGrade = grades[idx - 1], need = row[nextGrade] - total;
+      out.textContent = grade === null ? `${total}/${max}: just below a grade ${lowest} on the ${row.series} boundaries` : `${total}/${max}: grade ${grade} on the ${row.series} boundaries`;
+      next.textContent = `${need} more mark${need === 1 ? '' : 's'} for a grade ${nextGrade}. ${need <= 8 ? 'That could be just one or two questions.' : 'Take it one topic at a time and you will get there.'}`;
+    }
+    [...ids.map((i) => document.getElementById(i)), sel].forEach((el) => el.addEventListener('input', update));
+  </script>
+</Base>

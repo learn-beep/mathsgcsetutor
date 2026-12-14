@@ -1,0 +1,73 @@
+{
+ "site": {
+  "name": "Maths GCSE Tutor",
+  "domain": "https://www.mathsgcsetutor.com",
+  "whatsapp": "447888786687",
+  "email": "enquiries@mathsgcsetutor.com",
+  "company": "aleveltutors.online Limited",
+  "companyNumber": "14401016",
+  "registeredOffice": "5 Northbrook Court, Northbrook Avenue, Winchester SO23 0JP",
+  "examYear": 2027,
+  "board": "igcse-edexcel",
+  "boardName": "Edexcel International GCSE",
+  "label": "Edexcel International GCSE Maths",
+  "qual": "International GCSE",
+  "code": "4MA1",
+  "tier": "Higher tier",
+  "spec": "Pearson Edexcel International GCSE (9–1) Mathematics A 4MA1, Higher tier, including the regional papers 1HR and 2HR.",
+  "publisher": "Pearson",
+  "owner": "Pearson Education Ltd",
+  "materials": "https://qualifications.pearson.com/en/qualifications/edexcel-international-gcses/international-gcse-mathematics-a-2016.coursematerials.html#filterQuery=category:Pearson-UK:Category%2FExam-materials",
+  "specUrl": "https://qualifications.pearson.com/en/qualifications/edexcel-international-gcses/international-gcse-mathematics-a-2016.html",
+  "waBoard": "Edexcel International GCSE Maths",
+  "key": "mgt-ige",
+  "total": 200,
+  "papers": [
+   [
+    "1H",
+    "Paper 1H",
+    100,
+    true
+   ],
+   [
+    "2H",
+    "Paper 2H",
+    100,
+    true
+   ],
+   [
+    "1HR",
+    "Paper 1HR (regional)",
+    100,
+    true
+   ],
+   [
+    "2HR",
+    "Paper 2HR (regional)",
+    100,
+    true
+   ]
+  ],
+  "paperLength": "2 hours",
+  "grades": "9–1",
+  "secure": "Pearson keeps each series' papers secure for schools for about a year before releasing them, so the 2026 papers will be added when they are published.",
+  "formulae": "formulae-sheet",
+  "formulaeName": "Formulae sheet",
+  "short": "Edexcel IGCSE",
+  "long": "Pearson Edexcel International GCSE (9–1) Mathematics A (4MA1), Higher tier",
+  "since": 2018,
+  "yearGroups": "Year 10 and Year 11",
+  "gradeList": [
+   "9",
+   "8",
+   "7",
+   "6",
+   "5",
+   "4",
+   "3"
+  ],
+  "path": "/igcse-edexcel/",
+  "papersNote": "Papers 1HR and 2HR are the regional versions, sat in some parts of the world. They test the same content, so they are great extra practice. There are no regional papers in the November series, and the January series ended in 2023.",
+  "pace": 72
+ }
+}

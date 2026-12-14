@@ -1,0 +1,2905 @@
+[
+{
+"code": "1.1",
+"title": "Integers",
+"area": "Numbers and the number system",
+"statements": [
+{
+"id": "1.1F-A",
+"short": "Understand and use integers",
+"text": "understand and use integers (positive, negative and zero)",
+"guidance": "",
+"level": "Both tiers",
+"aLevelPart": "",
+"topics": [
+"types-of-number"
+]
+},
+{
+"id": "1.1F-B",
+"short": "Understand place value",
+"text": "understand place value",
+"guidance": "",
+"level": "Both tiers",
+"aLevelPart": "",
+"topics": [
+"types-of-number"
+]
+},
+{
+"id": "1.1F-C",
+"short": "Use directed numbers in practical situations",
+"text": "use directed numbers in practical situations",
+"guidance": "",
+"level": "Both tiers",
+"aLevelPart": "",
+"topics": [
+"types-of-number"
+]
+},
+{
+"id": "1.1F-D",
+"short": "Order integers",
+"text": "order integers",
+"guidance": "",
+"level": "Both tiers",
+"aLevelPart": "",
+"topics": [
+"types-of-number"
+]
+},
+{
+"id": "1.1F-E",
+"short": "Use the four rules of addition, subtraction, multiplication and …",
+"text": "use the four rules of addition, subtraction, multiplication and division",
+"guidance": "",
+"level": "Both tiers",
+"aLevelPart": "",
+"topics": [
+"types-of-number"
+]
+},
+{
+"id": "1.1F-F",
+"short": "Use brackets and the hierarchy of operations",
+"text": "use brackets and the hierarchy of operations",
+"guidance": "",
+"level": "Both tiers",
+"aLevelPart": "",
+"topics": [
+"types-of-number"
+]
+},
+{
+"id": "1.1F-G",
+"short": "Use the terms ‘odd’, ‘even’, ’prime numbers’, ‘factors’ and ‘mul…",
+"text": "use the terms ‘odd’, ‘even’, ’prime numbers’, ‘factors’ and ‘multiples’",
+"guidance": "",
+"level": "Both tiers",
+"aLevelPart": "",
+"topics": [
+"types-of-number"
+]
+},
+{
+"id": "1.1F-H",
+"short": "Identify prime factors, common factors and common multiples",
+"text": "identify prime factors, common factors and common multiples",
+"guidance": "",
+"level": "Both tiers",
+"aLevelPart": "",
+"topics": [
+"types-of-number"
+]
+}
+]
+},
+{
+"code": "1.2",
+"title": "Fractions",
+"area": "Numbers and the number system",
+"statements": [
+{
+"id": "1.2F-A",
+"short": "Understand and use equivalent fractions, simplifying a fraction …",
+"text": "understand and use equivalent fractions, simplifying a fraction by cancelling common factors",
+"guidance": "",
+"level": "Both tiers",
+"aLevelPart": "",
+"topics": [
+"fractions-and-decimals"
+]
+},
+{
+"id": "1.2F-B",
+"short": "Understand and use mixed numbers and vulgar fractions",
+"text": "understand and use mixed numbers and vulgar fractions",
+"guidance": "",
+"level": "Both tiers",
+"aLevelPart": "",
+"topics": [
+"fractions-and-decimals"
+]
+},
+{
+"id": "1.2F-C",
+"short": "Identify common denominators",
+"text": "identify common denominators",
+"guidance": "",
+"level": "Both tiers",
+"aLevelPart": "",
+"topics": [
+"fractions-and-decimals"
+]
+},
+{
+"id": "1.2F-D",
+"short": "Order fractions and calculate a given fraction of a given quanti…",
+"text": "order fractions and calculate a given fraction of a given quantity",
+"guidance": "",
+"level": "Both tiers",
+"aLevelPart": "",
+"topics": [
+"fractions-and-decimals"
+]
+},
+{
+"id": "1.2F-E",
+"short": "Express a given number as a fraction of another number",
+"text": "express a given number as a fraction of another number",
+"guidance": "",
+"level": "Both tiers",
+"aLevelPart": "",
+"topics": [
+"fractions-and-decimals"
+]
+},
+{
+"id": "1.2F-F",
+"short": "Use common denominators to add and subtract fractions and mixed …",
+"text": "use common denominators to add and subtract fractions and mixed numbers",
+"guidance": "",
+"level": "Both tiers",
+"aLevelPart": "",
+"topics": [
+"fractions-and-decimals"
+]
+},
+{
+"id": "1.2F-G",
+"short": "Convert a fraction to a decimal or a percentage",
+"text": "convert a fraction to a decimal or a percentage",
+"guidance": "",
+"level": "Both tiers",
+"aLevelPart": "",
+"topics": [
+"fractions-and-decimals"
+]
+},
+{
+"id": "1.2F-H",
+"short": "Understand and use unit fractions as multiplicative inverses",
+"text": "understand and use unit fractions as multiplicative inverses",
+"guidance": "",
+"level": "Both tiers",
+"aLevelPart": "",
+"topics": [
+"fractions-and-decimals"
+]
+},
+{
+"id": "1.2F-I",
+"short": "Multiply and divide fractions and mixed numbers",
+"text": "multiply and divide fractions and mixed numbers",
+"guidance": "",
+"level": "Both tiers",
+"aLevelPart": "",
+"topics": [
+"fractions-and-decimals"
+]
+}
+]
+},
+{
+"code": "1.3",
+"title": "Decimals",
+"area": "Numbers and the number system",
+"statements": [
+{
+"id": "1.3F-A",
+"short": "Use decimal notation",
+"text": "use decimal notation",
+"guidance": "",
+"level": "Both tiers",
+"aLevelPart": "",
+"topics": [
+"fractions-and-decimals"
+]
+},
+{
+"id": "1.3F-B",
+"short": "Understand place value",
+"text": "understand place value",
+"guidance": "",
+"level": "Both tiers",
+"aLevelPart": "",
+"topics": [
+"fractions-and-decimals"
+]
+},
+{
+"id": "1.3F-C",
+"short": "Order decimals",
+"text": "order decimals",
+"guidance": "",
+"level": "Both tiers",
+"aLevelPart": "",
+"topics": [
+"fractions-and-decimals"
+]
+},
+{
+"id": "1.3F-D",
+"short": "Convert a decimal to a fraction or a percentage",
+"text": "convert a decimal to a fraction or a percentage",
+"guidance": "",
+"level": "Both tiers",
+"aLevelPart": "",
+"topics": [
+"fractions-and-decimals"
+]
+},
+{
+"id": "1.3F-E",
+"short": "Recognise that a terminating decimal is a fraction",
+"text": "recognise that a terminating decimal is a fraction",
+"guidance": "",
+"level": "Both tiers",
+"aLevelPart": "",
+"topics": [
+"fractions-and-decimals"
+]
+},
+{
+"id": "1.3H-A",
+"short": "Convert recurring decimals into fractions",
+"text": "convert recurring decimals into fractions",
+"guidance": "",
+"level": "Higher only",
+"aLevelPart": "convert recurring decimals into fractions",
+"topics": [
+"recurring-decimals"
+]
+}
+]
+},
+{
+"code": "1.4",
+"title": "Powers and roots",
+"area": "Numbers and the number system",
+"statements": [
+{
+"id": "1.4F-A",
+"short": "Identify square numbers and cube numbers",
+"text": "identify square numbers and cube numbers",
+"guidance": "",
+"level": "Both tiers",
+"aLevelPart": "",
+"topics": [
+"indices"
+]
+},
+{
+"id": "1.4F-B",
+"short": "Calculate squares, square roots, cubes and cube roots",
+"text": "calculate squares, square roots, cubes and cube roots",
+"guidance": "",
+"level": "Both tiers",
+"aLevelPart": "",
+"topics": [
+"indices"
+]
+},
+{
+"id": "1.4F-C",
+"short": "Use index notation and index laws for multiplication and divisio…",
+"text": "use index notation and index laws for multiplication and division of positive and negative integer powers including zero",
+"guidance": "",
+"level": "Both tiers",
+"aLevelPart": "",
+"topics": [
+"indices"
+]
+},
+{
+"id": "1.4F-D",
+"short": "Express integers as a product of powers of prime factors",
+"text": "express integers as a product of powers of prime factors",
+"guidance": "",
+"level": "Both tiers",
+"aLevelPart": "",
+"topics": [
+"types-of-number"
+]
+},
+{
+"id": "1.4F-E",
+"short": "Find highest common factors",
+"text": "find highest common factors (HCF) and lowest common multiples (LCM)",
+"guidance": "",
+"level": "Both tiers",
+"aLevelPart": "",
+"topics": [
+"types-of-number"
+]
+},
+{
+"id": "1.4H-A",
+"short": "Understand the meaning of surds",
+"text": "understand the meaning of surds",
+"guidance": "",
+"level": "Higher only",
+"aLevelPart": "understand the meaning of surds",
+"topics": [
+"surds"
+]
+},
+{
+"id": "1.4H-B",
+"short": "Manipulate surds, including rationalising a denominator",
+"text": "manipulate surds, including rationalising a denominator",
+"guidance": "",
+"level": "Higher only",
+"aLevelPart": "manipulate surds, including rationalising a denominator",
+"topics": [
+"surds"
+]
+},
+{
+"id": "1.4H-C",
+"short": "Use index laws to simplify and evaluate numerical expressions in…",
+"text": "use index laws to simplify and evaluate numerical expressions involving integer, fractional and negative powers",
+"guidance": "",
+"level": "Higher only",
+"aLevelPart": "use index laws to simplify and evaluate numerical expressions involving integer, fractional and negative powers",
+"topics": [
+"indices"
+]
+}
+]
+},
+{
+"code": "1.5",
+"title": "Set language and notation",
+"area": "Numbers and the number system",
+"statements": [
+{
+"id": "1.5F-A",
+"short": "Understand the definition of a set",
+"text": "understand the definition of a set",
+"guidance": "",
+"level": "Both tiers",
+"aLevelPart": "",
+"topics": [
+"sets-and-venn-diagrams"
+]
+},
+{
+"id": "1.5F-B",
+"short": "Use the set notation ∪, ∩ and ∈ and ∉",
+"text": "use the set notation ∪, ∩ and ∈ and ∉",
+"guidance": "",
+"level": "Both tiers",
+"aLevelPart": "",
+"topics": [
+"sets-and-venn-diagrams"
+]
+},
+{
+"id": "1.5F-C",
+"short": "Understand the concept of the universal set and the empty set an…",
+"text": "understand the concept of the universal set and the empty set and the symbols for these sets",
+"guidance": "",
+"level": "Both tiers",
+"aLevelPart": "",
+"topics": [
+"sets-and-venn-diagrams"
+]
+},
+{
+"id": "1.5F-D",
+"short": "Understand and use the complement of a set",
+"text": "understand and use the complement of a set",
+"guidance": "",
+"level": "Both tiers",
+"aLevelPart": "",
+"topics": [
+"sets-and-venn-diagrams"
+]
+},
+{
+"id": "1.5F-E",
+"short": "Use Venn diagrams to represent sets",
+"text": "use Venn diagrams to represent sets",
+"guidance": "",
+"level": "Both tiers",
+"aLevelPart": "",
+"topics": [
+"sets-and-venn-diagrams"
+]
+},
+{
+"id": "1.5H-A",
+"short": "Understand sets defined in algebraic terms, and understand and u…",
+"text": "understand sets defined in algebraic terms, and understand and use subsets",
+"guidance": "",
+"level": "Higher only",
+"aLevelPart": "understand sets defined in algebraic terms, and understand and use subsets",
+"topics": [
+"sets-and-venn-diagrams"
+]
+},
+{
+"id": "1.5H-B",
+"short": "Use Venn diagrams to represent sets and the number of elements i…",
+"text": "use Venn diagrams to represent sets and the number of elements in sets",
+"guidance": "",
+"level": "Higher only",
+"aLevelPart": "use Venn diagrams to represent sets and the number of elements in sets",
+"topics": [
+"sets-and-venn-diagrams"
+]
+},
+{
+"id": "1.5H-C",
+"short": "Use the notation n",
+"text": "use the notation n(A) for the number of elements in the set A",
+"guidance": "",
+"level": "Higher only",
+"aLevelPart": "use the notation n(A) for the number of elements in the set A",
+"topics": [
+"sets-and-venn-diagrams"
+]
+},
+{
+"id": "1.5H-D",
+"short": "Use sets in practical situations",
+"text": "use sets in practical situations",
+"guidance": "",
+"level": "Higher only",
+"aLevelPart": "use sets in practical situations",
+"topics": [
+"sets-and-venn-diagrams"
+]
+}
+]
+},
+{
+"code": "1.6",
+"title": "Percentages",
+"area": "Numbers and the number system",
+"statements": [
+{
+"id": "1.6F-A",
+"short": "Understand that ‘percentage’ means ‘number of parts per 100’",
+"text": "understand that ‘percentage’ means ‘number of parts per 100’",
+"guidance": "",
+"level": "Both tiers",
+"aLevelPart": "",
+"topics": [
+"percentages"
+]
+},
+{
+"id": "1.6F-B",
+"short": "Express a given number as a percentage of another number",
+"text": "express a given number as a percentage of another number",
+"guidance": "",
+"level": "Both tiers",
+"aLevelPart": "",
+"topics": [
+"percentages"
+]
+},
+{
+"id": "1.6F-C",
+"short": "Express a percentage as a fraction and as a decimal",
+"text": "express a percentage as a fraction and as a decimal",
+"guidance": "",
+"level": "Both tiers",
+"aLevelPart": "",
+"topics": [
+"percentages"
+]
+},
+{
+"id": "1.6F-D",
+"short": "Understand the multiplicative nature of percentages as operators",
+"text": "understand the multiplicative nature of percentages as operators",
+"guidance": "",
+"level": "Both tiers",
+"aLevelPart": "",
+"topics": [
+"percentages"
+]
+},
+{
+"id": "1.6F-E",
+"short": "Solve simple percentage problems, including percentage increase …",
+"text": "solve simple percentage problems, including percentage increase and decrease",
+"guidance": "",
+"level": "Both tiers",
+"aLevelPart": "",
+"topics": [
+"percentages"
+]
+},
+{
+"id": "1.6F-F",
+"short": "Use reverse percentages",
+"text": "use reverse percentages",
+"guidance": "",
+"level": "Both tiers",
+"aLevelPart": "",
+"topics": [
+"percentages"
+]
+},
+{
+"id": "1.6F-G",
+"short": "Use compound interest and depreciation",
+"text": "use compound interest and depreciation",
+"guidance": "",
+"level": "Both tiers",
+"aLevelPart": "",
+"topics": [
+"compound-interest-growth-and-decay"
+]
+},
+{
+"id": "1.6H-A",
+"short": "Use repeated percentage change",
+"text": "use repeated percentage change",
+"guidance": "",
+"level": "Higher only",
+"aLevelPart": "use repeated percentage change",
+"topics": [
+"compound-interest-growth-and-decay"
+]
+},
+{
+"id": "1.6H-B",
+"short": "Solve compound interest problems",
+"text": "solve compound interest problems",
+"guidance": "",
+"level": "Higher only",
+"aLevelPart": "solve compound interest problems",
+"topics": [
+"compound-interest-growth-and-decay"
+]
+}
+]
+},
+{
+"code": "1.7",
+"title": "Ratio and proportion",
+"area": "Numbers and the number system",
+"statements": [
+{
+"id": "1.7F-A",
+"short": "Use ratio notation, including reduction to its simplest form and…",
+"text": "use ratio notation, including reduction to its simplest form and its various links to fraction notation",
+"guidance": "",
+"level": "Both tiers",
+"aLevelPart": "",
+"topics": [
+"ratio"
+]
+},
+{
+"id": "1.7F-B",
+"short": "Divide a quantity in a given ratio or ratios",
+"text": "divide a quantity in a given ratio or ratios",
+"guidance": "",
+"level": "Both tiers",
+"aLevelPart": "",
+"topics": [
+"ratio"
+]
+},
+{
+"id": "1.7F-C",
+"short": "Use the process of proportionality to evaluate unknown quantitie…",
+"text": "use the process of proportionality to evaluate unknown quantities",
+"guidance": "",
+"level": "Both tiers",
+"aLevelPart": "",
+"topics": [
+"ratio"
+]
+},
+{
+"id": "1.7F-D",
+"short": "Calculate an unknown quantity from quantities that vary in direc…",
+"text": "calculate an unknown quantity from quantities that vary in direct proportion",
+"guidance": "",
+"level": "Both tiers",
+"aLevelPart": "",
+"topics": [
+"ratio"
+]
+},
+{
+"id": "1.7F-E",
+"short": "Solve word problems about ratio and proportion",
+"text": "solve word problems about ratio and proportion",
+"guidance": "",
+"level": "Both tiers",
+"aLevelPart": "",
+"topics": [
+"ratio"
+]
+}
+]
+},
+{
+"code": "1.8",
+"title": "Degree of accuracy",
+"area": "Numbers and the number system",
+"statements": [
+{
+"id": "1.8F-A",
+"short": "Round integers to a given power of 10",
+"text": "round integers to a given power of 10",
+"guidance": "",
+"level": "Both tiers",
+"aLevelPart": "",
+"topics": [
+"estimation-and-rounding"
+]
+},
+{
+"id": "1.8F-B",
+"short": "Round to a given number of significant figures or decimal places",
+"text": "round to a given number of significant figures or decimal places",
+"guidance": "",
+"level": "Both tiers",
+"aLevelPart": "",
+"topics": [
+"estimation-and-rounding"
+]
+},
+{
+"id": "1.8F-C",
+"short": "Identify upper and lower bounds where values are given to a degr…",
+"text": "identify upper and lower bounds where values are given to a degree of accuracy",
+"guidance": "",
+"level": "Both tiers",
+"aLevelPart": "",
+"topics": [
+"bounds"
+]
+},
+{
+"id": "1.8F-D",
+"short": "Use estimation to evaluate approximations to numerical calculati…",
+"text": "use estimation to evaluate approximations to numerical calculations",
+"guidance": "",
+"level": "Both tiers",
+"aLevelPart": "",
+"topics": [
+"estimation-and-rounding"
+]
+},
+{
+"id": "1.8H-A",
+"short": "Solve problems using upper and lower bounds where values are giv…",
+"text": "solve problems using upper and lower bounds where values are given to a degree of accuracy",
+"guidance": "",
+"level": "Higher only",
+"aLevelPart": "solve problems using upper and lower bounds where values are given to a degree of accuracy",
+"topics": [
+"bounds"
+]
+}
+]
+},
+{
+"code": "1.9",
+"title": "Standard form",
+"area": "Numbers and the number system",
+"statements": [
+{
+"id": "1.9F-A",
+"short": "Calculate with and interpret numbers in the form a × 10n where n…",
+"text": "calculate with and interpret numbers in the form a × 10n where n is an integer and 1  a < 10",
+"guidance": "",
+"level": "Both tiers",
+"aLevelPart": "",
+"topics": [
+"standard-form"
+]
+},
+{
+"id": "1.9H-A",
+"short": "Solve problems involving standard form",
+"text": "solve problems involving standard form",
+"guidance": "",
+"level": "Higher only",
+"aLevelPart": "solve problems involving standard form",
+"topics": [
+"standard-form"
+]
+}
+]
+},
+{
+"code": "1.10",
+"title": "Applying number",
+"area": "Numbers and the number system",
+"statements": [
+{
+"id": "1.10F-A",
+"short": "Use and apply number in everyday personal, domestic or community…",
+"text": "use and apply number in everyday personal, domestic or community life",
+"guidance": "",
+"level": "Both tiers",
+"aLevelPart": "",
+"topics": [
+"compound-measures-and-units"
+]
+},
+{
+"id": "1.10F-B",
+"short": "Carry out calculations using standard units of mass, length, are…",
+"text": "carry out calculations using standard units of mass, length, area, volume and capacity",
+"guidance": "",
+"level": "Both tiers",
+"aLevelPart": "",
+"topics": [
+"compound-measures-and-units"
+]
+},
+{
+"id": "1.10F-C",
+"short": "Understand and carry out calculations using time, and carry out …",
+"text": "understand and carry out calculations using time, and carry out calculations using money, including converting between currencies",
+"guidance": "",
+"level": "Both tiers",
+"aLevelPart": "",
+"topics": [
+"compound-measures-and-units"
+]
+}
+]
+},
+{
+"code": "1.11",
+"title": "Electronic calculators",
+"area": "Numbers and the number system",
+"statements": [
+{
+"id": "1.11F-A",
+"short": "Use a scientific electronic calculator to determine numerical re…",
+"text": "use a scientific electronic calculator to determine numerical results",
+"guidance": "",
+"level": "Both tiers",
+"aLevelPart": "",
+"topics": [
+"estimation-and-rounding"
+]
+}
+]
+},
+{
+"code": "2.1",
+"title": "Use of symbols",
+"area": "Equations, formulae and identities",
+"statements": [
+{
+"id": "2.1F-A",
+"short": "Understand that symbols may be used to represent numbers in equa…",
+"text": "understand that symbols may be used to represent numbers in equations or variables in expressions and formulae",
+"guidance": "",
+"level": "Both tiers",
+"aLevelPart": "",
+"topics": [
+"expressions-and-substitution"
+]
+},
+{
+"id": "2.1F-B",
+"short": "Understand that algebraic expressions follow the generalised rul…",
+"text": "understand that algebraic expressions follow the generalised rules of arithmetic",
+"guidance": "",
+"level": "Both tiers",
+"aLevelPart": "",
+"topics": [
+"expressions-and-substitution"
+]
+},
+{
+"id": "2.1F-C",
+"short": "Use index notation for positive and negative integer powers",
+"text": "use index notation for positive and negative integer powers (including zero)",
+"guidance": "",
+"level": "Both tiers",
+"aLevelPart": "",
+"topics": [
+"expressions-and-substitution"
+]
+},
+{
+"id": "2.1F-D",
+"short": "Use index laws in simple cases",
+"text": "use index laws in simple cases",
+"guidance": "",
+"level": "Both tiers",
+"aLevelPart": "",
+"topics": [
+"expressions-and-substitution"
+]
+},
+{
+"id": "2.1H-A",
+"short": "Use index notation involving fractional, negative and zero power…",
+"text": "use index notation involving fractional, negative and zero powers",
+"guidance": "",
+"level": "Higher only",
+"aLevelPart": "use index notation involving fractional, negative and zero powers",
+"topics": [
+"expressions-and-substitution"
+]
+}
+]
+},
+{
+"code": "2.2",
+"title": "Algebraic manipulation",
+"area": "Equations, formulae and identities",
+"statements": [
+{
+"id": "2.2F-A",
+"short": "Evaluate expressions by substituting numerical values for letter…",
+"text": "evaluate expressions by substituting numerical values for letters",
+"guidance": "",
+"level": "Both tiers",
+"aLevelPart": "",
+"topics": [
+"expressions-and-substitution"
+]
+},
+{
+"id": "2.2F-B",
+"short": "Collect like terms",
+"text": "collect like terms",
+"guidance": "",
+"level": "Both tiers",
+"aLevelPart": "",
+"topics": [
+"expanding-and-factorising"
+]
+},
+{
+"id": "2.2F-C",
+"short": "Multiply a single term over a bracket",
+"text": "multiply a single term over a bracket",
+"guidance": "",
+"level": "Both tiers",
+"aLevelPart": "",
+"topics": [
+"expanding-and-factorising"
+]
+},
+{
+"id": "2.2F-D",
+"short": "Take out common factors",
+"text": "take out common factors",
+"guidance": "",
+"level": "Both tiers",
+"aLevelPart": "",
+"topics": [
+"expanding-and-factorising"
+]
+},
+{
+"id": "2.2F-E",
+"short": "Expand the product of two simple linear expressions",
+"text": "expand the product of two simple linear expressions",
+"guidance": "",
+"level": "Both tiers",
+"aLevelPart": "",
+"topics": [
+"expanding-and-factorising"
+]
+},
+{
+"id": "2.2F-F",
+"short": "Understand the concept of a quadratic expression and be able to …",
+"text": "understand the concept of a quadratic expression and be able to factorise such expressions (limited to x2 + bx + c)",
+"guidance": "",
+"level": "Both tiers",
+"aLevelPart": "",
+"topics": [
+"expanding-and-factorising"
+]
+},
+{
+"id": "2.2H-A",
+"short": "Expand the product of two or more linear expressions",
+"text": "expand the product of two or more linear expressions",
+"guidance": "",
+"level": "Higher only",
+"aLevelPart": "expand the product of two or more linear expressions",
+"topics": [
+"expanding-and-factorising"
+]
+},
+{
+"id": "2.2H-B",
+"short": "Understand the concept of a quadratic expression and be able to …",
+"text": "understand the concept of a quadratic expression and be able to factorise such expressions",
+"guidance": "",
+"level": "Higher only",
+"aLevelPart": "understand the concept of a quadratic expression and be able to factorise such expressions",
+"topics": [
+"expanding-and-factorising"
+]
+},
+{
+"id": "2.2H-C",
+"short": "Manipulate algebraic fractions where the numerator and/or the de…",
+"text": "manipulate algebraic fractions where the numerator and/or the denominator can be numeric, linear or quadratic",
+"guidance": "",
+"level": "Higher only",
+"aLevelPart": "manipulate algebraic fractions where the numerator and/or the denominator can be numeric, linear or quadratic",
+"topics": [
+"algebraic-fractions"
+]
+},
+{
+"id": "2.2H-D",
+"short": "Complete the square for a given quadratic expression",
+"text": "complete the square for a given quadratic expression",
+"guidance": "",
+"level": "Higher only",
+"aLevelPart": "complete the square for a given quadratic expression",
+"topics": [
+"quadratic-equations"
+]
+},
+{
+"id": "2.2H-E",
+"short": "Use algebra to support and construct proofs",
+"text": "use algebra to support and construct proofs",
+"guidance": "",
+"level": "Higher only",
+"aLevelPart": "use algebra to support and construct proofs",
+"topics": [
+"algebraic-proof"
+]
+}
+]
+},
+{
+"code": "2.3",
+"title": "Expressions and formulae",
+"area": "Equations, formulae and identities",
+"statements": [
+{
+"id": "2.3F-A",
+"short": "Understand that a letter may represent an unknown number or a va…",
+"text": "understand that a letter may represent an unknown number or a variable",
+"guidance": "",
+"level": "Both tiers",
+"aLevelPart": "",
+"topics": [
+"expressions-and-substitution"
+]
+},
+{
+"id": "2.3F-B",
+"short": "Use correct notational conventions for algebraic expressions and…",
+"text": "use correct notational conventions for algebraic expressions and formulae",
+"guidance": "",
+"level": "Both tiers",
+"aLevelPart": "",
+"topics": [
+"expressions-and-substitution"
+]
+},
+{
+"id": "2.3F-C",
+"short": "Substitute positive and negative integers, decimals and fraction…",
+"text": "substitute positive and negative integers, decimals and fractions for words and letters in expressions and formulae",
+"guidance": "",
+"level": "Both tiers",
+"aLevelPart": "",
+"topics": [
+"expressions-and-substitution"
+]
+},
+{
+"id": "2.3F-D",
+"short": "Use formulae from mathematics and other real-life contexts expre…",
+"text": "use formulae from mathematics and other real-life contexts expressed initially in words or diagrammatic form and convert to letters and symbols",
+"guidance": "",
+"level": "Both tiers",
+"aLevelPart": "",
+"topics": [
+"expressions-and-substitution"
+]
+},
+{
+"id": "2.3F-E",
+"short": "Derive a formula or expression",
+"text": "derive a formula or expression",
+"guidance": "",
+"level": "Both tiers",
+"aLevelPart": "",
+"topics": [
+"linear-equations"
+]
+},
+{
+"id": "2.3F-F",
+"short": "Change the subject of a formula where the subject appears once",
+"text": "change the subject of a formula where the subject appears once",
+"guidance": "",
+"level": "Both tiers",
+"aLevelPart": "",
+"topics": [
+"rearranging-formulae"
+]
+},
+{
+"id": "2.3H-A",
+"short": "Understand the process of manipulating formulae or equations to …",
+"text": "understand the process of manipulating formulae or equations to change the subject, to include cases where the subject may appear twice or a power of the subject occurs",
+"guidance": "",
+"level": "Higher only",
+"aLevelPart": "understand the process of manipulating formulae or equations to change the subject, to include cases where the subject may appear twice or a power of the subject occurs",
+"topics": [
+"rearranging-formulae"
+]
+}
+]
+},
+{
+"code": "2.4",
+"title": "Linear equations",
+"area": "Equations, formulae and identities",
+"statements": [
+{
+"id": "2.4F-A",
+"short": "Solve linear equations, with integer or fractional coefficients,…",
+"text": "solve linear equations, with integer or fractional coefficients, in one unknown in which the unknown appears on either side or both sides of the equation",
+"guidance": "",
+"level": "Both tiers",
+"aLevelPart": "",
+"topics": [
+"linear-equations"
+]
+},
+{
+"id": "2.4F-B",
+"short": "Set up simple linear equations from given data",
+"text": "set up simple linear equations from given data",
+"guidance": "",
+"level": "Both tiers",
+"aLevelPart": "",
+"topics": [
+"linear-equations"
+]
+}
+]
+},
+{
+"code": "2.5",
+"title": "Proportion",
+"area": "Equations, formulae and identities",
+"statements": [
+{
+"id": "2.5H-A",
+"short": "Set up problems involving direct or inverse proportion and relat…",
+"text": "set up problems involving direct or inverse proportion and relate algebraic solutions to graphical representation of the equations",
+"guidance": "",
+"level": "Higher only",
+"aLevelPart": "set up problems involving direct or inverse proportion and relate algebraic solutions to graphical representation of the equations",
+"topics": [
+"direct-and-inverse-proportion"
+]
+}
+]
+},
+{
+"code": "2.6",
+"title": "Simultaneous linear equations",
+"area": "Equations, formulae and identities",
+"statements": [
+{
+"id": "2.6F-A",
+"short": "Calculate the exact solution of two simultaneous equations in tw…",
+"text": "calculate the exact solution of two simultaneous equations in two unknowns",
+"guidance": "",
+"level": "Both tiers",
+"aLevelPart": "",
+"topics": [
+"simultaneous-equations"
+]
+},
+{
+"id": "2.6H-B",
+"short": "Interpret the equations as lines and the common solution as the …",
+"text": "interpret the equations as lines and the common solution as the point of intersection",
+"guidance": "",
+"level": "Higher only",
+"aLevelPart": "interpret the equations as lines and the common solution as the point of intersection",
+"topics": [
+"simultaneous-equations"
+]
+}
+]
+},
+{
+"code": "2.7",
+"title": "Quadratic equations",
+"area": "Equations, formulae and identities",
+"statements": [
+{
+"id": "2.7F-A",
+"short": "Solve quadratic equations by factorisation",
+"text": "solve quadratic equations by factorisation (limited to x2 + bx + c = 0)",
+"guidance": "",
+"level": "Both tiers",
+"aLevelPart": "",
+"topics": [
+"quadratic-equations"
+]
+},
+{
+"id": "2.7H-A",
+"short": "Solve quadratic equations by factorisation",
+"text": "solve quadratic equations by factorisation",
+"guidance": "",
+"level": "Higher only",
+"aLevelPart": "solve quadratic equations by factorisation",
+"topics": [
+"quadratic-equations"
+]
+},
+{
+"id": "2.7H-B",
+"short": "Solve quadratic equations by using the quadratic formula or comp…",
+"text": "solve quadratic equations by using the quadratic formula or completing the square",
+"guidance": "",
+"level": "Higher only",
+"aLevelPart": "solve quadratic equations by using the quadratic formula or completing the square",
+"topics": [
+"quadratic-equations"
+]
+},
+{
+"id": "2.7H-C",
+"short": "Form and solve quadratic equations from data given in a context",
+"text": "form and solve quadratic equations from data given in a context",
+"guidance": "",
+"level": "Higher only",
+"aLevelPart": "form and solve quadratic equations from data given in a context",
+"topics": [
+"quadratic-equations"
+]
+},
+{
+"id": "2.7H-D",
+"short": "Solve simultaneous equations in two unknowns, one equation being…",
+"text": "solve simultaneous equations in two unknowns, one equation being linear and the other being quadratic",
+"guidance": "",
+"level": "Higher only",
+"aLevelPart": "solve simultaneous equations in two unknowns, one equation being linear and the other being quadratic",
+"topics": [
+"simultaneous-equations"
+]
+}
+]
+},
+{
+"code": "2.8",
+"title": "Inequalities",
+"area": "Equations, formulae and identities",
+"statements": [
+{
+"id": "2.8F-A",
+"short": "Understand and use the symbols >,<, ",
+"text": "understand and use the symbols >,<, ",
+"guidance": "",
+"level": "Both tiers",
+"aLevelPart": "",
+"topics": [
+"inequalities"
+]
+},
+{
+"id": "2.8F-B",
+"short": "Understand and use the convention for open and closed intervals …",
+"text": "understand and use the convention for open and closed intervals on a number line",
+"guidance": "",
+"level": "Both tiers",
+"aLevelPart": "",
+"topics": [
+"inequalities"
+]
+},
+{
+"id": "2.8F-C",
+"short": "Solve simple linear inequalities in one variable and represent t…",
+"text": "solve simple linear inequalities in one variable and represent the solution set on a number line",
+"guidance": "",
+"level": "Both tiers",
+"aLevelPart": "",
+"topics": [
+"inequalities"
+]
+},
+{
+"id": "2.8F-D",
+"short": "Represent simple linear inequalities on rectangular Cartesian gr…",
+"text": "represent simple linear inequalities on rectangular Cartesian graphs",
+"guidance": "",
+"level": "Both tiers",
+"aLevelPart": "",
+"topics": [
+"inequalities"
+]
+},
+{
+"id": "2.8F-E",
+"short": "Identify regions on rectangular Cartesian graphs defined by simp…",
+"text": "identify regions on rectangular Cartesian graphs defined by simple linear inequalities",
+"guidance": "",
+"level": "Both tiers",
+"aLevelPart": "",
+"topics": [
+"inequalities"
+]
+},
+{
+"id": "2.8H-A",
+"short": "Solve quadratic inequalities in one unknown and represent the so…",
+"text": "solve quadratic inequalities in one unknown and represent the solution set on a number line",
+"guidance": "",
+"level": "Higher only",
+"aLevelPart": "solve quadratic inequalities in one unknown and represent the solution set on a number line",
+"topics": [
+"inequalities"
+]
+},
+{
+"id": "2.8H-B",
+"short": "Identify harder examples of regions defined by linear inequaliti…",
+"text": "identify harder examples of regions defined by linear inequalities",
+"guidance": "",
+"level": "Higher only",
+"aLevelPart": "identify harder examples of regions defined by linear inequalities",
+"topics": [
+"inequalities"
+]
+}
+]
+},
+{
+"code": "3.1",
+"title": "Sequences",
+"area": "Sequences, functions and graphs",
+"statements": [
+{
+"id": "3.1F-A",
+"short": "Generate terms of a sequence using term-to-term and position-to-…",
+"text": "generate terms of a sequence using term-to-term and position-to-term definitions of the sequence",
+"guidance": "",
+"level": "Both tiers",
+"aLevelPart": "",
+"topics": [
+"sequences"
+]
+},
+{
+"id": "3.1F-B",
+"short": "Find subsequent terms of an integer sequence and the rule for ge…",
+"text": "find subsequent terms of an integer sequence and the rule for generating it",
+"guidance": "",
+"level": "Both tiers",
+"aLevelPart": "",
+"topics": [
+"sequences"
+]
+},
+{
+"id": "3.1F-C",
+"short": "Use linear expressions to describe the nth term of arithmetic se…",
+"text": "use linear expressions to describe the nth term of arithmetic sequences",
+"guidance": "",
+"level": "Both tiers",
+"aLevelPart": "",
+"topics": [
+"sequences"
+]
+},
+{
+"id": "3.1H-A",
+"short": "Understand and use common difference",
+"text": "understand and use common difference (d) and first term (a) in an arithmetic sequence ( 1)",
+"guidance": "",
+"level": "Higher only",
+"aLevelPart": "understand and use common difference (d) and first term (a) in an arithmetic sequence ( 1)",
+"topics": [
+"sequences"
+]
+},
+{
+"id": "3.1H-B",
+"short": "Know and use nth term = a + n − d",
+"text": "know and use nth term = a + n − d",
+"guidance": "",
+"level": "Higher only",
+"aLevelPart": "know and use nth term = a + n − d",
+"topics": [
+"sequences"
+]
+},
+{
+"id": "3.1H-C",
+"short": "Find the sum of the first n terms of an arithmetic series",
+"text": "find the sum of the first n terms of an arithmetic series (Sn)",
+"guidance": "",
+"level": "Higher only",
+"aLevelPart": "find the sum of the first n terms of an arithmetic series (Sn)",
+"topics": [
+"sequences"
+]
+}
+]
+},
+{
+"code": "3.2",
+"title": "Function notation",
+"area": "Sequences, functions and graphs",
+"statements": [
+{
+"id": "3.2H-A",
+"short": "Understand the concept that a function is a mapping between elem…",
+"text": "understand the concept that a function is a mapping between elements of two sets",
+"guidance": "",
+"level": "Higher only",
+"aLevelPart": "understand the concept that a function is a mapping between elements of two sets",
+"topics": [
+"functions"
+]
+},
+{
+"id": "3.2H-B",
+"short": "Use function notations of the form f",
+"text": "use function notations of the form f(x) = … and f : x  …",
+"guidance": "",
+"level": "Higher only",
+"aLevelPart": "use function notations of the form f(x) = … and f : x  …",
+"topics": [
+"functions"
+]
+},
+{
+"id": "3.2H-C",
+"short": "Understand the terms ‘domain’ and ‘range’ and which values may n…",
+"text": "understand the terms ‘domain’ and ‘range’ and which values may need to be excluded from a domain",
+"guidance": "",
+"level": "Higher only",
+"aLevelPart": "understand the terms ‘domain’ and ‘range’ and which values may need to be excluded from a domain",
+"topics": [
+"functions"
+]
+},
+{
+"id": "3.2H-D",
+"short": "Understand and find the composite function fg and the inverse fu…",
+"text": "understand and find the composite function fg and the inverse function f-1",
+"guidance": "",
+"level": "Higher only",
+"aLevelPart": "understand and find the composite function fg and the inverse function f-1",
+"topics": [
+"functions"
+]
+}
+]
+},
+{
+"code": "3.3",
+"title": "Graphs",
+"area": "Sequences, functions and graphs",
+"statements": [
+{
+"id": "3.3F-A",
+"short": "Interpret information presented in a range of linear and non-lin…",
+"text": "interpret information presented in a range of linear and non-linear graphs",
+"guidance": "",
+"level": "Both tiers",
+"aLevelPart": "",
+"topics": [
+"real-life-graphs"
+]
+},
+{
+"id": "3.3F-B",
+"short": "Understand and use conventions for rectangular Cartesian coordin…",
+"text": "understand and use conventions for rectangular Cartesian coordinates",
+"guidance": "",
+"level": "Both tiers",
+"aLevelPart": "",
+"topics": [
+"straight-line-graphs"
+]
+},
+{
+"id": "3.3F-C",
+"short": "Plot points",
+"text": "plot points (x, y) in any of the four quadrants or locate points with given coordinates",
+"guidance": "",
+"level": "Both tiers",
+"aLevelPart": "",
+"topics": [
+"straight-line-graphs"
+]
+},
+{
+"id": "3.3F-D",
+"short": "Determine the coordinates of points identified by geometrical in…",
+"text": "determine the coordinates of points identified by geometrical information",
+"guidance": "",
+"level": "Both tiers",
+"aLevelPart": "",
+"topics": [
+"straight-line-graphs"
+]
+},
+{
+"id": "3.3F-E",
+"short": "Determine the coordinates of the midpoint of a line segment, giv…",
+"text": "determine the coordinates of the midpoint of a line segment, given the coordinates of the two end points",
+"guidance": "",
+"level": "Both tiers",
+"aLevelPart": "",
+"topics": [
+"straight-line-graphs"
+]
+},
+{
+"id": "3.3F-F",
+"short": "Draw and interpret straight line conversion graphs",
+"text": "draw and interpret straight line conversion graphs",
+"guidance": "",
+"level": "Both tiers",
+"aLevelPart": "",
+"topics": [
+"real-life-graphs"
+]
+},
+{
+"id": "3.3F-G",
+"short": "Find the gradient of a straight line",
+"text": "find the gradient of a straight line",
+"guidance": "",
+"level": "Both tiers",
+"aLevelPart": "",
+"topics": [
+"straight-line-graphs"
+]
+},
+{
+"id": "3.3F-H",
+"short": "Recognise that equations of the form y = mx + c are straight lin…",
+"text": "recognise that equations of the form y = mx + c are straight line graphs with gradient m and intercept on the y-axis at the point (0, c)",
+"guidance": "",
+"level": "Both tiers",
+"aLevelPart": "",
+"topics": [
+"straight-line-graphs"
+]
+},
+{
+"id": "3.3F-I",
+"short": "Recognise, generate points and plot graphs of linear and quadrat…",
+"text": "recognise, generate points and plot graphs of linear and quadratic functions",
+"guidance": "",
+"level": "Both tiers",
+"aLevelPart": "",
+"topics": [
+"graphs-of-functions"
+]
+},
+{
+"id": "3.3H-A",
+"short": "Recognise, plot and draw graphs with equation",
+"text": "recognise, plot and draw graphs with equation: 3 2 y = Ax + Bx + Cx + D in which: (i) the constants are integers and some could be zero (ii) the letters x and y can be replaced with any other two letters or: E F y Ax 3 Bx 2 Cx D = + + + + + 2 x x in which: (i) the constants are numerical and at least three of them are zero (ii) the letters x and y can be replaced with any other two letters or: y = sin , x y = cos , x y = tan x for angles of any size (in degrees)",
+"guidance": "",
+"level": "Higher only",
+"aLevelPart": "recognise, plot and draw graphs with equation: 3 2 y = Ax + Bx + Cx + D in which: (i) the constants are integers and some could be zero (ii) the letters x and y can be replaced with any other two letters or: E F y Ax 3 Bx 2 Cx D = + + + + + 2 x x in which: (i) the constants are numerical and at least three of them are zero (ii) the letters x and y can be replaced with any other two letters or: y = sin , x y = cos , x y = tan x for angles of any size (in degrees)",
+"topics": [
+"graphs-of-functions"
+]
+},
+{
+"id": "3.3H-B",
+"short": "Apply to the graph of y = f",
+"text": "apply to the graph of y = f(x) the transformations y = f(x) + a, y = f(ax), y = f(x + a), y = af(x) for linear, quadratic, sine and cosine functions",
+"guidance": "",
+"level": "Higher only",
+"aLevelPart": "apply to the graph of y = f(x) the transformations y = f(x) + a, y = f(ax), y = f(x + a), y = af(x) for linear, quadratic, sine and cosine functions",
+"topics": [
+"graph-transformations"
+]
+},
+{
+"id": "3.3H-C",
+"short": "Interpret and analyse transformations of functions and write the…",
+"text": "interpret and analyse transformations of functions and write the functions algebraically",
+"guidance": "",
+"level": "Higher only",
+"aLevelPart": "interpret and analyse transformations of functions and write the functions algebraically",
+"topics": [
+"graph-transformations"
+]
+},
+{
+"id": "3.3H-D",
+"short": "Find the gradients of non-linear graphs",
+"text": "find the gradients of non-linear graphs",
+"guidance": "",
+"level": "Higher only",
+"aLevelPart": "find the gradients of non-linear graphs",
+"topics": [
+"real-life-graphs"
+]
+},
+{
+"id": "3.3H-E",
+"short": "Find the intersection points of two graphs, one linear",
+"text": "find the intersection points of two graphs, one linear ( y ) and one 1 ( y ) non-linear , and and recognise that 2 the solutions correspond to the solutions of ( y − y ) = 0 2 1",
+"guidance": "",
+"level": "Higher only",
+"aLevelPart": "find the intersection points of two graphs, one linear ( y ) and one 1 ( y ) non-linear , and and recognise that 2 the solutions correspond to the solutions of ( y − y ) = 0 2 1",
+"topics": [
+"graphs-of-functions"
+]
+},
+{
+"id": "3.3H-F",
+"short": "Calculate the gradient of a straight line given the coordinates …",
+"text": "calculate the gradient of a straight line given the coordinates of two points",
+"guidance": "",
+"level": "Higher only",
+"aLevelPart": "calculate the gradient of a straight line given the coordinates of two points",
+"topics": [
+"straight-line-graphs"
+]
+},
+{
+"id": "3.3H-G",
+"short": "Find the equation of a straight line parallel to a given line",
+"text": "find the equation of a straight line parallel to a given line; find the equation of a straight line perpendicular to a given line",
+"guidance": "",
+"level": "Higher only",
+"aLevelPart": "find the equation of a straight line parallel to a given line; find the equation of a straight line perpendicular to a given line",
+"topics": [
+"straight-line-graphs"
+]
+}
+]
+},
+{
+"code": "3.4",
+"title": "Calculus",
+"area": "Sequences, functions and graphs",
+"statements": [
+{
+"id": "3.4H-A",
+"short": "Understand the concept of a variable rate of change",
+"text": "understand the concept of a variable rate of change",
+"guidance": "",
+"level": "Higher only",
+"aLevelPart": "understand the concept of a variable rate of change",
+"topics": [
+"differentiation"
+]
+},
+{
+"id": "3.4H-B",
+"short": "Differentiate integer powers of x",
+"text": "differentiate integer powers of x",
+"guidance": "",
+"level": "Higher only",
+"aLevelPart": "differentiate integer powers of x",
+"topics": [
+"differentiation"
+]
+},
+{
+"id": "3.4H-C",
+"short": "Determine gradients, rates of change, stationary points, turning…",
+"text": "determine gradients, rates of change, stationary points, turning points (maxima and minima) by differentiation and relate these to graphs",
+"guidance": "",
+"level": "Higher only",
+"aLevelPart": "determine gradients, rates of change, stationary points, turning points (maxima and minima) by differentiation and relate these to graphs",
+"topics": [
+"differentiation"
+]
+},
+{
+"id": "3.4H-D",
+"short": "Distinguish between maxima and minima by considering the general…",
+"text": "distinguish between maxima and minima by considering the general shape of the graph only",
+"guidance": "",
+"level": "Higher only",
+"aLevelPart": "distinguish between maxima and minima by considering the general shape of the graph only",
+"topics": [
+"differentiation"
+]
+},
+{
+"id": "3.4H-E",
+"short": "Apply calculus to linear kinematics and to other simple practica…",
+"text": "apply calculus to linear kinematics and to other simple practical problems",
+"guidance": "",
+"level": "Higher only",
+"aLevelPart": "apply calculus to linear kinematics and to other simple practical problems",
+"topics": [
+"differentiation"
+]
+}
+]
+},
+{
+"code": "4.1",
+"title": "Angles, lines and triangles",
+"area": "Geometry",
+"statements": [
+{
+"id": "4.1F-A",
+"short": "Distinguish between acute, obtuse, reflex and right angles",
+"text": "distinguish between acute, obtuse, reflex and right angles",
+"guidance": "",
+"level": "Both tiers",
+"aLevelPart": "",
+"topics": [
+"angles-and-polygons"
+]
+},
+{
+"id": "4.1F-B",
+"short": "Use angle properties of intersecting lines, parallel lines and a…",
+"text": "use angle properties of intersecting lines, parallel lines and angles on a straight line",
+"guidance": "",
+"level": "Both tiers",
+"aLevelPart": "",
+"topics": [
+"angles-and-polygons"
+]
+},
+{
+"id": "4.1F-C",
+"short": "Understand the exterior angle of a triangle property and the ang…",
+"text": "understand the exterior angle of a triangle property and the angle sum of a triangle property",
+"guidance": "",
+"level": "Both tiers",
+"aLevelPart": "",
+"topics": [
+"angles-and-polygons"
+]
+},
+{
+"id": "4.1F-D",
+"short": "Understand the terms ‘isosceles’, ‘equilateral’ and ‘right-angle…",
+"text": "understand the terms ‘isosceles’, ‘equilateral’ and ‘right-angled triangles’ and the angle properties of these triangles",
+"guidance": "",
+"level": "Both tiers",
+"aLevelPart": "",
+"topics": [
+"angles-and-polygons"
+]
+}
+]
+},
+{
+"code": "4.2",
+"title": "Polygons",
+"area": "Geometry",
+"statements": [
+{
+"id": "4.2F-A",
+"short": "Recognise and give the names of polygons",
+"text": "recognise and give the names of polygons",
+"guidance": "",
+"level": "Both tiers",
+"aLevelPart": "",
+"topics": [
+"angles-and-polygons"
+]
+},
+{
+"id": "4.2F-B",
+"short": "Understand and use the term ‘quadrilateral’ and the angle sum pr…",
+"text": "understand and use the term ‘quadrilateral’ and the angle sum property of quadrilaterals",
+"guidance": "",
+"level": "Both tiers",
+"aLevelPart": "",
+"topics": [
+"angles-and-polygons"
+]
+},
+{
+"id": "4.2F-C",
+"short": "Understand and use the properties of the parallelogram, rectangl…",
+"text": "understand and use the properties of the parallelogram, rectangle, square, rhombus, trapezium and kite",
+"guidance": "",
+"level": "Both tiers",
+"aLevelPart": "",
+"topics": [
+"angles-and-polygons"
+]
+},
+{
+"id": "4.2F-D",
+"short": "Understand the term ‘regular polygon’ and calculate interior and…",
+"text": "understand the term ‘regular polygon’ and calculate interior and exterior angles of regular polygons",
+"guidance": "",
+"level": "Both tiers",
+"aLevelPart": "",
+"topics": [
+"angles-and-polygons"
+]
+},
+{
+"id": "4.2F-E",
+"short": "Understand and use the angle sum of polygons",
+"text": "understand and use the angle sum of polygons",
+"guidance": "",
+"level": "Both tiers",
+"aLevelPart": "",
+"topics": [
+"angles-and-polygons"
+]
+},
+{
+"id": "4.2F-F",
+"short": "Understand congruence as meaning the same shape and size",
+"text": "understand congruence as meaning the same shape and size",
+"guidance": "",
+"level": "Both tiers",
+"aLevelPart": "",
+"topics": [
+"angles-and-polygons"
+]
+},
+{
+"id": "4.2F-G",
+"short": "Understand that two or more polygons with the same shape and siz…",
+"text": "understand that two or more polygons with the same shape and size are said to be congruent to each other",
+"guidance": "",
+"level": "Both tiers",
+"aLevelPart": "",
+"topics": [
+"angles-and-polygons"
+]
+}
+]
+},
+{
+"code": "4.3",
+"title": "Symmetry",
+"area": "Geometry",
+"statements": [
+{
+"id": "4.3F-A",
+"short": "Identify any lines of symmetry and the order of rotational symme…",
+"text": "identify any lines of symmetry and the order of rotational symmetry of a given two-dimensional figure",
+"guidance": "",
+"level": "Both tiers",
+"aLevelPart": "",
+"topics": [
+"angles-and-polygons"
+]
+}
+]
+},
+{
+"code": "4.4",
+"title": "Measures",
+"area": "Geometry",
+"statements": [
+{
+"id": "4.4F-A",
+"short": "Interpret scales on a range of measuring instruments",
+"text": "interpret scales on a range of measuring instruments",
+"guidance": "",
+"level": "Both tiers",
+"aLevelPart": "",
+"topics": [
+"scale-drawings-and-bearings"
+]
+},
+{
+"id": "4.4F-B",
+"short": "Calculate time intervals in terms of the 24-hour and the 12-hour…",
+"text": "calculate time intervals in terms of the 24-hour and the 12-hour clock",
+"guidance": "",
+"level": "Both tiers",
+"aLevelPart": "",
+"topics": [
+"compound-measures-and-units"
+]
+},
+{
+"id": "4.4F-C",
+"short": "Make sensible estimates of a range of measures",
+"text": "make sensible estimates of a range of measures",
+"guidance": "",
+"level": "Both tiers",
+"aLevelPart": "",
+"topics": [
+"compound-measures-and-units"
+]
+},
+{
+"id": "4.4F-D",
+"short": "Understand angle measure including three-figure bearings",
+"text": "understand angle measure including three-figure bearings",
+"guidance": "",
+"level": "Both tiers",
+"aLevelPart": "",
+"topics": [
+"scale-drawings-and-bearings"
+]
+},
+{
+"id": "4.4F-E",
+"short": "Measure an angle to the nearest degree",
+"text": "measure an angle to the nearest degree",
+"guidance": "",
+"level": "Both tiers",
+"aLevelPart": "",
+"topics": [
+"scale-drawings-and-bearings"
+]
+},
+{
+"id": "4.4F-F",
+"short": "Understand and use the relationship between average speed, dista…",
+"text": "understand and use the relationship between average speed, distance and time",
+"guidance": "",
+"level": "Both tiers",
+"aLevelPart": "",
+"topics": [
+"compound-measures-and-units"
+]
+},
+{
+"id": "4.4F-G",
+"short": "Use compound measure such as speed, density and pressure",
+"text": "use compound measure such as speed, density and pressure",
+"guidance": "",
+"level": "Both tiers",
+"aLevelPart": "",
+"topics": [
+"compound-measures-and-units"
+]
+}
+]
+},
+{
+"code": "4.5",
+"title": "Construction",
+"area": "Geometry",
+"statements": [
+{
+"id": "4.5F-A",
+"short": "Measure and draw lines to the nearest millimetre",
+"text": "measure and draw lines to the nearest millimetre",
+"guidance": "",
+"level": "Both tiers",
+"aLevelPart": "",
+"topics": [
+"constructions-and-loci"
+]
+},
+{
+"id": "4.5F-B",
+"short": "Construct triangles and other two-dimensional shapes using a com…",
+"text": "construct triangles and other two-dimensional shapes using a combination of a ruler, a protractor and compasses",
+"guidance": "",
+"level": "Both tiers",
+"aLevelPart": "",
+"topics": [
+"constructions-and-loci"
+]
+},
+{
+"id": "4.5F-C",
+"short": "Solve problems using scale drawings",
+"text": "solve problems using scale drawings",
+"guidance": "",
+"level": "Both tiers",
+"aLevelPart": "",
+"topics": [
+"constructions-and-loci"
+]
+},
+{
+"id": "4.5F-D",
+"short": "Use straight edge and compasses to",
+"text": "use straight edge and compasses to: (i) construct the perpendicular bisector of a line segment (ii) construct the bisector of an angle",
+"guidance": "",
+"level": "Both tiers",
+"aLevelPart": "",
+"topics": [
+"constructions-and-loci"
+]
+}
+]
+},
+{
+"code": "4.6",
+"title": "Circle properties",
+"area": "Geometry",
+"statements": [
+{
+"id": "4.6F-A",
+"short": "Recognise the terms ‘centre’, ‘radius’, ‘chord’, ‘diameter’, ‘ci…",
+"text": "recognise the terms ‘centre’, ‘radius’, ‘chord’, ‘diameter’, ‘circumference’, ‘tangent’, ‘arc’, ‘sector’ and ‘segment’ of a circle",
+"guidance": "",
+"level": "Both tiers",
+"aLevelPart": "",
+"topics": [
+"circle-theorems"
+]
+},
+{
+"id": "4.6F-B",
+"short": "Understand chord and tangent properties of circles",
+"text": "understand chord and tangent properties of circles",
+"guidance": "",
+"level": "Both tiers",
+"aLevelPart": "",
+"topics": [
+"circle-theorems"
+]
+},
+{
+"id": "4.6H-A",
+"short": "Understand and use the internal and external intersecting chord …",
+"text": "understand and use the internal and external intersecting chord properties",
+"guidance": "",
+"level": "Higher only",
+"aLevelPart": "understand and use the internal and external intersecting chord properties",
+"topics": [
+"circle-theorems"
+]
+},
+{
+"id": "4.6H-B",
+"short": "Recognise the term ‘cyclic quadrilateral’",
+"text": "recognise the term ‘cyclic quadrilateral’",
+"guidance": "",
+"level": "Higher only",
+"aLevelPart": "recognise the term ‘cyclic quadrilateral’",
+"topics": [
+"circle-theorems"
+]
+},
+{
+"id": "4.6H-C",
+"short": "Understand and use angle properties of the circle including",
+"text": "understand and use angle properties of the circle including: (i) angle subtended by an arc at the centre of a circle is twice the angle subtended at any point on the remaining part of the circumference (ii) angle subtended at the circumference by a diameter is a right angle (iii) angles in the same segment are equal (iv) the sum of the opposite angles of a cyclic quadrilateral is 180° (v) the alternate segment theorem",
+"guidance": "",
+"level": "Higher only",
+"aLevelPart": "understand and use angle properties of the circle including: (i) angle subtended by an arc at the centre of a circle is twice the angle subtended at any point on the remaining part of the circumference (ii) angle subtended at the circumference by a diameter is a right angle (iii) angles in the same segment are equal (iv) the sum of the opposite angles of a cyclic quadrilateral is 180° (v) the alternate segment theorem",
+"topics": [
+"circle-theorems"
+]
+}
+]
+},
+{
+"code": "4.7",
+"title": "Geometrical reasoning",
+"area": "Geometry",
+"statements": [
+{
+"id": "4.7F-A",
+"short": "Give informal reasons, where required, when arriving at numerica…",
+"text": "give informal reasons, where required, when arriving at numerical solutions to geometrical problems",
+"guidance": "",
+"level": "Both tiers",
+"aLevelPart": "",
+"topics": [
+"angles-and-polygons"
+]
+},
+{
+"id": "4.7H-A",
+"short": "Provide reasons, using standard geometrical statements, to suppo…",
+"text": "provide reasons, using standard geometrical statements, to support numerical values for angles obtained in any geometrical context involving lines, polygons and circles",
+"guidance": "",
+"level": "Higher only",
+"aLevelPart": "provide reasons, using standard geometrical statements, to support numerical values for angles obtained in any geometrical context involving lines, polygons and circles",
+"topics": [
+"angles-and-polygons"
+]
+}
+]
+},
+{
+"code": "4.8",
+"title": "Trigonometry and Pythagoras’ theorem",
+"area": "Geometry",
+"statements": [
+{
+"id": "4.8F-A",
+"short": "Know, understand and use Pythagoras’ theorem in two dimensions",
+"text": "know, understand and use Pythagoras’ theorem in two dimensions",
+"guidance": "",
+"level": "Both tiers",
+"aLevelPart": "",
+"topics": [
+"pythagoras-and-trigonometry"
+]
+},
+{
+"id": "4.8F-B",
+"short": "Know, understand and use sine, cosine and tangent of acute angle…",
+"text": "know, understand and use sine, cosine and tangent of acute angles to determine lengths and angles of a right-angled triangle",
+"guidance": "",
+"level": "Both tiers",
+"aLevelPart": "",
+"topics": [
+"pythagoras-and-trigonometry"
+]
+},
+{
+"id": "4.8F-C",
+"short": "Apply trigonometrical methods to solve problems in two dimension…",
+"text": "apply trigonometrical methods to solve problems in two dimensions",
+"guidance": "",
+"level": "Both tiers",
+"aLevelPart": "",
+"topics": [
+"pythagoras-and-trigonometry"
+]
+},
+{
+"id": "4.8H-A",
+"short": "Understand and use sine, cosine and tangent of obtuse angles",
+"text": "understand and use sine, cosine and tangent of obtuse angles",
+"guidance": "",
+"level": "Higher only",
+"aLevelPart": "understand and use sine, cosine and tangent of obtuse angles",
+"topics": [
+"trigonometric-graphs-and-equations"
+]
+},
+{
+"id": "4.8H-B",
+"short": "Understand and use angles of elevation and depression",
+"text": "understand and use angles of elevation and depression",
+"guidance": "",
+"level": "Higher only",
+"aLevelPart": "understand and use angles of elevation and depression",
+"topics": [
+"pythagoras-and-trigonometry"
+]
+},
+{
+"id": "4.8H-C",
+"short": "Understand and use the sine and cosine rules for any triangle",
+"text": "understand and use the sine and cosine rules for any triangle",
+"guidance": "",
+"level": "Higher only",
+"aLevelPart": "understand and use the sine and cosine rules for any triangle",
+"topics": [
+"sine-and-cosine-rules"
+]
+},
+{
+"id": "4.8H-D",
+"short": "Use Pythagoras’ theorem in three dimensions",
+"text": "use Pythagoras’ theorem in three dimensions",
+"guidance": "",
+"level": "Higher only",
+"aLevelPart": "use Pythagoras’ theorem in three dimensions",
+"topics": [
+"pythagoras-and-trigonometry"
+]
+},
+{
+"id": "4.8H-E",
+"short": "Understand and use the formula 1 ab sin C 2 for the area of a tr…",
+"text": "understand and use the formula 1 ab sin C 2 for the area of a triangle",
+"guidance": "",
+"level": "Higher only",
+"aLevelPart": "understand and use the formula 1 ab sin C 2 for the area of a triangle",
+"topics": [
+"sine-and-cosine-rules"
+]
+},
+{
+"id": "4.8H-F",
+"short": "Apply trigonometrical methods to solve problems in three dimensi…",
+"text": "apply trigonometrical methods to solve problems in three dimensions, including finding the angle between a line and a plane",
+"guidance": "",
+"level": "Higher only",
+"aLevelPart": "apply trigonometrical methods to solve problems in three dimensions, including finding the angle between a line and a plane",
+"topics": [
+"pythagoras-and-trigonometry"
+]
+}
+]
+},
+{
+"code": "4.9",
+"title": "Mensuration of 2D shapes",
+"area": "Geometry",
+"statements": [
+{
+"id": "4.9F-A",
+"short": "Convert measurements within the metric system to include linear …",
+"text": "convert measurements within the metric system to include linear and area units",
+"guidance": "",
+"level": "Both tiers",
+"aLevelPart": "",
+"topics": [
+"area-and-perimeter"
+]
+},
+{
+"id": "4.9F-B",
+"short": "Find the perimeter of shapes made from triangles and rectangles",
+"text": "find the perimeter of shapes made from triangles and rectangles",
+"guidance": "",
+"level": "Both tiers",
+"aLevelPart": "",
+"topics": [
+"area-and-perimeter"
+]
+},
+{
+"id": "4.9F-C",
+"short": "Find the area of simple shapes using the formulae for the areas …",
+"text": "find the area of simple shapes using the formulae for the areas of triangles and rectangles",
+"guidance": "",
+"level": "Both tiers",
+"aLevelPart": "",
+"topics": [
+"area-and-perimeter"
+]
+},
+{
+"id": "4.9F-D",
+"short": "Find the area of parallelograms and trapezia",
+"text": "find the area of parallelograms and trapezia",
+"guidance": "",
+"level": "Both tiers",
+"aLevelPart": "",
+"topics": [
+"area-and-perimeter"
+]
+},
+{
+"id": "4.9F-E",
+"short": "Find circumferences and areas of circles using relevant formulae",
+"text": "find circumferences and areas of circles using relevant formulae; find perimeters and areas of semicircles",
+"guidance": "",
+"level": "Both tiers",
+"aLevelPart": "",
+"topics": [
+"area-and-perimeter"
+]
+},
+{
+"id": "4.9H-A",
+"short": "Find perimeters and areas of sectors of circles",
+"text": "find perimeters and areas of sectors of circles",
+"guidance": "",
+"level": "Higher only",
+"aLevelPart": "find perimeters and areas of sectors of circles",
+"topics": [
+"area-and-perimeter"
+]
+}
+]
+},
+{
+"code": "4.10",
+"title": "3D shapes and volume",
+"area": "Geometry",
+"statements": [
+{
+"id": "4.10F-A",
+"short": "Recognise and give the names of solids",
+"text": "recognise and give the names of solids",
+"guidance": "",
+"level": "Both tiers",
+"aLevelPart": "",
+"topics": [
+"volume-and-surface-area"
+]
+},
+{
+"id": "4.10F-B",
+"short": "Understand the terms ‘face’, ‘edge’ and ‘vertex’ in the context …",
+"text": "understand the terms ‘face’, ‘edge’ and ‘vertex’ in the context of 3D solids",
+"guidance": "",
+"level": "Both tiers",
+"aLevelPart": "",
+"topics": [
+"volume-and-surface-area"
+]
+},
+{
+"id": "4.10F-C",
+"short": "Find the surface area of simple shapes using the area formulae f…",
+"text": "find the surface area of simple shapes using the area formulae for triangles and rectangles",
+"guidance": "",
+"level": "Both tiers",
+"aLevelPart": "",
+"topics": [
+"volume-and-surface-area"
+]
+},
+{
+"id": "4.10F-D",
+"short": "Find the surface area of a cylinder",
+"text": "find the surface area of a cylinder",
+"guidance": "",
+"level": "Both tiers",
+"aLevelPart": "",
+"topics": [
+"volume-and-surface-area"
+]
+},
+{
+"id": "4.10F-E",
+"short": "Find the volume of prisms, including cuboids and cylinders, usin…",
+"text": "find the volume of prisms, including cuboids and cylinders, using an appropriate formula",
+"guidance": "",
+"level": "Both tiers",
+"aLevelPart": "",
+"topics": [
+"volume-and-surface-area"
+]
+},
+{
+"id": "4.10F-F",
+"short": "Convert between units of volume within the metric system",
+"text": "convert between units of volume within the metric system",
+"guidance": "",
+"level": "Both tiers",
+"aLevelPart": "",
+"topics": [
+"compound-measures-and-units"
+]
+},
+{
+"id": "4.10H-A",
+"short": "Find the surface area and volume of a sphere and a right circula…",
+"text": "find the surface area and volume of a sphere and a right circular cone using relevant formulae",
+"guidance": "",
+"level": "Higher only",
+"aLevelPart": "find the surface area and volume of a sphere and a right circular cone using relevant formulae",
+"topics": [
+"volume-and-surface-area"
+]
+}
+]
+},
+{
+"code": "4.11",
+"title": "Similarity",
+"area": "Geometry",
+"statements": [
+{
+"id": "4.11F-A",
+"short": "Understand and use the geometrical properties that similar figur…",
+"text": "understand and use the geometrical properties that similar figures have corresponding lengths in the same ratio but corresponding angles remain unchanged",
+"guidance": "",
+"level": "Both tiers",
+"aLevelPart": "",
+"topics": [
+"congruence-and-similarity"
+]
+},
+{
+"id": "4.11F-B",
+"short": "Use and interpret maps and scale drawings",
+"text": "use and interpret maps and scale drawings",
+"guidance": "",
+"level": "Both tiers",
+"aLevelPart": "",
+"topics": [
+"congruence-and-similarity"
+]
+},
+{
+"id": "4.11H-A",
+"short": "Understand that areas of similar figures are in the ratio of the…",
+"text": "understand that areas of similar figures are in the ratio of the square of corresponding sides",
+"guidance": "",
+"level": "Higher only",
+"aLevelPart": "understand that areas of similar figures are in the ratio of the square of corresponding sides",
+"topics": [
+"congruence-and-similarity"
+]
+},
+{
+"id": "4.11H-B",
+"short": "Understand that volumes of similar figures are in the ratio of t…",
+"text": "understand that volumes of similar figures are in the ratio of the cube of corresponding sides",
+"guidance": "",
+"level": "Higher only",
+"aLevelPart": "understand that volumes of similar figures are in the ratio of the cube of corresponding sides",
+"topics": [
+"congruence-and-similarity"
+]
+},
+{
+"id": "4.11H-C",
+"short": "Use areas and volumes of similar figures in solving problems",
+"text": "use areas and volumes of similar figures in solving problems",
+"guidance": "",
+"level": "Higher only",
+"aLevelPart": "use areas and volumes of similar figures in solving problems",
+"topics": [
+"congruence-and-similarity"
+]
+}
+]
+},
+{
+"code": "5.1",
+"title": "Vectors",
+"area": "Vectors and transformation geometry",
+"statements": [
+{
+"id": "5.1H-A",
+"short": "Understand that a vector has both magnitude and direction",
+"text": "understand that a vector has both magnitude and direction",
+"guidance": "",
+"level": "Higher only",
+"aLevelPart": "understand that a vector has both magnitude and direction",
+"topics": [
+"vectors"
+]
+},
+{
+"id": "5.1H-B",
+"short": "Understand and use vector notation including column vectors",
+"text": "understand and use vector notation including column vectors",
+"guidance": "",
+"level": "Higher only",
+"aLevelPart": "understand and use vector notation including column vectors",
+"topics": [
+"vectors"
+]
+},
+{
+"id": "5.1H-C",
+"short": "Multiply vectors by scalar quantities",
+"text": "multiply vectors by scalar quantities",
+"guidance": "",
+"level": "Higher only",
+"aLevelPart": "multiply vectors by scalar quantities",
+"topics": [
+"vectors"
+]
+},
+{
+"id": "5.1H-D",
+"short": "Add and subtract vectors",
+"text": "add and subtract vectors",
+"guidance": "",
+"level": "Higher only",
+"aLevelPart": "add and subtract vectors",
+"topics": [
+"vectors"
+]
+},
+{
+"id": "5.1H-E",
+"short": "Calculate the modulus",
+"text": "calculate the modulus (magnitude) of a vector",
+"guidance": "",
+"level": "Higher only",
+"aLevelPart": "calculate the modulus (magnitude) of a vector",
+"topics": [
+"vectors"
+]
+},
+{
+"id": "5.1H-F",
+"short": "Find the resultant of two or more vectors",
+"text": "find the resultant of two or more vectors",
+"guidance": "",
+"level": "Higher only",
+"aLevelPart": "find the resultant of two or more vectors",
+"topics": [
+"vectors"
+]
+},
+{
+"id": "5.1H-G",
+"short": "Apply vector methods for simple geometrical proofs",
+"text": "apply vector methods for simple geometrical proofs",
+"guidance": "",
+"level": "Higher only",
+"aLevelPart": "apply vector methods for simple geometrical proofs",
+"topics": [
+"vectors"
+]
+}
+]
+},
+{
+"code": "5.2",
+"title": "Transformation geometry",
+"area": "Vectors and transformation geometry",
+"statements": [
+{
+"id": "5.2F-A",
+"short": "Understand that rotations are specified by a centre and an angle",
+"text": "understand that rotations are specified by a centre and an angle",
+"guidance": "",
+"level": "Both tiers",
+"aLevelPart": "",
+"topics": [
+"transformations"
+]
+},
+{
+"id": "5.2F-B",
+"short": "Rotate a shape about a point through a given angle",
+"text": "rotate a shape about a point through a given angle",
+"guidance": "",
+"level": "Both tiers",
+"aLevelPart": "",
+"topics": [
+"transformations"
+]
+},
+{
+"id": "5.2F-C",
+"short": "Recognise that an anti-clockwise rotation is a positive angle of…",
+"text": "recognise that an anti-clockwise rotation is a positive angle of rotation and a clockwise rotation is a negative angle of rotation",
+"guidance": "",
+"level": "Both tiers",
+"aLevelPart": "",
+"topics": [
+"transformations"
+]
+},
+{
+"id": "5.2F-D",
+"short": "Understand that reflections are specified by a mirror line",
+"text": "understand that reflections are specified by a mirror line",
+"guidance": "",
+"level": "Both tiers",
+"aLevelPart": "",
+"topics": [
+"transformations"
+]
+},
+{
+"id": "5.2F-E",
+"short": "Construct a mirror line given an object and reflect a shape give…",
+"text": "construct a mirror line given an object and reflect a shape given a mirror line",
+"guidance": "",
+"level": "Both tiers",
+"aLevelPart": "",
+"topics": [
+"transformations"
+]
+},
+{
+"id": "5.2F-F",
+"short": "Understand that translations are specified by a distance and dir…",
+"text": "understand that translations are specified by a distance and direction",
+"guidance": "",
+"level": "Both tiers",
+"aLevelPart": "",
+"topics": [
+"transformations"
+]
+},
+{
+"id": "5.2F-G",
+"short": "Translate a shape",
+"text": "translate a shape",
+"guidance": "",
+"level": "Both tiers",
+"aLevelPart": "",
+"topics": [
+"transformations"
+]
+},
+{
+"id": "5.2F-H",
+"short": "Understand and use column vectors in translations",
+"text": "understand and use column vectors in translations",
+"guidance": "",
+"level": "Both tiers",
+"aLevelPart": "",
+"topics": [
+"transformations"
+]
+},
+{
+"id": "5.2F-I",
+"short": "Understand that rotations, reflections and translations preserve…",
+"text": "understand that rotations, reflections and translations preserve length and angle so that a transformed shape under any of these transformations remains congruent to the original shape",
+"guidance": "",
+"level": "Both tiers",
+"aLevelPart": "",
+"topics": [
+"transformations"
+]
+},
+{
+"id": "5.2F-J",
+"short": "Understand that enlargements are specified by a centre and a sca…",
+"text": "understand that enlargements are specified by a centre and a scale factor",
+"guidance": "",
+"level": "Both tiers",
+"aLevelPart": "",
+"topics": [
+"transformations"
+]
+},
+{
+"id": "5.2F-K",
+"short": "Understand that enlargements preserve angles and not lengths",
+"text": "understand that enlargements preserve angles and not lengths",
+"guidance": "",
+"level": "Both tiers",
+"aLevelPart": "",
+"topics": [
+"transformations"
+]
+},
+{
+"id": "5.2F-L",
+"short": "Enlarge a shape given the scale factor",
+"text": "enlarge a shape given the scale factor",
+"guidance": "",
+"level": "Both tiers",
+"aLevelPart": "",
+"topics": [
+"transformations"
+]
+},
+{
+"id": "5.2F-M",
+"short": "Identify and give complete descriptions of transformations",
+"text": "identify and give complete descriptions of transformations",
+"guidance": "",
+"level": "Both tiers",
+"aLevelPart": "",
+"topics": [
+"transformations"
+]
+}
+]
+},
+{
+"code": "6.1",
+"title": "Graphical representation of data",
+"area": "Statistics and probability",
+"statements": [
+{
+"id": "6.1F-A",
+"short": "Use different methods of presenting data Pictograms, bar charts",
+"text": "use different methods of presenting data Pictograms, bar charts",
+"guidance": "",
+"level": "Both tiers",
+"aLevelPart": "",
+"topics": [
+"charts-and-diagrams"
+]
+},
+{
+"id": "6.1F-B",
+"short": "Use appropriate methods of tabulation to enable the construction…",
+"text": "use appropriate methods of tabulation to enable the construction of statistical diagrams",
+"guidance": "",
+"level": "Both tiers",
+"aLevelPart": "",
+"topics": [
+"charts-and-diagrams"
+]
+},
+{
+"id": "6.1F-C",
+"short": "Interpret statistical diagrams",
+"text": "interpret statistical diagrams",
+"guidance": "",
+"level": "Both tiers",
+"aLevelPart": "",
+"topics": [
+"charts-and-diagrams"
+]
+},
+{
+"id": "6.1H-A",
+"short": "Construct and interpret histograms",
+"text": "construct and interpret histograms",
+"guidance": "",
+"level": "Higher only",
+"aLevelPart": "construct and interpret histograms",
+"topics": [
+"histograms"
+]
+},
+{
+"id": "6.1H-B",
+"short": "Construct cumulative frequency diagrams from tabulated data",
+"text": "construct cumulative frequency diagrams from tabulated data",
+"guidance": "",
+"level": "Higher only",
+"aLevelPart": "construct cumulative frequency diagrams from tabulated data",
+"topics": [
+"cumulative-frequency-and-box-plots"
+]
+},
+{
+"id": "6.1H-C",
+"short": "Use cumulative frequency diagrams",
+"text": "use cumulative frequency diagrams",
+"guidance": "",
+"level": "Higher only",
+"aLevelPart": "use cumulative frequency diagrams",
+"topics": [
+"cumulative-frequency-and-box-plots"
+]
+}
+]
+},
+{
+"code": "6.2",
+"title": "Statistical measures",
+"area": "Statistics and probability",
+"statements": [
+{
+"id": "6.2F-A",
+"short": "Understand the concept of average",
+"text": "understand the concept of average",
+"guidance": "",
+"level": "Both tiers",
+"aLevelPart": "",
+"topics": [
+"averages-and-spread"
+]
+},
+{
+"id": "6.2F-B",
+"short": "Calculate the mean, median, mode and range for a discrete data s…",
+"text": "calculate the mean, median, mode and range for a discrete data set",
+"guidance": "",
+"level": "Both tiers",
+"aLevelPart": "",
+"topics": [
+"averages-and-spread"
+]
+},
+{
+"id": "6.2F-C",
+"short": "Calculate an estimate for the mean for grouped data",
+"text": "calculate an estimate for the mean for grouped data",
+"guidance": "",
+"level": "Both tiers",
+"aLevelPart": "",
+"topics": [
+"averages-and-spread"
+]
+},
+{
+"id": "6.2F-D",
+"short": "Identify the modal class for grouped data",
+"text": "identify the modal class for grouped data",
+"guidance": "",
+"level": "Both tiers",
+"aLevelPart": "",
+"topics": [
+"averages-and-spread"
+]
+},
+{
+"id": "6.2H-A",
+"short": "Estimate the median from a cumulative frequency diagram",
+"text": "estimate the median from a cumulative frequency diagram",
+"guidance": "",
+"level": "Higher only",
+"aLevelPart": "estimate the median from a cumulative frequency diagram",
+"topics": [
+"averages-and-spread"
+]
+},
+{
+"id": "6.2H-B",
+"short": "Understand the concept of a measure of spread",
+"text": "understand the concept of a measure of spread",
+"guidance": "",
+"level": "Higher only",
+"aLevelPart": "understand the concept of a measure of spread",
+"topics": [
+"averages-and-spread"
+]
+},
+{
+"id": "6.2H-C",
+"short": "Find the interquartile range from a discrete data set",
+"text": "find the interquartile range from a discrete data set",
+"guidance": "",
+"level": "Higher only",
+"aLevelPart": "find the interquartile range from a discrete data set",
+"topics": [
+"averages-and-spread"
+]
+},
+{
+"id": "6.2H-D",
+"short": "Estimate the interquartile range from a cumulative frequency dia…",
+"text": "estimate the interquartile range from a cumulative frequency diagram",
+"guidance": "",
+"level": "Higher only",
+"aLevelPart": "estimate the interquartile range from a cumulative frequency diagram",
+"topics": [
+"averages-and-spread"
+]
+}
+]
+},
+{
+"code": "6.3",
+"title": "Probability",
+"area": "Statistics and probability",
+"statements": [
+{
+"id": "6.3F-A",
+"short": "Understand the language of probability",
+"text": "understand the language of probability",
+"guidance": "",
+"level": "Both tiers",
+"aLevelPart": "",
+"topics": [
+"probability"
+]
+},
+{
+"id": "6.3F-B",
+"short": "Understand and use the probability scale P",
+"text": "understand and use the probability scale P(certainty) = 1",
+"guidance": "",
+"level": "Both tiers",
+"aLevelPart": "",
+"topics": [
+"probability"
+]
+},
+{
+"id": "6.3F-C",
+"short": "Understand and use estimates or measures of probability from the…",
+"text": "understand and use estimates or measures of probability from theoretical models",
+"guidance": "",
+"level": "Both tiers",
+"aLevelPart": "",
+"topics": [
+"probability"
+]
+},
+{
+"id": "6.3F-D",
+"short": "Find probabilities from a Venn diagram",
+"text": "find probabilities from a Venn diagram",
+"guidance": "",
+"level": "Both tiers",
+"aLevelPart": "",
+"topics": [
+"sets-and-venn-diagrams",
+"probability"
+]
+},
+{
+"id": "6.3F-E",
+"short": "Understand the concepts of a sample space and an event, and how …",
+"text": "understand the concepts of a sample space and an event, and how the probability of an event happening can be determined from the sample space",
+"guidance": "",
+"level": "Both tiers",
+"aLevelPart": "",
+"topics": [
+"probability"
+]
+},
+{
+"id": "6.3F-F",
+"short": "List all the outcomes for single events and for two successive e…",
+"text": "list all the outcomes for single events and for two successive events in a systematic way",
+"guidance": "",
+"level": "Both tiers",
+"aLevelPart": "",
+"topics": [
+"probability"
+]
+},
+{
+"id": "6.3F-G",
+"short": "Estimate probabilities from previously collected data",
+"text": "estimate probabilities from previously collected data",
+"guidance": "",
+"level": "Both tiers",
+"aLevelPart": "",
+"topics": [
+"probability"
+]
+},
+{
+"id": "6.3F-H",
+"short": "Calculate the probability of the complement of an event happenin…",
+"text": "calculate the probability of the complement of an event happening",
+"guidance": "",
+"level": "Both tiers",
+"aLevelPart": "",
+"topics": [
+"probability"
+]
+},
+{
+"id": "6.3H-A",
+"short": "Draw and use tree diagrams",
+"text": "draw and use tree diagrams",
+"guidance": "",
+"level": "Higher only",
+"aLevelPart": "draw and use tree diagrams",
+"topics": [
+"tree-diagrams-and-conditional-probability"
+]
+},
+{
+"id": "6.3H-B",
+"short": "Determine the probability that two or more independent events wi…",
+"text": "determine the probability that two or more independent events will occur",
+"guidance": "",
+"level": "Higher only",
+"aLevelPart": "determine the probability that two or more independent events will occur",
+"topics": [
+"tree-diagrams-and-conditional-probability"
+]
+},
+{
+"id": "6.3H-C",
+"short": "Use simple conditional probability when combining events",
+"text": "use simple conditional probability when combining events",
+"guidance": "",
+"level": "Higher only",
+"aLevelPart": "use simple conditional probability when combining events",
+"topics": [
+"tree-diagrams-and-conditional-probability"
+]
+},
+{
+"id": "6.3H-D",
+"short": "Apply probability to simple problems",
+"text": "apply probability to simple problems",
+"guidance": "",
+"level": "Higher only",
+"aLevelPart": "apply probability to simple problems",
+"topics": [
+"probability"
+]
+}
+]
+}
+]

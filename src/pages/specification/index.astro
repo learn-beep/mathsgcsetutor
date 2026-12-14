@@ -1,0 +1,56 @@
+---
+import Base from '../../layouts/Base.astro';
+import Hint from '../../components/Hint.astro';
+import spec from '../../data/spec.json';
+import { topicByslug } from '../../lib/data';
+import { S } from '../../lib/site';
+import Icon from '../../components/Icon.astro';
+const areas = [...new Set(spec.map((s) => s.area))];
+const total = spec.reduce((n, s) => n + s.statements.length, 0);
+const pill = (l) => /only/i.test(l) ? 'pill-hard' : /part|fuller/i.test(l) ? 'pill-medium' : 'pill-easy';
+const label = (l) => l === 'part Higher' ? 'Partly Higher only' : l;
+const hi = S.tier === 'Extended' ? 'Extended-only part' : 'Higher-only part';
+---
+<Base title={`${S.label} topic checklist (${S.code} ${S.tier}): everything you need to know, tickable`} description={`All ${total} points of the ${S.label} ${S.tier} specification as a checklist you can tick off, each linked to the past-paper questions that test it.`} context="specification" leadLine="Lots still to tick? A tutor can help you plan the order and fill the gaps.">
+  <h1>Topic checklist</h1>
+  <p>This is everything that can come up in {S.label} ({S.tier}), taken from the {S.publisher} specification. Tick each one when you feel confident with it. It's very satisfying watching the number go up, and anything unticked tells you what to do next. Your ticks are saved on this device only.</p>
+  <Hint id="ticks" text="Your ticks stay on this device. The revision planner uses them to choose which topics to put in your plan." />
+  <p class="muted"><span id="done">0</span> of {total} ticked · <button class="chip" type="button" id="clear">Clear my ticks</button></p>
+  {areas.map((area) => (
+    <>
+      <h2 class="strand-head h-ico"><Icon name="checklist" />{area}</h2>
+      {spec.filter((s) => s.area === area).map((s) => (
+        <section>
+          <h3>{s.code} {s.title}</h3>
+          <ul class="spec-list">
+            {s.statements.map((st) => (
+              <li>
+                <label>
+                  <input type="checkbox" data-spec={st.id} />
+                  <span>
+                    <strong><a href={`/spec/${st.id}/`}>{st.id} {st.short}</a></strong>
+                    {st.level && <span class={`pill ${pill(st.level)}`}>{label(st.level)}</span>}
+                    <br /><span class="muted small-text">{st.text}</span>
+                    {st.aLevelPart && <><br /><span class="small-text">{hi}: {st.aLevelPart}</span></>}
+                    {st.topics.length > 0 && <><br /><span class="small-text">Questions: {st.topics.map((t, i) => <>{i ? ' · ' : ''}<a href={`/questions/${t}/`}>{topicByslug.get(t)?.name ?? t}</a></>)}</span></>}
+                  </span>
+                </label>
+              </li>
+            ))}
+          </ul>
+        </section>
+      ))}
+    </>
+  ))}
+  <script>
+    const KEY = 'mgt-spec';
+    const boxes = document.querySelectorAll('input[data-spec]');
+    const done = document.getElementById('done');
+    let state = {};
+    try { state = JSON.parse(localStorage.getItem(KEY) || '{}'); } catch {}
+    const paint = () => { let n = 0; boxes.forEach((b) => { b.checked = !!state[b.dataset.spec]; if (b.checked) n++; }); done.textContent = String(n); };
+    boxes.forEach((b) => b.addEventListener('change', () => { state[b.dataset.spec] = b.checked; try { localStorage.setItem(KEY, JSON.stringify(state)); } catch {} paint(); }));
+    document.getElementById('clear').addEventListener('click', () => { state = {}; try { localStorage.removeItem(KEY); } catch {} paint(); });
+    paint();
+  </script>
+</Base>

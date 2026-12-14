@@ -1,0 +1,31 @@
+---
+import Base from '../../layouts/Base.astro';
+import { BOARDS } from '../../lib/site';
+import Icon from '../../components/Icon.astro';
+---
+<Base title="GCSE maths tutor online: Edexcel, AQA and IGCSE (Higher tier)" description="One-to-one online GCSE and IGCSE maths lessons with Tania, an experienced maths teacher. Edexcel, AQA, Edexcel International GCSE and Cambridge IGCSE." context="tutors" leadLine="Tell us the school year, the exam board and the grade you're aiming for, and we'll arrange a first lesson.">
+  <h1>GCSE maths tutor: Edexcel, AQA and IGCSE</h1>
+  <p>One-to-one lessons online, for students in Years 9, 10 and 11 and anyone resitting. Lessons are calm, friendly and go at your pace. Whether you want to feel secure at a grade 5 or you're pushing for a 9, the aim is the same: to help maths make sense, so you walk into the exam feeling ready.</p>
+  <h2 class="h-ico"><Icon name="users" />Tania</h2>
+  <p>Tania has nearly 40 years of experience teaching maths and still has a tremendous enthusiasm for the subject. She has a deep understanding of how students learn maths and the best ways to help when something isn't clicking. She currently teaches GCSE Maths and A-level Maths at a top sixth-form college, so she knows the GCSE course inside out and exactly which skills matter most for what comes next. She is immensely popular with her students.</p>
+  <p><strong>£75 for a 45-minute lesson</strong>, one-to-one online.</p>
+  <h2 class="h-ico"><Icon name="file" />Exam boards</h2>
+  <ul>{BOARDS.map((b) => <li><a href={b[1]}>{b[3]}</a></li>)}</ul>
+  <h2 class="h-ico"><Icon name="arrow" />How it works</h2>
+  <ol class="steps">
+    <li><Icon name="comment" /><div><strong>Get in touch</strong><span>A parent or carer messages us on WhatsApp, or sends the enquiry form, with the school year, the exam board and some good times for lessons.</span></div></li>
+    <li><Icon name="users" /><div><strong>Have a first lesson</strong><span>Meet your tutor and see how it feels.</span></div></li>
+    <li><Icon name="calendar" /><div><strong>Book your lessons</strong><span>If it's a good fit, lessons are booked with your tutor from then on, usually once a week.</span></div></li>
+  </ol>
+  <h2 class="h-ico"><Icon name="lightbulb" />What to expect in a lesson</h2>
+  <ul>
+    <li>You choose what to work on: a topic from school, some homework, or a past paper you'd like to go through.</li>
+    <li>Your tutor explains it step by step, then you try questions together until it feels comfortable.</li>
+    <li>No question is a silly question. Asking is how you get better.</li>
+  </ul>
+  <h2 class="h-ico"><Icon name="star" />What students and parents say</h2>
+  <p>Reviews of Tania from her A-level maths students and their parents.</p>
+  <blockquote class="review"><p>Our experience with Tania (maths tutor) has been outstanding. She was incredibly patient, created a personalised learning plan, and gave our daughter the attention she needed to thrive. Thanks to her guidance, my daughter achieved an A grade at her A level and has secured a placement for Medicine. We couldn’t be happier with the results and Tania.</p><footer>★★★★★ P S, parent, July 2024</footer></blockquote>
+  <blockquote class="review"><p>Tania is a brilliant A Level Maths tutor. She has helped my daughter with some difficult topics. Tania is very engaging and extremely good in explaining concepts and exam techniques. We have seen good progress in my daughter’s performance. A big thank you to Tania.</p><footer>★★★★★ Madhura Vardam, parent, February 2023</footer></blockquote>
+  <p class="muted">Google reviews of A-level Tutors Online.</p>
+</Base>

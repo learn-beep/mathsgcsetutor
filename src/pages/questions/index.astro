@@ -1,0 +1,20 @@
+---
+import Base from '../../layouts/Base.astro';
+import { allTopics, firstYear } from '../../lib/data';
+import { S, STRANDS, strandNo } from '../../lib/site';
+import Icon from '../../components/Icon.astro';
+import { STRAND_ICON } from '../../lib/icons.js';
+---
+<Base title={`${S.label} questions by topic (${S.tier}, every paper since ${firstYear})`} context="questions-index">
+  <h1>Questions by topic</h1>
+  <p>Every {S.label} {S.tier === 'Extended' ? 'Extended' : 'Higher tier'} past-paper question since {firstYear}, sorted into {allTopics.length} topics. Pick the topic you're doing in class this week, or one you'd like to feel more confident about. Each question has its mark scheme and, where there is one, the examiner's comment.</p>
+  <nav class="tool-strip" aria-label="Areas of maths">{STRANDS.filter((s) => allTopics.some((t) => t.strand === s)).map((s) => <a href={`#${s.toLowerCase().replace(/ /g, '-')}`}><Icon name={STRAND_ICON[s]} />{s}</a>)}</nav>
+  {STRANDS.filter((s) => allTopics.some((t) => t.strand === s)).map((s) => (
+    <>
+      <h2 class="strand-head h-ico" id={s.toLowerCase().replace(/ /g, "-")}><Icon name={STRAND_ICON[s]} />{s}</h2>
+      <ul class="topic-list">
+        {allTopics.filter((t) => t.strand === s).map((t) => <li><a href={`/questions/${t.slug}/`}><span>{t.name}</span><span class="strand"><span class={`badge badge-${strandNo(t.strand)}`}>{t.strand}</span> {t.parts} questions</span></a></li>)}
+      </ul>
+    </>
+  ))}
+</Base>

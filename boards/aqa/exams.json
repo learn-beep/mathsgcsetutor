@@ -1,0 +1,31 @@
+{
+ "series": "Summer 2027",
+ "source": "AQA GCSE summer 2027 examination timetable",
+ "papers": [
+  {
+   "code": "8300/1H",
+   "name": "Paper 1 (non-calculator)",
+   "date": "2027-05-14",
+   "session": "Morning",
+   "length": "1 hour 30 minutes",
+   "marks": 80
+  },
+  {
+   "code": "8300/2H",
+   "name": "Paper 2 (calculator)",
+   "date": "2027-05-27",
+   "session": "Morning",
+   "length": "1 hour 30 minutes",
+   "marks": 80
+  },
+  {
+   "code": "8300/3H",
+   "name": "Paper 3 (calculator)",
+   "date": "2027-06-14",
+   "session": "Morning",
+   "length": "1 hour 30 minutes",
+   "marks": 80
+  }
+ ],
+ "note": ""
+}

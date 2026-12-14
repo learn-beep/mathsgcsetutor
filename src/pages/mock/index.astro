@@ -1,0 +1,50 @@
+---
+import Base from '../../layouts/Base.astro';
+import Icon from '../../components/Icon.astro';
+import { S, hasNonCalc } from '../../lib/site';
+---
+<Base title={`${S.label} mini-mock builder: short timed papers from real exam questions`} description={`Build a short timed mock from real ${S.label} past-paper questions, with a mix of topics like the real exam. Do it on screen or print it with the mark schemes.`} context="mock" leadLine="Would you like a mock marked and talked through with you? Our tutor does exactly that.">
+  <h1>Mini-mock builder</h1>
+  <p>This builds a short paper from real exam questions, mixing the topics like the real thing and starting with the easier marks. Do it on screen with the timer, or print it. A 20-mark mock takes about {Math.round(20 * S.pace / 60)} minutes, so it fits nicely into an evening.</p>
+  <div class="panel" id="setup" data-pace={S.pace} data-noncalc={hasNonCalc ? "1" : ""}>
+    {hasNonCalc && <><h3>Paper</h3>
+    <div class="chips" data-group="area"><button class="chip" type="button" data-v="calc" aria-pressed="true">Calculator</button><button class="chip" type="button" data-v="non">Non-calculator</button></div></>}
+    <h3>Marks</h3>
+    <div class="chips" data-group="marks">{[20, 40, 80].map((m, i) => <button class="chip" type="button" data-v={m} aria-pressed={i === 0 ? 'true' : 'false'}>{m} marks (about {Math.round(m * S.pace / 60)} min)</button>)}</div>
+    <div><button class="btn btn-accent" type="button" id="build">Build my mock</button></div>
+  </div>
+  <div id="paper" hidden>
+    <div class="playbar"><span id="title"></span><span class="timer" id="timer"></span><span><button class="btn" type="button" id="starttimer"><Icon name="timer" />Start timer</button> <button class="btn" type="button" id="print"><Icon name="printer" />Print</button> <button class="btn" type="button" id="share"><Icon name="link" />Copy link</button></span></div>
+    <div id="cards"></div>
+    <div class="btn-row"><button class="btn btn-accent" type="button" id="rebuild">Build another</button></div>
+  </div>
+  <script>
+    import { loadBank, card, shuffle, fmtTime } from '../../scripts/player.js';
+    const $ = (s) => document.querySelector(s);
+    const sel = { area: 'calc', marks: 20 };
+    const PACE = Number(document.getElementById('setup').dataset.pace), SPLIT = !!document.getElementById('setup').dataset.noncalc;
+    let bank = null, timer = null, secs = 0;
+    document.querySelectorAll('[data-group]').forEach((g) => g.querySelectorAll('.chip').forEach((b) => b.addEventListener('click', () => { g.querySelectorAll('.chip').forEach((x) => x.setAttribute('aria-pressed', 'false')); b.setAttribute('aria-pressed', 'true'); sel[g.dataset.group] = g.dataset.group === 'marks' ? Number(b.dataset.v) : b.dataset.v; })));
+    loadBank().then((b) => { bank = b; });
+    $('#build').addEventListener('click', () => {
+      if (!bank) return;
+      let pool = shuffle(bank.q.filter((q) => q.c && (!SPLIT || (sel.area === 'calc') === !!q.k)));
+      const picked = [], seen = new Set(); let total = 0;
+      for (const q of pool) { if (total >= sel.marks) break; if (q.t.some((t) => seen.has(t)) && pool.length > 40) continue; if (total + q.m > sel.marks + 3) continue; picked.push(q); q.t.forEach((t) => seen.add(t)); total += q.m; }
+      for (const q of pool) { if (total >= sel.marks) break; if (picked.includes(q) || total + q.m > sel.marks + 3) continue; picked.push(q); total += q.m; }  // top up when the one-per-topic pass falls short
+      picked.sort((a, b) => a.m - b.m);
+      $('#setup').hidden = true; $('#paper').hidden = false;
+      $('#title').textContent = `${SPLIT ? (sel.area === 'calc' ? 'Calculator' : 'Non-calculator') + ' mini-mock' : 'Mini-mock'}: ${picked.length} questions, ${total} marks`;
+      secs = Math.round(total * PACE); $('#timer').textContent = fmtTime(secs); if (timer) clearInterval(timer);
+      renderPicked(picked);
+      location.hash = 'set=' + picked.map((q) => q.id).join(',');
+      window.scrollTo({ top: 0 });
+    });
+    function renderPicked(picked) { const holder = $('#cards'); holder.innerHTML = ''; picked.forEach((q, n) => { const c = card(q); c.querySelector('.meta strong').textContent = `Q${n + 1} (from ${q.s} Paper ${q.p} Q${q.q})`; holder.appendChild(c); }); }
+    $('#share').addEventListener('click', async () => { const url = location.href.split('#')[0] + location.hash; try { await navigator.clipboard.writeText(url); window.mgtToast && window.mgtToast('Link copied'); } catch { prompt('Copy this link', url); } });
+    loadBank().then(() => { const m = location.hash.match(/set=([^&]+)/); if (!m || !bank) return; const ids = m[1].split(','); const picked = ids.map((id) => bank.q.find((q) => q.id === id)).filter(Boolean); if (!picked.length) return; const total = picked.reduce((a, q) => a + q.m, 0); $('#setup').hidden = true; $('#paper').hidden = false; $('#title').textContent = `Shared mock: ${picked.length} questions, ${total} marks`; secs = Math.round(total * PACE); $('#timer').textContent = fmtTime(secs); renderPicked(picked); });
+    $('#starttimer').addEventListener('click', () => { if (timer) clearInterval(timer); timer = setInterval(() => { secs--; $('#timer').textContent = fmtTime(Math.max(secs, 0)); if (secs <= 0) { clearInterval(timer); $('#timer').textContent = "Time's up"; } }, 1000); });
+    $('#print').addEventListener('click', () => { document.querySelectorAll('#cards img[data-src]').forEach((img) => { img.src = img.dataset.src; img.removeAttribute('data-src'); }); setTimeout(() => window.print(), 300); });
+    $('#rebuild').addEventListener('click', () => { if (timer) clearInterval(timer); $('#paper').hidden = true; $('#setup').hidden = false; window.scrollTo({ top: 0 }); });
+  </script>
+</Base>

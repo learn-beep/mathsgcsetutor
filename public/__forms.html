@@ -1,0 +1,22 @@
+<!-- Static skeleton so Netlify registers the enquiry form at deploy time. Field names must match LeadBlock.astro exactly. -->
+<form name="enquiry" data-netlify="true" netlify-honeypot="bot-field" hidden>
+  <input type="hidden" name="form-name" value="enquiry" />
+  <input name="bot-field" />
+  <input name="name" type="text" />
+  <input name="email" type="email" />
+  <select name="who"><option>Parent or carer</option><option>Student</option></select>
+  <select name="year"><option>Year 9</option><option>Year 10</option><option>Year 11</option><option>Resitting</option><option>Other</option></select>
+  <input name="target" type="text" />
+  <input name="availability" type="text" />
+  <textarea name="message"></textarea>
+  <input type="hidden" name="source" />
+  <input type="hidden" name="board" />
+  <input type="hidden" name="subject" />
+</form>
+<form name="mistake" data-netlify="true" netlify-honeypot="bot-field" hidden>
+  <input type="hidden" name="form-name" value="mistake" />
+  <input name="bot-field" />
+  <input name="page" type="url" />
+  <textarea name="detail"></textarea>
+  <input name="email" type="email" />
+</form>

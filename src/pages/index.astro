@@ -1,0 +1,89 @@
+---
+import Base from '../layouts/Base.astro';
+import { allTopics, allQuestions, allPapers, firstYear } from '../lib/data';
+import { S, BOARDS } from '../lib/site';
+import Icon from '../components/Icon.astro';
+import Steps from '../components/Steps.astro';
+import { STRAND_ICON } from '../lib/icons.js';
+const featured = ['quadratic-equations', 'simultaneous-equations', 'circle-theorems', 'surds', 'vectors', 'histograms', 'sine-and-cosine-rules', 'algebraic-fractions', 'tree-diagrams-and-conditional-probability', 'direct-and-inverse-proportion', 'bounds', 'ratio'];
+const top = featured.map((s) => allTopics.find((t) => t.slug === s)).filter((t) => t && t.parts >= 8);
+const me = BOARDS.find((b) => b[0] === S.board);
+const others = BOARDS.filter((b) => b[0] !== S.board);
+const topics = allTopics.map((t) => ({ slug: t.slug, name: t.name, strand: t.strand, parts: t.parts }));
+---
+<Base title={`${S.label}: ${S.tier} past-paper questions by topic, with mark schemes`} context="home" leadLine={`Not sure where to start? Tell us the school year and the grade you're aiming for, and we'll set up a first lesson with our ${S.label} tutor.`}>
+  <h1>{S.label}, one topic at a time</h1>
+  <p>Pick a topic, try some real exam questions, then check the mark scheme. That's it. {allQuestions.length.toLocaleString()} question parts from {allPapers.length} {S.tier === 'Extended' ? 'Extended' : 'Higher tier'} papers since {firstYear}, all free, with no sign-up.</p>
+  <p class="muted">{S.long}.</p>
+
+  <p class="board-note">Not sure which exam board you're on? Ask your maths teacher, or look at the front of a past paper from school. Other boards on this site: {others.map((b, i) => <>{i ? ' · ' : ''}<a href={b[1]}>{b[3]}</a></>)}</p>
+
+  <div class="progress-box" id="progress" hidden>
+    <strong>Your progress so far</strong>
+    <dl><div><dt>Checklist ticks</dt><dd id="pr-ticks">0</dd></div><div><dt>Questions marked</dt><dd id="pr-q">0</dd></div><div><dt>Topic to work on next</dt><dd id="pr-weak">—</dd></div></dl>
+    <a href="/planner/">Build a revision plan from these</a> · <a href="/specification/">Checklist</a>
+  </div>
+
+  <nav class="tool-strip" aria-label="Key tools">
+    <a href="/practice/"><Icon name="target" />Practice</a>
+    <a href="/mock/"><Icon name="timer" />Mini-mock</a>
+    <a href="/past-papers/"><Icon name="file" />Past papers</a>
+    <a href="/formulae-sheet/"><Icon name="sigma" />{S.formulaeName}</a>
+    <a href="/specification/"><Icon name="checklist" />Checklist</a>
+  </nav>
+
+  <label for="topic-search" class="muted h-ico"><Icon name="search" />Find a topic</label>
+  <input id="topic-search" class="search" type="search" placeholder="e.g. circle theorems" autocomplete="off" />
+
+  <h2 class="strand-head h-ico"><Icon name="star" />Popular topics</h2>
+  <ul class="topic-list" id="topic-list">
+    {top.map((t) => <li><a href={`/questions/${t.slug}/`}><span class="t-ico"><Icon name={STRAND_ICON[t.strand]} />{t.name}</span><span class="strand">{t.parts} questions</span></a></li>)}
+  </ul>
+  <p><a href="/questions/">See all {allTopics.length} topics</a></p>
+
+  <Steps />
+
+  <h2 class="h-ico"><Icon name="layers" />Everything on the site</h2>
+  <div class="tiles">
+    <a class="tile-card" href="/questions/"><Icon name="book" /><strong>Questions by topic</strong><span>Every exam question, sorted into {allTopics.length} topics</span></a>
+    <a class="tile-card" href="/past-papers/"><Icon name="file" /><strong>Past papers</strong><span>Every paper, question by question, with the mark schemes</span></a>
+    <a class="tile-card" href="/practice/"><Icon name="target" /><strong>Practice</strong><span>Real questions one at a time. Mark yourself and watch your score grow</span></a>
+    <a class="tile-card" href="/mock/"><Icon name="timer" /><strong>Mini-mock builder</strong><span>A short timed paper made from real questions</span></a>
+    <a class="tile-card" href="/today/"><Icon name="star" /><strong>Question of the day</strong><span>One question a day. A two-minute habit</span></a>
+    <a class="tile-card" href="/formulae-sheet/"><Icon name="sigma" /><strong>{S.formulaeName}</strong><span>What you're given in the exam and what you need to learn</span></a>
+    <a class="tile-card" href="/specification/"><Icon name="checklist" /><strong>Topic checklist</strong><span>Everything you need to know, ready to tick off</span></a>
+    <a class="tile-card" href="/analysis/"><Icon name="chart" /><strong>What comes up</strong><span>Which topics carry the most marks, paper by paper</span></a>
+    <a class="tile-card" href="/grade-boundaries/"><Icon name="calculator" /><strong>Grade boundaries and dates</strong><span>Grade calculator and the {S.examYear} exam dates with a countdown</span></a>
+    <a class="tile-card" href="/planner/"><Icon name="calendar" /><strong>Revision planner</strong><span>A week-by-week plan up to your first paper</span></a>
+    <a class="tile-card" href="/hardest-questions/"><Icon name="zap" /><strong>Challenge questions</strong><span>The questions students found toughest, for when you want a stretch</span></a>
+    <a class="tile-card" href="/tutors/"><Icon name="users" /><strong>Tutor</strong><span>One-to-one lessons online</span></a>
+  </div>
+
+  <a class="sister-card" href="https://www.sciencegcsetutor.com/"><Icon name="flask" /><div><strong>Doing GCSE Science too?</strong><span>Our science site works the same way: real exam questions by topic for Biology, Chemistry and Physics.</span></div></a>
+
+  <script define:vars={{ topics }}>
+    try {
+      const ticks = JSON.parse(localStorage.getItem('mgt-spec') || '{}'), scores = JSON.parse(localStorage.getItem('mgt-scores') || '{}');
+      const nTicks = Object.values(ticks).filter(Boolean).length, rows = Object.entries(scores);
+      const nQ = rows.reduce((n, [, r]) => n + (r.n || 0), 0);
+      if (nTicks || nQ) {
+        document.getElementById('progress').hidden = false;
+        document.getElementById('pr-ticks').textContent = nTicks;
+        document.getElementById('pr-q').textContent = nQ;
+        const weak = rows.filter(([, r]) => r.total).sort((a, b) => a[1].earned / a[1].total - b[1].earned / b[1].total)[0];
+        if (weak) { const t = topics.find((x) => x.slug === weak[0]); document.getElementById('pr-weak').innerHTML = t ? `<a href="/questions/${t.slug}/">${t.name.split(':')[0].split(',')[0]}</a>` : '—'; }
+      }
+    } catch {}
+    const input = document.getElementById('topic-search');
+    const list = document.getElementById('topic-list');
+    const initial = list.innerHTML;
+    input.addEventListener('input', () => {
+      const q = input.value.trim().toLowerCase();
+      if (!q) { list.innerHTML = initial; return; }
+      const items = topics.filter((t) => t.name.toLowerCase().includes(q) || t.slug.includes(q.replace(/\s+/g, '-')));
+      list.innerHTML = items.length
+        ? items.map((t) => `<li><a href="/questions/${t.slug}/"><span>${t.name}</span><span class="strand">${t.parts} questions</span></a></li>`).join('')
+        : '<li class="muted">No topic matches that. Try a shorter word, or <a href="/questions/">browse all the topics</a>.</li>';
+    });
+  </script>
+</Base>

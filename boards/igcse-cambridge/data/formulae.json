@@ -1,0 +1,57 @@
+{
+ "title": "List of formulas",
+ "intro": "From 2025, page 2 of every Paper 2 and Paper 4 is a list of formulas, so you don't have to memorise these. You still need to know when to use each one, and that is where the marks are.",
+ "given": [
+  [
+   "Area",
+   [
+    "Area of a triangle (½bh)",
+    "Area of a circle",
+    "Circumference of a circle",
+    "Curved surface area of a cylinder",
+    "Curved surface area of a cone",
+    "Surface area of a sphere"
+   ]
+  ],
+  [
+   "Volume",
+   [
+    "Volume of a prism",
+    "Volume of a pyramid",
+    "Volume of a cylinder",
+    "Volume of a cone",
+    "Volume of a sphere"
+   ]
+  ],
+  [
+   "Algebra",
+   [
+    "The quadratic formula"
+   ]
+  ],
+  [
+   "Trigonometry (any triangle)",
+   [
+    "The sine rule",
+    "The cosine rule",
+    "Area of a triangle using ½ab sin C"
+   ]
+  ]
+ ],
+ "inq": [],
+ "inqNote": "",
+ "learn": [
+  "Pythagoras' theorem",
+  "sin, cos and tan in a right-angled triangle",
+  "Area of a rectangle, a parallelogram and a trapezium",
+  "Speed, density and other rates",
+  "Compound interest and percentage change",
+  "The nth term of linear and other sequences",
+  "The rules for differentiating powers of x",
+  "The circle theorems",
+  "Angles in polygons and on parallel lines",
+  "The gradient and the equation of a straight line",
+  "The laws of indices",
+  "The exact values of sin, cos and tan for 0°, 30°, 45°, 60° and 90°"
+ ]
+}

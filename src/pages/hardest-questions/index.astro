@@ -1,0 +1,20 @@
+---
+import Base from '../../layouts/Base.astro';
+import QuestionCard from '../../components/QuestionCard.astro';
+import { allQuestions, firstYear, seriesKey } from '../../lib/data';
+import { S } from '../../lib/site';
+const by = (a, b) => seriesKey(b.series) - seriesKey(a.series);
+const hard = allQuestions.filter((q) => q.difficulty === 'Hard').sort(by);
+const easy = allQuestions.filter((q) => q.difficulty === 'Easy').sort(by);
+---
+<Base title={`${S.label} challenge questions: the ones students found hardest since ${firstYear}`} description={`The ${S.label} ${S.tier} questions that the examiners' reports say students found hardest, each with its mark scheme and the examiner's comment.`} context="hardest" leadLine="Fancy working through the tough ones with someone? Our tutor would love to.">
+  <h1>Challenge questions</h1>
+  <p>These are the {hard.length} question parts that the examiners' reports say students across the country found hardest. They are here for when you want a stretch, not as a place to start. If one beats you, you're in very good company: read the examiner's comment, look at the mark scheme and try it again next week.</p>
+  <p class="muted">Only questions where the examiners' report gives a figure or a clear statement are rated, so most questions have no rating at all.</p>
+  {hard.map((q) => <QuestionCard q={q} showTopics={true} />)}
+  {easy.length > 0 && <>
+    <h2>Marks most students picked up</h2>
+    <p>The {easy.length} rated question parts that most students got right. These are a great confidence boost and the marks you never want to miss.</p>
+    {easy.map((q) => <QuestionCard q={q} showTopics={true} />)}
+  </>}
+</Base>

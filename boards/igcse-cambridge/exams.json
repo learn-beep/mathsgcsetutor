@@ -1,0 +1,23 @@
+{
+ "series": "June 2027",
+ "source": "Cambridge International June 2027 timetable, administrative zone 3 (the zone that includes the UK)",
+ "papers": [
+  {
+   "code": "0580/22",
+   "name": "Paper 2 (non-calculator, Extended)",
+   "date": "2027-04-28",
+   "session": "Morning",
+   "length": "2 hours",
+   "marks": 100
+  },
+  {
+   "code": "0580/42",
+   "name": "Paper 4 (calculator, Extended)",
+   "date": "2027-05-05",
+   "session": "Morning",
+   "length": "2 hours",
+   "marks": 100
+  }
+ ],
+ "note": "Cambridge runs different timetables in different parts of the world. These are the dates for zone 3, which includes the UK. If you are sitting the exam in another country, check the date with your school."
+}

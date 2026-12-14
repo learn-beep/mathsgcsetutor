@@ -1,0 +1,19 @@
+---
+import Base from '../../layouts/Base.astro';
+import weighting from '../../data/weighting.json';
+import { allPapers, byId, topicByslug, seriesKey, firstYear } from '../../lib/data';
+import { S } from '../../lib/site';
+const areas = Object.keys(weighting.areas);
+const palette = ['#e8640c','#1f7a4d','#2b5fb3','#a86b00','#7b3fb3','#b3261e','#0e8a8a','#6b6b6b','#c2185b','#4e7d1e','#5d4037','#00695c','#8e24aa','#ef6c00','#3949ab','#00838f','#c62828','#558b2f','#6d4c41'];
+const colour = Object.fromEntries(areas.map((a, i) => [a, palette[i % palette.length]]));
+const areaOf = (q) => topicByslug.get(q.topics[0])?.strand || q.area;
+const papers = [...allPapers].sort((a, b) => seriesKey(b.series) - seriesKey(a.series) || a.paper.localeCompare(b.paper));
+---
+<Base title={`Every ${S.label} paper as a timeline since ${firstYear}`} description={`Every ${S.label} ${S.tier} paper as a coloured strip: each question is coloured by its area of maths and sized by its marks, so you can see what carries the marks.`} context="timeline">
+  <h1>Every paper, question by question</h1>
+  <p>Each strip is one paper and each block is a question, sized by its marks and coloured by its area of maths. Notice how similar the strips look: the papers follow a pattern, and patterns can be learned. Tap a block to open the question.</p>
+  <div class="tl-key">{areas.map((a) => <span><i style={`background:${colour[a]}`}></i>{a}</span>)}</div>
+  <div class="timeline">
+    {papers.map((p) => { const qs = p.questions.map((id) => byId.get(id)).filter(Boolean); const total = qs.reduce((n, q) => n + q.marks, 0) || 1; return <div class="tl-row"><span class="lab"><a href={`/past-papers/${p.slug}/`}>{p.series.replace('June ', 'Jun ').replace('November ', 'Nov ').replace('January ', 'Jan ').replace('March ', 'Mar ')} P{p.paper}</a></span><div class="tl-strip">{qs.map((q) => <a href={`/past-papers/${p.slug}/#${q.id}`} style={`width:${(100 * q.marks / total).toFixed(2)}%;background:${colour[areaOf(q)] || '#bbb'}`} title={`Q${q.question}: ${q.topics.map((t) => topicByslug.get(t)?.name).join(', ')}, ${q.marks} marks`}></a>)}</div></div>; })}
+  </div>
+</Base>

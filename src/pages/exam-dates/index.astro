@@ -1,0 +1,25 @@
+---
+import Base from '../../layouts/Base.astro';
+import exams from '../../data/exams.json';
+import { S } from '../../lib/site';
+const fmt = (d) => new Date(d + 'T12:00:00Z').toLocaleDateString('en-GB', { weekday: 'long', day: 'numeric', month: 'long', year: 'numeric' });
+---
+<Base title={`${S.label} exam dates ${S.examYear} (${S.code} ${S.tier}) with countdown`} description={`The ${S.examYear} exam dates for every ${S.label} ${S.tier} paper, from ${S.publisher}'s timetable, with a countdown to the first paper.`} context="exam-dates" leadLine="Exams getting close and a topic still feels wobbly? There's time. Message us.">
+  <h1>Exam dates: {exams.series}</h1>
+  <p class="muted">Days until your first maths paper</p>
+  <p class="countdown" id="countdown" data-date={exams.papers[0].date}>—</p>
+  <p>Plenty of time to make a real difference. <a href="/planner/">Build a week-by-week plan</a> and take it one topic at a time.</p>
+  <h2>{S.tier} ({S.code})</h2>
+  <div class="table-wrap"><table>
+    <thead><tr><th>Paper</th><th>Date</th><th>Session</th><th>Length</th></tr></thead>
+    <tbody>{exams.papers.map((e) => <tr><td>{e.name}<br /><span class="muted">{e.code} · {e.marks} marks</span></td><td>{fmt(e.date)}</td><td>{e.session}</td><td>{e.length}</td></tr>)}</tbody>
+  </table></div>
+  {exams.note && <p>{exams.note}</p>}
+  <p class="muted">Source: {exams.source}. Your school sets the exact start time, so check with them nearer the day.</p>
+  <script>
+    const el = document.getElementById('countdown');
+    const target = new Date(el.dataset.date + 'T09:00:00+01:00');
+    const days = Math.ceil((target - new Date()) / 86400000);
+    el.textContent = days > 0 ? `${days} days` : days === 0 ? 'Today. Good luck!' : 'Done';
+  </script>
+</Base>

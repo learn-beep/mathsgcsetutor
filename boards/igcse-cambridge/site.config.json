@@ -1,0 +1,84 @@
+{
+ "site": {
+  "name": "Maths GCSE Tutor",
+  "domain": "https://www.mathsgcsetutor.com",
+  "whatsapp": "447888786687",
+  "email": "enquiries@mathsgcsetutor.com",
+  "company": "aleveltutors.online Limited",
+  "companyNumber": "14401016",
+  "registeredOffice": "5 Northbrook Court, Northbrook Avenue, Winchester SO23 0JP",
+  "examYear": 2027,
+  "board": "igcse-cambridge",
+  "boardName": "Cambridge IGCSE",
+  "label": "Cambridge IGCSE Maths",
+  "qual": "IGCSE",
+  "code": "0580",
+  "tier": "Extended",
+  "spec": "Cambridge IGCSE Mathematics 0580, Extended (Papers 2 and 4). Syllabus for 2025–2027.",
+  "publisher": "Cambridge",
+  "owner": "Cambridge University Press & Assessment",
+  "materials": "https://www.cambridgeinternational.org/programmes-and-qualifications/cambridge-igcse-mathematics-0580/past-papers/",
+  "specUrl": "https://www.cambridgeinternational.org/programmes-and-qualifications/cambridge-igcse-mathematics-0580/",
+  "waBoard": "Cambridge IGCSE Maths",
+  "key": "mgt-cie",
+  "total": 200,
+  "papers": [
+   [
+    "21",
+    "Paper 2 (non-calculator)",
+    100,
+    false
+   ],
+   [
+    "22",
+    "Paper 2 (non-calculator)",
+    100,
+    false
+   ],
+   [
+    "23",
+    "Paper 2 (non-calculator)",
+    100,
+    false
+   ],
+   [
+    "41",
+    "Paper 4 (calculator)",
+    100,
+    true
+   ],
+   [
+    "42",
+    "Paper 4 (calculator)",
+    100,
+    true
+   ],
+   [
+    "43",
+    "Paper 4 (calculator)",
+    100,
+    true
+   ]
+  ],
+  "paperLength": "2 hours",
+  "grades": "A*–G",
+  "secure": "Cambridge makes each series' papers public after a delay, so later series will be added as they are released.",
+  "formulae": "formulae-sheet",
+  "formulaeName": "List of formulas",
+  "short": "Cambridge IGCSE",
+  "long": "Cambridge IGCSE Mathematics (0580), Extended",
+  "since": 2023,
+  "yearGroups": "Year 10 and Year 11",
+  "gradeList": [
+   "A*",
+   "A",
+   "B",
+   "C",
+   "D",
+   "E"
+  ],
+  "path": "/igcse-cambridge/",
+  "papersNote": "The papers from 2023 and 2024 were set on the previous syllabus, when Paper 2 was 70 marks and Paper 4 was 130 marks, both with a calculator. From 2025, Paper 2 is non-calculator and both papers are 100 marks. The maths is almost all the same, so the older papers are still good practice. Papers ending in 1, 2 and 3 (such as 21, 22 and 23) are versions for different time zones.",
+  "pace": 72
+ }
+}

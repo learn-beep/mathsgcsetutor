@@ -1,0 +1,69 @@
+---
+import Base from '../../layouts/Base.astro';
+import QuestionCard from '../../components/QuestionCard.astro';
+import Motif from '../../components/Motif.astro';
+import Icon from '../../components/Icon.astro';
+import Hint from '../../components/Hint.astro';
+import { allTopics, questionsForTopic, firstYear } from '../../lib/data';
+import { S, strandNo, hasNonCalc } from '../../lib/site';
+import { STRAND_ICON } from '../../lib/icons.js';
+export function getStaticPaths() {
+  return allTopics.map((t) => ({ params: { slug: t.slug }, props: { topic: t } }));
+}
+const { topic } = Astro.props;
+const qs = questionsForTopic(topic.slug);
+const years = [...new Set(qs.map((q) => q.year))].sort((a, b) => b - a);
+const nHard = qs.filter((q) => q.difficulty === 'Hard').length, nEasy = qs.filter((q) => q.difficulty === 'Easy').length;
+const nNon = qs.filter((q) => !q.calc).length;
+const motifKind = topic.strand === 'Statistics' || topic.strand === 'Probability' ? 'stats' : /trig|sine|pythag/.test(topic.slug) ? 'trig' : 'curve';
+---
+<Base title={`${topic.name}: ${S.label} past-paper questions with mark schemes`} description={`Every ${S.label} ${S.tier} past-paper question on ${topic.name.toLowerCase()} since ${firstYear} (${qs.length} question parts, ${topic.marks} marks), with mark schemes and examiners' comments.`} context={`topic:${topic.slug}`}>
+  <div class="topic-head"><h1><Icon name={STRAND_ICON[topic.strand]} class="ico h1-ico" />{topic.name} <span class={`badge badge-${strandNo(topic.strand)}`}>{topic.strand}</span></h1><Motif kind={motifKind} /></div>
+  <div class="where">
+    <dl>
+      <dt>Papers</dt><dd>{topic.papers.join(', ')}</dd>
+      <dt>Checklist</dt><dd>{topic.statements.slice(0, 12).map((id, i) => <>{i ? ', ' : ''}<a href={`/spec/${id}/`}>{id}</a></>)}{topic.statements.length > 12 ? ` and ${topic.statements.length - 12} more` : ''}</dd>
+      <dt>Since {firstYear}</dt><dd>{qs.length} question parts, {topic.marks} marks</dd>
+    </dl>
+  </div>
+
+  <p><strong>How to use this page:</strong> have a go at each question on paper first, then open the mark scheme to see where the marks are. Getting some wrong is normal, and it's the quickest way to learn. Start with the newest papers at the top.</p>
+
+  <div class="score-note" id="myscore" hidden></div>
+
+  <h2 class="h-ico"><Icon name="pen" />Past-paper questions</h2>
+  <p><a class="btn" href={`/questions/${topic.slug}/print/`}><Icon name="printer" />Print this topic as a pack</a> <span class="muted">questions first, then the mark schemes</span></p>
+  <div class="filterbar"><div class="chips" role="group" aria-label="Filter">
+    <button class="chip" type="button" aria-pressed="true" data-filter="">All ({qs.length})</button>
+    {hasNonCalc && nNon > 0 && nNon < qs.length && <><button class="chip" type="button" aria-pressed="false" data-filter="calc:no">Non-calculator</button><button class="chip" type="button" aria-pressed="false" data-filter="calc:yes">Calculator</button></>}
+    {nHard > 0 && <button class="chip" type="button" aria-pressed="false" data-filter="difficulty:Hard">Challenge</button>}
+    {nEasy > 0 && <button class="chip" type="button" aria-pressed="false" data-filter="difficulty:Easy">Warm-up</button>}
+    {years.slice(0, 3).map((y) => <button class="chip" type="button" aria-pressed="false" data-filter={`year:${y}`}>{y}</button>)}
+  </div><div class="count" id="count"></div></div>
+  <Hint id="reveal" text="Tap a question to zoom in. The mark scheme and the examiner's comment open under each question." />
+  {qs.map((q) => <QuestionCard q={q} />)}
+
+  <h2 class="h-ico"><Icon name="arrow" />What next?</h2>
+  <nav class="tool-strip" aria-label="What next">
+    <a href="/practice/"><Icon name="target" />Practise this topic</a>
+    <a href="/mock/"><Icon name="timer" />Try a mini-mock</a>
+    <a href="/specification/"><Icon name="checklist" />Tick it off</a>
+    <a href="/questions/"><Icon name="book" />Pick another topic</a>
+  </nav>
+
+  <script define:vars={{ slug: topic.slug }}>
+    try { const s = JSON.parse(localStorage.getItem('mgt-scores') || '{}')[slug]; if (s && s.total) { const el = document.getElementById('myscore'); el.hidden = false; el.innerHTML = `Your practice score on this topic so far: <strong>${s.earned}/${s.total}</strong> (${Math.round(100 * s.earned / s.total)}%) over ${s.n} question${s.n === 1 ? '' : 's'}. Nice work. <a href="/practice/">Practise some more</a>`; } } catch {}
+  </script>
+  <script>
+    const chips = document.querySelectorAll('.chip[data-filter]');
+    const cards = document.querySelectorAll('.qcard');
+    chips.forEach((c) => c.addEventListener('click', () => {
+      chips.forEach((x) => x.setAttribute('aria-pressed', 'false'));
+      c.setAttribute('aria-pressed', 'true');
+      const f = c.getAttribute('data-filter') || '';
+      const [key, val] = f.split(':');
+      cards.forEach((card) => { card.hidden = !!f && card.getAttribute('data-' + key) !== val; });
+      document.getElementById('count').textContent = `Showing ${[...cards].filter((c) => !c.hidden).length} of ${cards.length}`;
+    }));
+  </script>
+</Base>

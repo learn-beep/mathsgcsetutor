@@ -1,0 +1,26 @@
+{
+ "source": "AQA's published grade boundaries for GCSE Mathematics 8300 Higher tier (all three papers together, out of 240).",
+ "max": 240,
+ "grades": [
+  "9",
+  "8",
+  "7",
+  "6",
+  "5",
+  "4",
+  "3"
+ ],
+ "rows": [
+  {
+   "series": "June 2026",
+   "9": 219,
+   "8": 192,
+   "7": 166,
+   "6": 131,
+   "5": 97,
+   "4": 63,
+   "3": 46
+  }
+ ],
+ "more": "Earlier years will be added."
+}

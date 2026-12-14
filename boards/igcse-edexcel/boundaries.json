@@ -1,0 +1,36 @@
+{
+ "source": "Pearson's published grade boundaries for International GCSE Mathematics A 4MA1 Higher tier (both papers together, out of 200).",
+ "max": 200,
+ "grades": [
+  "9",
+  "8",
+  "7",
+  "6",
+  "5",
+  "4",
+  "3"
+ ],
+ "rows": [
+  {
+   "series": "June 2026 (1H and 2H)",
+   "9": 165,
+   "8": 138,
+   "7": 111,
+   "6": 87,
+   "5": 64,
+   "4": 41,
+   "3": 29
+  },
+  {
+   "series": "June 2026 (1HR and 2HR)",
+   "9": 171,
+   "8": 145,
+   "7": 119,
+   "6": 94,
+   "5": 69,
+   "4": 45,
+   "3": 33
+  }
+ ],
+ "more": "Earlier years will be added."
+}

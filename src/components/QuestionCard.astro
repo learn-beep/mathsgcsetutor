@@ -1,0 +1,42 @@
+---
+import { cropsOn, S } from '../lib/site';
+import Icon from './Icon.astro';
+import { MATERIALS } from '../lib/data';
+const { q, showTopics = false } = Astro.props;
+const pillClass = q.difficulty ? `pill pill-${q.difficulty.toLowerCase()}` : '';
+---
+<article class="qcard" id={q.id} data-paper={q.paper} data-calc={q.calc ? 'yes' : 'no'} data-difficulty={q.difficulty || ''} data-year={String(q.year)}>
+  <div class="meta">
+    <strong>{q.series} · Paper {q.paper} · Q{q.question}</strong>
+    <span>{q.marks} mark{q.marks === 1 ? '' : 's'}</span>
+    <span class="muted">{q.calc ? 'Calculator' : 'Non-calculator'}</span>
+    {q.difficulty && <span class={pillClass}>{q.difficulty}</span>}
+    {showTopics && q.topics.map((t) => <a href={`/questions/${t}/`}>{t.replace(/-/g, ' ')}</a>)}
+  </div>
+  {cropsOn && q.context?.length > 0 && <details class="stem"><summary>Show the start of this question</summary>{q.context.map((c) => <img class="crop" src={c} alt="Earlier part of this question" loading="lazy" decoding="async" />)}</details>}
+  {cropsOn && q.crop
+    ? <img class="crop" src={q.crop} alt={q.text} loading="lazy" decoding="async" />
+    : <a class="crop-link" href={MATERIALS} rel="noopener">Open this paper on {S.publisher}'s site</a>}
+  <div class="actions">
+    {q.msCrop && cropsOn && <button class="btn" type="button" data-reveal="ms" aria-expanded="false"><Icon name="check" />Mark scheme</button>}
+    {q.erText && <button class="btn" type="button" data-reveal="er" aria-expanded="false"><Icon name="comment" />Examiner's comment</button>}
+  </div>
+  {q.msCrop && cropsOn && <div class="reveal" data-panel="ms" hidden><h4>{q.msBands?.length ? 'Mark scheme (whole question; this part is marked with the orange bar)' : 'Mark scheme for this part'}</h4><div class="ms-wrap"><img class="crop" data-src={q.msCrop} alt={`Mark scheme for ${q.series} Paper ${q.paper} question ${q.question}`} decoding="async" />{q.msBands?.map((b) => <span class="ms-band" style={`top:${(b[0] * 100).toFixed(2)}%;height:${((b[1] - b[0]) * 100).toFixed(2)}%`}></span>)}</div></div>}
+  {q.erText && <div class="reveal" data-panel="er" hidden><h4>Examiner's comment</h4><p>{q.erText}</p></div>}
+</article>
+<script>
+  document.querySelectorAll('.qcard').forEach((card) => {
+    card.querySelectorAll('[data-reveal]').forEach((btn) => {
+      btn.addEventListener('click', () => {
+        const key = btn.getAttribute('data-reveal');
+        const panel = card.querySelector(`[data-panel="${key}"]`);
+        if (!panel) return;
+        const img = panel.querySelector('img[data-src]');
+        if (img) { img.src = img.getAttribute('data-src'); img.removeAttribute('data-src'); }
+        const open = panel.hasAttribute('hidden');
+        panel.toggleAttribute('hidden', !open);
+        btn.setAttribute('aria-expanded', String(open));
+      });
+    });
+  });
+</script>

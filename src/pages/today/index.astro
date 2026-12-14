@@ -1,0 +1,18 @@
+---
+import Base from '../../layouts/Base.astro';
+import { S } from '../../lib/site';
+---
+<Base title={`${S.label} question of the day`} description={`One real ${S.label} past-paper question every day, with the mark scheme. The same question for everyone, and a new one at midnight.`} context="today" leadLine="Stuck on today's? A tutor can show you the method in a few minutes.">
+  <h1>Question of the day</h1>
+  <p class="muted" id="date"></p>
+  <p>One real exam question a day. It only takes a couple of minutes, and a small daily habit beats a big cram. Everyone gets the same question, so you can compare answers with a friend.</p>
+  <div id="card"><p class="muted">Loading…</p></div>
+  <p><a href="/practice/">Enjoyed that? Try a few more in Practice.</a></p>
+  <script>
+    import { loadBank, card } from '../../scripts/player.js';
+    const d = new Date(); const key = `${d.getFullYear()}-${String(d.getMonth() + 1).padStart(2, '0')}-${String(d.getDate()).padStart(2, '0')}`;
+    document.getElementById('date').textContent = d.toLocaleDateString('en-GB', { weekday: 'long', day: 'numeric', month: 'long' });
+    let h = 0; for (const ch of key) h = (h * 31 + ch.charCodeAt(0)) >>> 0;
+    loadBank().then((b) => { const pool = b.q.filter((q) => q.c && q.m >= 2 && q.m <= 5); const q = pool[h % pool.length]; const holder = document.getElementById('card'); holder.innerHTML = ''; holder.appendChild(card(q)); });
+  </script>
+</Base>

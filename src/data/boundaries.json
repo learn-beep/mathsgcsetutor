@@ -1,0 +1,36 @@
+{
+ "source": "Pearson's published grade boundaries for GCSE Mathematics 1MA1 Higher tier (all three papers together, out of 240).",
+ "max": 240,
+ "grades": [
+  "9",
+  "8",
+  "7",
+  "6",
+  "5",
+  "4",
+  "3"
+ ],
+ "rows": [
+  {
+   "series": "June 2026",
+   "9": 208,
+   "8": 177,
+   "7": 146,
+   "6": 114,
+   "5": 82,
+   "4": 50,
+   "3": 34
+  },
+  {
+   "series": "November 2025",
+   "9": 211,
+   "8": 182,
+   "7": 153,
+   "6": 119,
+   "5": 85,
+   "4": 51,
+   "3": 34
+  }
+ ],
+ "more": "Earlier years will be added."
+}

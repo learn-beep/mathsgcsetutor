@@ -1,0 +1,42 @@
+{
+ "source": "Cambridge's published grade thresholds for IGCSE Mathematics 0580, Extended options (Paper 2 and Paper 4 together, out of 200).",
+ "max": 200,
+ "grades": [
+  "A*",
+  "A",
+  "B",
+  "C",
+  "D",
+  "E"
+ ],
+ "rows": [
+  {
+   "series": "June 2026 (Papers 21 and 41)",
+   "A*": 162,
+   "A": 138,
+   "B": 114,
+   "C": 90,
+   "D": 73,
+   "E": 56
+  },
+  {
+   "series": "June 2026 (Papers 22 and 42)",
+   "A*": 177,
+   "A": 154,
+   "B": 120,
+   "C": 87,
+   "D": 68,
+   "E": 49
+  },
+  {
+   "series": "June 2026 (Papers 23 and 43)",
+   "A*": 177,
+   "A": 154,
+   "B": 124,
+   "C": 94,
+   "D": 71,
+   "E": 49
+  }
+ ],
+ "more": "Earlier series will be added."
+}

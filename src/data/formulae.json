@@ -1,0 +1,63 @@
+{
+ "title": "Formulae sheet",
+ "intro": "For the 2027 exams you get a formulae sheet with each paper, so you don't have to memorise these. You still need to know when to use each one, and that is where the marks are.",
+ "given": [
+  [
+   "Perimeter, area and volume",
+   [
+    "Area of a trapezium",
+    "Volume of a prism",
+    "Circumference of a circle",
+    "Area of a circle"
+   ]
+  ],
+  [
+   "Algebra",
+   [
+    "The quadratic formula"
+   ]
+  ],
+  [
+   "Pythagoras and trigonometry",
+   [
+    "Pythagoras' theorem",
+    "sin, cos and tan in a right-angled triangle",
+    "The sine rule",
+    "The cosine rule",
+    "Area of a triangle using ½ab sin C"
+   ]
+  ],
+  [
+   "Money",
+   [
+    "Compound interest (total accrued)"
+   ]
+  ],
+  [
+   "Probability",
+   [
+    "P(A or B) = P(A) + P(B) − P(A and B)",
+    "P(A and B) = P(A given B) × P(B)"
+   ]
+  ]
+ ],
+ "inq": [
+  "Volume of a cone",
+  "Volume of a sphere",
+  "Curved surface area of a cone",
+  "Surface area of a sphere"
+ ],
+ "inqNote": "These are not on the sheet. If a question needs one, the formula is printed in the question.",
+ "learn": [
+  "Area of a triangle (½ × base × height), a rectangle and a parallelogram",
+  "Volume of a cuboid and a cylinder (a cylinder is a prism, so the prism formula covers it)",
+  "Speed, density and pressure",
+  "The exact values of sin, cos and tan for 0°, 30°, 45°, 60° and 90°",
+  "The circle theorems",
+  "Angles in polygons and on parallel lines",
+  "The gradient and the equation of a straight line, and the rule for perpendicular gradients",
+  "The equation of a circle with its centre at the origin",
+  "The nth term of an arithmetic sequence",
+  "The laws of indices"
+ ]
+}

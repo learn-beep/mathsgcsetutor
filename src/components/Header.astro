@@ -1,0 +1,23 @@
+---
+import site from '../data/site.json';
+import Icon from './Icon.astro';
+import Search from './Search.astro';
+import { BOARDS } from '../lib/site';
+const board = (site as any).board || 'edexcel';
+const home = BOARDS.find(([id]) => id === board)[1];
+---
+<header class="site-header">
+  <div class="wrap">
+    <a class="brand" href={home}><span>{site.name}</span></a>
+    <span class="board-switch" aria-label="Exam board">{BOARDS.map(([id, href, label]) => <a href={href} aria-current={id === board ? 'page' : undefined}>{label}</a>)}</span>
+    <nav class="site-nav" aria-label="Main">
+      <a href="/questions/"><Icon name="book" />Topics</a>
+      <a href="/past-papers/"><Icon name="file" />Past papers</a>
+      <a href="/practice/"><Icon name="target" />Practice</a>
+      <a href="/specification/"><Icon name="checklist" />Checklist</a>
+      <a href="/tutors/"><Icon name="users" />Tutor</a>
+    </nav>
+    <button class="search-toggle" type="button" id="search-toggle" aria-expanded="false" aria-controls="search-panel"><Icon name="search" />Search</button>
+  </div>
+  <Search />
+</header>

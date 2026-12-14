@@ -1,0 +1,67 @@
+{
+ "site": {
+  "name": "Maths GCSE Tutor",
+  "domain": "https://www.mathsgcsetutor.com",
+  "whatsapp": "447888786687",
+  "email": "enquiries@mathsgcsetutor.com",
+  "company": "aleveltutors.online Limited",
+  "companyNumber": "14401016",
+  "registeredOffice": "5 Northbrook Court, Northbrook Avenue, Winchester SO23 0JP",
+  "examYear": 2027,
+  "board": "aqa",
+  "boardName": "AQA",
+  "label": "AQA GCSE Maths",
+  "qual": "GCSE",
+  "code": "8300",
+  "tier": "Higher tier",
+  "spec": "AQA GCSE Mathematics 8300, Higher tier.",
+  "publisher": "AQA",
+  "owner": "AQA",
+  "materials": "https://www.aqa.org.uk/subjects/mathematics/gcse/mathematics-8300/assessment-resources",
+  "specUrl": "https://www.aqa.org.uk/subjects/mathematics/gcse/mathematics-8300/specification",
+  "waBoard": "AQA GCSE Maths",
+  "key": "mgt-aqa",
+  "total": 240,
+  "papers": [
+   [
+    "1H",
+    "Paper 1 (non-calculator)",
+    80,
+    false
+   ],
+   [
+    "2H",
+    "Paper 2 (calculator)",
+    80,
+    true
+   ],
+   [
+    "3H",
+    "Paper 3 (calculator)",
+    80,
+    true
+   ]
+  ],
+  "paperLength": "1 hour 30 minutes",
+  "grades": "9–1",
+  "secure": "AQA keeps each summer's papers secure for schools for about a year, so the June 2026 papers are expected in summer 2027 and will be added then.",
+  "formulae": "formulae-sheet",
+  "formulaeName": "Formulae sheet",
+  "short": "AQA",
+  "long": "AQA GCSE Mathematics (8300), Higher tier",
+  "since": 2017,
+  "yearGroups": "Year 10 and Year 11",
+  "gradeList": [
+   "9",
+   "8",
+   "7",
+   "6",
+   "5",
+   "4",
+   "3"
+  ],
+  "path": "/aqa/",
+  "papersNote": "There were no summer exams in 2020 or 2021. The November 2020 and November 2021 papers are included instead.",
+  "pace": 68
+ }
+}
