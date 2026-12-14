@@ -15,5 +15,6 @@
  {"name": "Religious Studies", "url": "https://www.alevelreligiousstudiestutor.com/"},
  {"name": "Classics, Latin and Greek", "url": "https://www.alevelclassicstutor.com/"},
  {"name": "Environmental Science", "url": "https://www.alevelenvironmentalsciencetutor.com/"},
+ {"name": "GCSE Maths", "url": "https://www.mathsgcsetutor.com/", "gcse": true},
  {"name": "GCSE Science", "url": "https://www.sciencegcsetutor.com/", "gcse": true}
 ]
