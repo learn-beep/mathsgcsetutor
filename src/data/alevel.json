@@ -1,0 +1,25 @@
+{
+  "heading": "Thinking about A-levels?",
+  "intro": "Tap the subjects you might take after your GCSEs. We'll show you our free A-level site for each one, so you can see what you'd be studying and what the exam questions look like.",
+  "empty": "Nothing chosen yet. Tap a subject above, or two or three. You don't have to decide anything today.",
+  "cta": "See what the questions are like",
+  "foot": "The A-level sites work just like this one: real exam questions sorted by topic, with the mark schemes, all free. They'll be there when you start Year 12.",
+  "subjects": [
+    {"id": "biology", "name": "Biology", "url": "https://www.alevelbiologytutor.com/revision-resources", "study": "Cells, genetics, the immune system, how plants and animals work, and ecosystems."},
+    {"id": "chemistry", "name": "Chemistry", "url": "https://www.chemistryaleveltutor.com/questions/", "study": "Moles and equations, bonding, energy changes, rates of reaction and organic chemistry."},
+    {"id": "physics", "name": "Physics", "url": "https://www.physicsaleveltutor.com/questions/", "study": "Forces and motion, electricity, waves, particles, fields and space."},
+    {"id": "maths", "name": "Maths", "url": "https://www.mathsaleveltutor.com/questions/", "study": "Algebra, graphs, trigonometry, calculus, statistics and mechanics."},
+    {"id": "further-maths", "name": "Further Maths", "url": "https://www.alevelfurthermathstutor.com/questions/", "study": "Complex numbers, matrices, more calculus and extra options. Taken alongside A-level Maths."},
+    {"id": "psychology", "name": "Psychology", "url": "https://www.alevelpsychologytutor.com/questions/", "study": "Memory, attachment, why people conform, mental health and how research is done."},
+    {"id": "economics", "name": "Economics", "url": "https://www.economicsaleveltutor.com/questions/", "study": "How markets and prices work, businesses, inflation, jobs and what governments can do."},
+    {"id": "business", "name": "Business", "url": "https://www.businessaleveltutor.com/questions/", "study": "Marketing, finance, managing people and how businesses make big decisions."},
+    {"id": "geography", "name": "Geography", "url": "https://www.alevelgeographytutor.com/", "study": "Coasts, hazards, the water and carbon cycles, places and global change."},
+    {"id": "sociology", "name": "Sociology", "url": "https://www.alevelsociologytutor.com/questions/", "study": "Education, families, crime, beliefs and how sociologists research society."},
+    {"id": "english", "name": "English", "url": "https://www.alevelenglishtutor.com/", "study": "English Language (how language works) and English Literature (novels, plays and poetry)."},
+    {"id": "law", "name": "Law", "url": "https://www.lawaleveltutor.com/questions/", "study": "The legal system, criminal law, negligence and contracts, applied to real-life cases."},
+    {"id": "politics", "name": "Politics", "url": "https://www.alevelpoliticstutor.com/questions/", "study": "Parliament, elections, parties, political ideas and politics beyond the UK."},
+    {"id": "religious-studies", "name": "Religious Studies", "url": "https://www.alevelreligiousstudiestutor.com/questions/", "study": "Philosophy of religion, ethics and how religious thought has developed."},
+    {"id": "classics", "name": "Classics, Latin or Greek", "url": "https://www.alevelclassicstutor.com/", "study": "The ancient Greek and Roman world: its stories, history and languages."},
+    {"id": "environmental-science", "name": "Environmental Science", "url": "https://www.alevelenvironmentalsciencetutor.com/questions/", "study": "Wildlife and conservation, energy, pollution, farming and sustainability."}
+  ]
+}

@@ -1,4 +1,6 @@
 ---
+import GcsePartner from '../components/GcsePartner.astro';
+import ALevelPicker from '../components/ALevelPicker.astro';
 import Base from '../layouts/Base.astro';
 import { allTopics, allQuestions, allPapers, firstYear } from '../lib/data';
 import { S, BOARDS } from '../lib/site';
@@ -59,7 +61,8 @@ const topics = allTopics.map((t) => ({ slug: t.slug, name: t.name, strand: t.str
     <a class="tile-card" href="/tutors/"><Icon name="users" /><strong>Tutor</strong><span>One-to-one lessons online</span></a>
   </div>
 
-  <a class="sister-card" href="https://www.sciencegcsetutor.com/"><Icon name="flask" /><div><strong>Doing GCSE Science too?</strong><span>Our science site works the same way: real exam questions by topic for Biology, Chemistry and Physics.</span></div></a>
+  <GcsePartner placement="home" board={S.board.startsWith('igcse') ? S.board : 'default'} />
+  <ALevelPicker placement="home" preselect={['maths']} />
 
   <script define:vars={{ topics }}>
     try {

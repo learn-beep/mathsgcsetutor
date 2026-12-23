@@ -1,0 +1,82 @@
+---
+// "Thinking about A-levels?": the student taps the subjects they might take and sees our A-level site for each.
+// The same component and src/data/alevel.json are on the GCSE Maths and GCSE Science sites. Home pages only.
+// preselect: subject ids shown as chosen on first visit (e.g. ['biology'] on the Biology home).
+// Choices are remembered in the browser only (localStorage 'alevel-picks'); nothing is sent to us except GA click events.
+import data from '../data/alevel.json';
+import Icon from './Icon.astro';
+const { placement = 'home', preselect = [] } = Astro.props;
+const pre = new Set(preselect);
+---
+<section class="alp" data-alp data-placement={placement} aria-labelledby="alp-h">
+  <h2 class="h-ico" id="alp-h"><Icon name="arrow" />{data.heading}</h2>
+  <p>{data.intro}</p>
+  <div class="chips alp-chips" role="group" aria-label="A-level subjects">
+    {data.subjects.map((s) => <button class="chip" type="button" data-alp-pick={s.id} aria-pressed={pre.has(s.id) ? 'true' : 'false'}>{s.name}</button>)}
+  </div>
+  <p class="muted alp-empty" data-alp-empty hidden={pre.size > 0}>{data.empty}</p>
+  <div class="alp-cards">
+    {data.subjects.map((s) => (
+      <div class="alp-card" data-alp-card={s.id} data-promo="alevel_picker" data-placement={placement} hidden={!pre.has(s.id)}>
+        <strong>A-level {s.name}</strong>
+        <span>{s.study}</span>
+        <a href={s.url}>{data.cta}<span class="sr-only"> in A-level {s.name}</span> →</a>
+      </div>
+    ))}
+  </div>
+  <p class="muted alp-foot">{data.foot}</p>
+  <noscript><style>{`.alp-card[hidden]{display:flex!important}.alp-chips,.alp-empty{display:none!important}`}</style></noscript>
+</section>
+<script is:inline>
+  (function () {
+    document.querySelectorAll('[data-alp]').forEach(function (box) {
+      var KEY = 'alevel-picks', picks = null;
+      try { picks = JSON.parse(localStorage.getItem(KEY) || 'null'); } catch (e) {}
+      var chips = box.querySelectorAll('[data-alp-pick]');
+      function show() {
+        var n = 0;
+        chips.forEach(function (c) {
+          var on = c.getAttribute('aria-pressed') === 'true';
+          var card = box.querySelector('[data-alp-card="' + c.getAttribute('data-alp-pick') + '"]');
+          if (card) card.hidden = !on;
+          if (on) n++;
+        });
+        box.querySelector('[data-alp-empty]').hidden = n > 0;
+      }
+      if (Array.isArray(picks) && picks.length) chips.forEach(function (c) { c.setAttribute('aria-pressed', picks.indexOf(c.getAttribute('data-alp-pick')) > -1 ? 'true' : 'false'); });
+      show();
+      chips.forEach(function (c) {
+        c.addEventListener('click', function () {
+          var on = c.getAttribute('aria-pressed') !== 'true';
+          c.setAttribute('aria-pressed', on ? 'true' : 'false');
+          show();
+          var now = [];
+          chips.forEach(function (x) { if (x.getAttribute('aria-pressed') === 'true') now.push(x.getAttribute('data-alp-pick')); });
+          try { localStorage.setItem(KEY, JSON.stringify(now)); } catch (e) {}
+          if (on && typeof window.gtag === 'function') window.gtag('event', 'alevel_pick', { subject: c.getAttribute('data-alp-pick'), placement: box.getAttribute('data-placement') });
+        });
+      });
+    });
+    if (!window.__promoBound) { window.__promoBound = true;
+      document.addEventListener('click', function (e) {
+        var a = e.target.closest('[data-promo] a');
+        if (!a || typeof window.gtag !== 'function') return;
+        var b = a.closest('[data-promo]');
+        window.gtag('event', 'promo_click', { promo: b.getAttribute('data-promo'), placement: b.getAttribute('data-placement'), link_text: a.textContent.trim(), link_url: a.href });
+      }); }
+  })();
+</script>
+<style>
+  .alp { margin: 2rem 0 1.5rem; }
+  .alp-chips .chip { padding: .45rem .9rem; font-size: .95rem; color: inherit; }
+  .alp-chips .chip[aria-pressed='true'] { background: var(--accent); border-color: var(--accent); color: var(--accent-ink, #fff); }
+  .alp-cards { display: grid; gap: .75rem; }
+  @media (min-width: 48rem) { .alp-cards { grid-template-columns: 1fr 1fr; } }
+  .alp-card { display: flex; flex-direction: column; gap: .3rem; background: var(--paper); border: 1px solid var(--rule); border-left: 4px solid var(--accent); border-radius: .6rem; padding: .8rem .9rem; }
+  .alp-card[hidden] { display: none; }
+  .alp-card > span { font-size: .95rem; color: var(--ink-2); }
+  .alp-card a { font-weight: 700; margin-top: .2rem; }
+  .alp-foot { margin-top: .9rem; }
+  .sr-only { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; }
+  @media print { .alp { display: none; } }
+</style>

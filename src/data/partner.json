@@ -1,0 +1,189 @@
+{
+ "promo": "gcse_science",
+ "icon": "flask",
+ "heading": "Doing GCSE Science too?",
+ "text": "Our science site works just like this one: real exam questions by topic, with the mark schemes, all free. Pick your science:",
+ "line": "Doing GCSE Science too? Our science site works just like this one:",
+ "links": {
+  "default": [
+   {
+    "label": "Biology",
+    "url": "https://www.sciencegcsetutor.com/biology/"
+   },
+   {
+    "label": "Chemistry",
+    "url": "https://www.sciencegcsetutor.com/chemistry/"
+   },
+   {
+    "label": "Physics",
+    "url": "https://www.sciencegcsetutor.com/physics/"
+   },
+   {
+    "label": "Edexcel IGCSE sciences",
+    "url": "https://www.sciencegcsetutor.com/igcse-edexcel/"
+   },
+   {
+    "label": "Cambridge IGCSE sciences",
+    "url": "https://www.sciencegcsetutor.com/igcse-cambridge/"
+   }
+  ],
+  "igcse-edexcel": [
+   {
+    "label": "Biology",
+    "url": "https://www.sciencegcsetutor.com/igcse-edexcel/biology/"
+   },
+   {
+    "label": "Chemistry",
+    "url": "https://www.sciencegcsetutor.com/igcse-edexcel/chemistry/"
+   },
+   {
+    "label": "Physics",
+    "url": "https://www.sciencegcsetutor.com/igcse-edexcel/physics/"
+   },
+   {
+    "label": "GCSE sciences",
+    "url": "https://www.sciencegcsetutor.com/"
+   }
+  ],
+  "igcse-cambridge": [
+   {
+    "label": "Biology",
+    "url": "https://www.sciencegcsetutor.com/igcse-cambridge/biology/"
+   },
+   {
+    "label": "Chemistry",
+    "url": "https://www.sciencegcsetutor.com/igcse-cambridge/chemistry/"
+   },
+   {
+    "label": "Physics",
+    "url": "https://www.sciencegcsetutor.com/igcse-cambridge/physics/"
+   },
+   {
+    "label": "GCSE sciences",
+    "url": "https://www.sciencegcsetutor.com/"
+   }
+  ]
+ },
+ "tutor": {
+  "heading": "Need help with science too?",
+  "text": "Sam teaches GCSE and IGCSE Biology, Chemistry and Physics one-to-one online.",
+  "label": "Meet Sam, our science tutor",
+  "url": "https://www.sciencegcsetutor.com/tutors/"
+ },
+ "science": {
+  "lead": "You'll use this in science too.",
+  "cta": "See the science exam questions that need it:",
+  "base": "https://www.sciencegcsetutor.com",
+  "topics": {
+   "standard-form": {
+    "text": "Science uses standard form for very big and very small numbers, like the size of a cell or the speed of light.",
+    "code": "MS1b",
+    "subjects": [
+     "biology",
+     "chemistry",
+     "physics"
+    ]
+   },
+   "estimation-and-rounding": {
+    "text": "Science answers often have to be given to 2 or 3 significant figures.",
+    "code": "MS2a",
+    "subjects": [
+     "biology",
+     "chemistry",
+     "physics"
+    ]
+   },
+   "percentages": {
+    "text": "Percentage change, percentage yield and efficiency all come up in science papers.",
+    "code": "MS1c",
+    "subjects": [
+     "biology",
+     "chemistry",
+     "physics"
+    ]
+   },
+   "ratio": {
+    "text": "Ratios come up in science too, from genetics crosses to reacting masses.",
+    "code": "MS1c",
+    "subjects": [
+     "biology",
+     "chemistry",
+     "physics"
+    ]
+   },
+   "expressions-and-substitution": {
+    "text": "Putting numbers into an equation is the most common calculation in science, especially physics.",
+    "code": "MS3c",
+    "subjects": [
+     "biology",
+     "chemistry",
+     "physics"
+    ]
+   },
+   "rearranging-formulae": {
+    "text": "Science equations often need rearranging before you can use them.",
+    "code": "MS3b",
+    "subjects": [
+     "biology",
+     "chemistry",
+     "physics"
+    ]
+   },
+   "compound-measures-and-units": {
+    "text": "Speed, density and pressure are physics equations as well, and science marks depend on getting the units right.",
+    "code": "MS3c",
+    "subjects": [
+     "biology",
+     "chemistry",
+     "physics"
+    ]
+   },
+   "straight-line-graphs": {
+    "text": "Science papers ask you to find the gradient of a line and say what it means.",
+    "code": "MS4d",
+    "subjects": [
+     "biology",
+     "chemistry",
+     "physics"
+    ]
+   },
+   "real-life-graphs": {
+    "text": "Reading values and trends from graphs is in every science paper.",
+    "code": "MS4a",
+    "subjects": [
+     "biology",
+     "chemistry",
+     "physics"
+    ]
+   },
+   "averages-and-spread": {
+    "text": "In science you work out a mean from repeat readings, leaving out any anomalies.",
+    "code": "MS2b",
+    "subjects": [
+     "biology",
+     "chemistry",
+     "physics"
+    ]
+   },
+   "scatter-graphs": {
+    "text": "Biology questions ask you to describe a correlation and say why it doesn't prove a cause.",
+    "code": "MS2g",
+    "subjects": [
+     "biology"
+    ]
+   },
+   "probability": {
+    "text": "Biology uses probability in genetics, with Punnett squares.",
+    "code": "MS2e",
+    "subjects": [
+     "biology"
+    ]
+   }
+  },
+  "missing": {
+   "igcse-edexcel": [
+    "scatter-graphs"
+   ]
+  }
+ }
+}

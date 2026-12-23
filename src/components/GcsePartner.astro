@@ -1,0 +1,39 @@
+---
+// Promotes our other GCSE site (maths on the science site, science on the maths site).
+// Wording and addresses are in src/data/partner.json. Use on home pages, the tutor page and the thank-you page.
+// board: which set of quick links to show ('default', 'igcse-edexcel' or 'igcse-cambridge').
+// variant: 'card' (site promo with quick links), 'tutor' (the other site's tutor) or 'line' (one sentence).
+import partner from '../data/partner.json';
+import Icon from './Icon.astro';
+const { placement = 'home', board = 'default', variant = 'card' } = Astro.props;
+const links = partner.links[board] || partner.links.default;
+---
+{variant === 'tutor' ? (
+  <div class="sister-card gp" data-promo={partner.promo} data-placement={placement}>
+    <Icon name="users" />
+    <div><strong>{partner.tutor.heading}</strong><span>{partner.tutor.text}</span>
+      <p class="gp-links"><a href={partner.tutor.url}>{partner.tutor.label}</a></p></div>
+  </div>
+) : variant === 'line' ? (
+  <p class="gp-line" data-promo={partner.promo} data-placement={placement}>{partner.line}{' '}{links.map((l, i) => <>{i > 0 && ' · '}<a href={l.url}>{l.label}</a></>)}</p>
+) : (
+  <div class="sister-card gp" data-promo={partner.promo} data-placement={placement}>
+    <Icon name={partner.icon} />
+    <div><strong>{partner.heading}</strong><span>{partner.text}</span>
+      <p class="gp-links">{links.map((l, i) => <>{i > 0 && ' · '}<a href={l.url}>{l.label}</a></>)}</p></div>
+  </div>
+)}
+<script is:inline>
+  if (!window.__promoBound) { window.__promoBound = true;
+  document.addEventListener('click', function (e) {
+    var a = e.target.closest('[data-promo] a');
+    if (!a || typeof window.gtag !== 'function') return;
+    var b = a.closest('[data-promo]');
+    window.gtag('event', 'promo_click', { promo: b.getAttribute('data-promo'), placement: b.getAttribute('data-placement'), link_text: a.textContent.trim(), link_url: a.href });
+  }); }
+</script>
+<style>
+  .gp { align-items: flex-start; }
+  .gp-links { margin: .35rem 0 0; font-weight: 700; font-size: .95rem; }
+  .gp-line { margin: 1rem 0; }
+</style>
