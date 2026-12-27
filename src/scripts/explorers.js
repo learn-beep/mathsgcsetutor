@@ -116,11 +116,11 @@ const EXPLORERS = {
   vt(el, controls, readout) {
     const ink = css('--ink', '#14213d'), accent = css('--accent', '#e8640c');
     const u = slider(controls, 'u', 'Starting velocity (m/s)', 0, 20, 1, 4), v = slider(controls, 'v', 'Final velocity (m/s)', 0, 30, 1, 16), t = slider(controls, 't', 'Time taken (s)', 1, 10, 1, 6);
-    const b = board(el, [-1.2, 33, 11, -4]);
+    const b = board(el, [-1.2, 33, 11, -6.5]);
     const U = () => Number(u.value), V = () => Number(v.value), T = () => Number(t.value);
     b.create('polygon', [[0, 0], [0, U], [T, V], [T, 0]], { fillColor: accent, fillOpacity: 0.18, highlight: false, fixed: true, borders: { strokeColor: accent, strokeWidth: 1, highlight: false, fixed: true }, vertices: { visible: false, fixed: true } });
     b.create('segment', [[0, U], [T, V]], { strokeColor: accent, strokeWidth: 3, fixed: true, highlight: false });
-    b.create('text', [9.2, -2.4, 'time (s)'], { fixed: true, highlight: false, strokeColor: ink });
+    b.create('text', [8.6, -4.6, 'time (s)'], { fixed: true, highlight: false, strokeColor: ink });
     b.create('text', [0.3, 31, 'velocity (m/s)'], { fixed: true, highlight: false, strokeColor: ink });
     const say = () => {
       const uu = U(), vv = V(), tt = T(), a = (vv - uu) / tt, d = 0.5 * (uu + vv) * tt;
@@ -156,20 +156,23 @@ const EXPLORERS = {
   enzyme(el, controls, readout) {
     const ink = css('--ink', '#14213d'), accent = css('--accent', '#e8640c');
     const OPT = 37;
-    const rate = (T) => (T <= OPT ? 100 * Math.pow(2, (T - OPT) / 10) : Math.max(0, 100 * (1 - Math.pow((T - OPT) / 20, 2))));
+    // Rate doubles every 10 °C until the enzyme starts to denature in the low 40s; scaled so the peak (at 37 °C) is 100.
+    const raw = (T) => Math.pow(2, (T - OPT) / 10) / (1 + Math.exp((T - 40.9) / 2.5));
+    const PEAK = raw(OPT);
+    const rate = (T) => (100 * raw(T)) / PEAK;
     const t = slider(controls, 't', 'Temperature', 0, 70, 1, 20, (x) => num(x) + ' °C');
-    const b = board(el, [-6, 118, 76, -14], { board: { defaultAxes: { y: { ticks: { drawLabels: false } } } } });
+    const b = board(el, [-6, 118, 76, -26], { board: { defaultAxes: { y: { ticks: { drawLabels: false } } } } });
     const T = () => Number(t.value);
     b.create('functiongraph', [rate, 0, 70], { strokeColor: accent, strokeWidth: 3, highlight: false });
     b.create('segment', [[T, 0], [T, () => rate(T())]], { strokeColor: ink, dash: 2, strokeWidth: 2, fixed: true, highlight: false });
     b.create('point', [T, () => rate(T())], { name: '', fixed: true, size: 5, fillColor: ink, strokeColor: ink, highlight: false });
-    b.create('text', [56, -9, 'temperature (°C)'], { fixed: true, highlight: false, strokeColor: ink });
+    b.create('text', [44, -18, 'temperature (°C)'], { fixed: true, highlight: false, strokeColor: ink });
     b.create('text', [1.5, 112, 'rate of reaction'], { fixed: true, highlight: false, strokeColor: ink });
     const say = () => {
       const T0 = T(), r = rate(T0);
       const why = T0 < OPT - 2 ? 'Below the optimum. As it gets warmer the enzyme and substrate molecules have more kinetic energy, so they collide more often and more enzyme-substrate complexes form. The rate goes up.'
         : T0 <= OPT + 2 ? 'At about the optimum temperature. The rate is at its highest.'
-        : r > 0 ? 'Above the optimum. The shape of the active site is starting to change, so the substrate fits less well. The enzyme is being denatured and the rate falls quickly.'
+        : r >= 3 ? 'Above the optimum. The shape of the active site is starting to change, so the substrate fits less well. The enzyme is being denatured and the rate falls quickly.'
         : 'Far above the optimum. The active site has changed shape so the substrate no longer fits. The enzyme is denatured and the reaction has stopped. Say "denatured", never "killed": enzymes are not alive.';
       readout.innerHTML = `At <strong>${num(T0)} °C</strong> the rate is about <strong>${Math.round(r)}%</strong> of the maximum.<br>${why}<br><span class="muted">A sketch for an enzyme with an optimum of ${OPT} °C, such as many human enzymes. Other enzymes have different optimums.</span>`;
       b.update();
