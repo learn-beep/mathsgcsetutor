@@ -2,6 +2,7 @@
 import Base from '../../layouts/Base.astro';
 import exams from '../../data/exams.json';
 import { S } from '../../lib/site';
+import Icon from '../../components/Icon.astro';
 const fmt = (d) => new Date(d + 'T12:00:00Z').toLocaleDateString('en-GB', { weekday: 'long', day: 'numeric', month: 'long', year: 'numeric' });
 ---
 <Base title={`${S.label} exam dates ${S.examYear} (${S.code} ${S.tier}) with countdown`} description={`The ${S.examYear} exam dates for every ${S.label} ${S.tier} paper, from ${S.publisher}'s timetable, with a countdown to the first paper.`} context="exam-dates" leadLine="Exams getting close and a topic still feels wobbly? There's time. Message us.">
@@ -14,6 +15,7 @@ const fmt = (d) => new Date(d + 'T12:00:00Z').toLocaleDateString('en-GB', { week
     <thead><tr><th>Paper</th><th>Date</th><th>Session</th><th>Length</th></tr></thead>
     <tbody>{exams.papers.map((e) => <tr><td>{e.name}<br /><span class="muted">{e.code} · {e.marks} marks</span></td><td>{fmt(e.date)}</td><td>{e.session}</td><td>{e.length}</td></tr>)}</tbody>
   </table></div>
+  <p><a class="btn" href="/exam-dates/exams.ics" download="exam-dates.ics"><Icon name="calendar" />Add these dates to my calendar</a> <span class="muted">works with the calendar on your phone or computer</span></p>
   {exams.note && <p>{exams.note}</p>}
   <p class="muted">Source: {exams.source}. Your school sets the exact start time, so check with them nearer the day.</p>
   <script>

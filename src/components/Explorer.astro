@@ -1,0 +1,31 @@
+---
+// An interactive graph on a topic page. Nothing loads until the student opens it (see scripts/explorers.js).
+import Icon from './Icon.astro';
+import { EXPLORERS } from '../lib/explorers';
+const { slug } = Astro.props;
+const ex = EXPLORERS[slug];
+---
+{ex && <section class="explorer" data-explorer={ex.id}>
+  <h2 class="h-ico"><Icon name="lightbulb" />Try it: {ex.title}</h2>
+  <p>{ex.blurb}</p>
+  <p><button class="btn btn-accent" type="button" data-open>Open the explorer</button></p>
+  <div class="explorer-body" hidden>
+    <div class="jxgbox" id={`jxg-${ex.id}`} role="img" aria-label={ex.title}></div>
+    <div class="explorer-controls"></div>
+    <p class="explorer-readout" aria-live="polite"></p>
+    {ex.exam && <p class="explorer-exam"><strong>In the exam:</strong>{" "}{ex.exam}</p>}
+  </div>
+  <p class="muted small-text">Made by the site and being checked by our tutor. <a href="/report/">Tell us</a> if something looks wrong.</p>
+</section>}
+<script>
+  import { openExplorer } from '../scripts/explorers.js';
+  document.querySelectorAll('section[data-explorer]').forEach((sec) => {
+    const btn = sec.querySelector('[data-open]');
+    if (!btn) return;
+    btn.addEventListener('click', () => {
+      btn.parentElement.hidden = true; sec.querySelector('.explorer-body').hidden = false;
+      openExplorer(sec);
+      if (window.gtag) window.gtag('event', 'explorer_open', { explorer: sec.dataset.explorer });
+    }, { once: true });
+  });
+</script>

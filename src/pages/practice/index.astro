@@ -40,6 +40,7 @@ const strands = STRANDS.filter((s) => allTopics.some((t) => t.strand === s));
 
   <script>
     import { loadBank, card, saveScore, clearScores, shuffle, fmtTime } from '../../scripts/player.js';
+    import { celebrate } from '../../scripts/extras.js';
     const $ = (s) => document.querySelector(s);
     let bank = null, queue = [], i = 0, earnedThis = 0, totalThis = 0, timer = null, secs = 0, roundScores = {};
     const sel = { topics: new Set(), level: '', diff: '', n: 5, timer: 0 };
@@ -81,7 +82,7 @@ const strands = STRANDS.filter((s) => allTopics.some((t) => t.strand === s));
     });
     function finish() {
       if (timer) clearInterval(timer);
-      $('#play').hidden = true; $('#done').hidden = false;
+      $('#play').hidden = true; $('#done').hidden = false; celebrate();
       const names = Object.fromEntries(bank.topics.map((t) => [t.slug, t.name]));
       const rows = Object.entries(roundScores);
       $('#summary').innerHTML = rows.length ? rows.map(([t, r]) => `<div><a href="/questions/${t}/">${names[t] || t}</a>: ${r.e}/${r.m}<div class="bar"><i style="width:${r.m ? Math.round(100 * r.e / r.m) : 0}%"></i></div></div>`).join('') : '<p class="muted">No scores this time. Next round, open the mark scheme and tap the marks you earned to keep a score.</p>';
