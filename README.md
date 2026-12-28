@@ -19,3 +19,10 @@ Past-paper questions, mark schemes and examiners' comments are © Pearson Educat
 - **Practice**: a short confetti burst at the end of a round (`src/scripts/extras.js`), skipped for anyone whose device asks for reduced motion.
 - **Home screen**: `public/site.webmanifest` and a 512 px icon.
 - Do not put board names in `src/scripts/explorers.js` or keep vendored libraries under `src/`: the board builds run `replace.json` over `src/`.
+
+## Oak quick quizzes (branch `oak-quizzes`, 28 December 2026: built, waiting for the API key)
+- Topic pages show a short, instantly marked quiz when `quizzes.json` holds questions for that topic slug (`src/components/TopicQuiz.astro`, `src/lib/quiz.ts`, `src/scripts/quiz.js`). With no data the page is unchanged.
+- The questions are Oak National Academy's, under the Open Government Licence v3.0, brought in by hand with `scripts/oak_import.py` (three steps: `fetch`, `suggest`, `build`; run it with `--help`). Subject for this site: `maths`, key stage 4.
+- Only text-only multiple-choice questions from lessons Oak marks as licence-compatible are kept. Anything with an image is dropped.
+- The API key is read from a file outside the repo (`--key-file`) or the `OAK_API_KEY` environment variable. It is never committed and is not needed on Netlify. The download cache `.oak-cache/` is ignored by git.
+- The topic-to-unit map (`scripts/oak-map.json`) is corrected by hand after `suggest` and is committed.

@@ -7,3 +7,5 @@ dist/
 /past-papers/
 *.zip
 __pycache__/
+.oak-cache/
+oak-key*

@@ -1,6 +1,7 @@
 ---
 import ScienceUse from '../../components/ScienceUse.astro';
 import Explorer from '../../components/Explorer.astro';
+import TopicQuiz from '../../components/TopicQuiz.astro';
 import Base from '../../layouts/Base.astro';
 import QuestionCard from '../../components/QuestionCard.astro';
 import Motif from '../../components/Motif.astro';
@@ -34,6 +35,7 @@ const motifKind = topic.strand === 'Statistics' || topic.strand === 'Probability
   <div class="score-note" id="myscore" hidden></div>
 
   <Explorer slug={topic.slug} />
+  <TopicQuiz slug={topic.slug} />
 
   <h2 class="h-ico"><Icon name="pen" />Past-paper questions</h2>
   <p><a class="btn" href={`/questions/${topic.slug}/print/`}><Icon name="printer" />Print this topic as a pack</a> <span class="muted">questions first, then the mark schemes</span></p>

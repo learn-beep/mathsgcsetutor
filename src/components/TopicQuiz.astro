@@ -1,0 +1,20 @@
+---
+// A short, instantly marked warm-up quiz on a topic page. Shows nothing for a topic with no quiz data.
+import Icon from './Icon.astro';
+import 'katex/dist/katex.min.css';
+import { quizFor } from '../lib/quiz';
+const { slug } = Astro.props;
+const quiz = quizFor(slug);
+---
+{quiz && <section class="tquiz">
+  <h2 class="h-ico"><Icon name="target" />Quick quiz: check the basics</h2>
+  <p class="tquiz-intro">A few quick questions to warm up before the exam questions. You see the answer straight away, and nothing is saved.</p>
+  <p class="tquiz-start"><button class="btn btn-accent" type="button" data-start>Start the quiz</button></p>
+  <div class="tquiz-body" hidden></div>
+  <p class="muted small-text">Quiz questions from <a href="https://www.thenational.academy/" rel="noopener">Oak National Academy</a>, licensed under the <a href="https://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/" rel="noopener">Open Government Licence v3.0</a>. They check the basics and are not past-paper questions.</p>
+  <script type="application/json" class="tquiz-data" set:html={JSON.stringify(quiz).replace(/</g, '\\u003c')} />
+</section>}
+<script>
+  import { initQuiz } from '../scripts/quiz.js';
+  document.querySelectorAll('section.tquiz').forEach(initQuiz);
+</script>
