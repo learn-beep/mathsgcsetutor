@@ -5,7 +5,7 @@ export function GET() {
   const items = [
     ...allTopics.map((t) => ({ t: t.name, k: t.strand, u: `/questions/${t.slug}/`, kind: 'Topic' })),
     ...allPapers.map((p) => ({ t: `${p.series} ${p.name}`, k: p.spec, u: `/past-papers/${p.slug}/`, kind: 'Paper' })),
-  ...spec.flatMap((s) => s.statements.map((st) => ({ t: `${st.id} ${st.short}`, k: `${s.title} ${st.text.slice(0, 60)}`, u: `/spec/${st.id}/`, kind: 'Checklist' }))),
+  ...spec.flatMap((s) => s.statements.map((st) => ({ t: `${st.id} ${st.short}`, k: `${s.title} ${st.text.slice(0, 60)}`, u: `/spec/${st.id.toLowerCase()}/`, kind: 'Checklist' }))),
     ...tools,
   ];
   return new Response(JSON.stringify(items), { headers: { 'Content-Type': 'application/json' } });

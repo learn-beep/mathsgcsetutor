@@ -5,7 +5,7 @@ import { S, STRANDS, strandNo } from '../../lib/site';
 import Icon from '../../components/Icon.astro';
 import { STRAND_ICON } from '../../lib/icons.js';
 ---
-<Base title={`${S.label} questions by topic (${S.tier}, every paper since ${firstYear})`} context="questions-index">
+<Base title={`${S.label} questions by topic (${S.tier}, every paper since ${firstYear})`} description={`Every ${S.label} ${S.tier} past-paper question since ${firstYear} sorted into ${allTopics.length} topics, each with its mark scheme and the examiner's comment.`} context="questions-index">
   <h1>Questions by topic</h1>
   <p>Every {S.label} {S.tier === 'Extended' ? 'Extended' : 'Higher tier'} past-paper question since {firstYear}, sorted into {allTopics.length} topics. Pick the topic you're doing in class this week, or one you'd like to feel more confident about. Each question has its mark scheme and, where there is one, the examiner's comment.</p>
   <nav class="tool-strip" aria-label="Areas of maths">{STRANDS.filter((s) => allTopics.some((t) => t.strand === s)).map((s) => <a href={`#${s.toLowerCase().replace(/ /g, '-')}`}><Icon name={STRAND_ICON[s]} />{s}</a>)}</nav>

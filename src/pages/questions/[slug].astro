@@ -24,7 +24,7 @@ const motifKind = topic.strand === 'Statistics' || topic.strand === 'Probability
   <div class="where">
     <dl>
       <dt>Papers</dt><dd>{topic.papers.join(', ')}</dd>
-      <dt>Checklist</dt><dd>{topic.statements.slice(0, 12).map((id, i) => <>{i ? ', ' : ''}<a href={`/spec/${id}/`}>{id}</a></>)}{topic.statements.length > 12 ? ` and ${topic.statements.length - 12} more` : ''}</dd>
+      <dt>Checklist</dt><dd>{topic.statements.slice(0, 12).map((id, i) => <>{i ? ', ' : ''}<a href={`/spec/${id.toLowerCase()}/`}>{id}</a></>)}{topic.statements.length > 12 ? ` and ${topic.statements.length - 12} more` : ''}</dd>
       <dt>Since {firstYear}</dt><dd>{qs.length} question parts, {topic.marks} marks</dd>
     </dl>
   </div>

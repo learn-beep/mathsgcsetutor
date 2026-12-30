@@ -28,7 +28,7 @@ const hi = S.tier === 'Extended' ? 'Extended-only part' : 'Higher-only part';
                 <label>
                   <input type="checkbox" data-spec={st.id} />
                   <span>
-                    <strong><a href={`/spec/${st.id}/`}>{st.id} {st.short}</a></strong>
+                    <strong><a href={`/spec/${st.id.toLowerCase()}/`}>{st.id} {st.short}</a></strong>
                     {st.level && <span class={`pill ${pill(st.level)}`}>{label(st.level)}</span>}
                     <br /><span class="muted small-text">{st.text}</span>
                     {st.aLevelPart && <><br /><span class="small-text">{hi}: {st.aLevelPart}</span></>}

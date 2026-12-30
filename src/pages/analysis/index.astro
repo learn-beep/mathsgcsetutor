@@ -10,7 +10,7 @@ const marks = (s, area) => allPapers.filter((p) => p.series === s).reduce((n, p)
 const big = [...allTopics].sort((a, b) => b.marks - a.marks).slice(0, 10);
 const short = (s) => s.replace('June ', 'Jun ').replace('November ', 'Nov ').replace('January ', 'Jan ').replace('March ', 'Mar ').replace(' 20', ' ');
 ---
-<Base title={`What comes up in ${S.label}: marks by topic area, ${firstYear} to ${series[series.length - 1].slice(-4)}`} context="analysis">
+<Base title={`What comes up in ${S.label}: marks by topic area, ${firstYear} to ${series[series.length - 1].slice(-4)}`} description={`Marks for each area of maths in every ${S.label} ${S.tier} series, counted from the mark schemes and shown as a heat map, with the ten topics worth the most marks.`} context="analysis">
   <h1>What comes up, paper by paper</h1>
   <p>This shows how many marks each area of maths was worth in every {S.label} {S.tier === 'Extended' ? 'Extended' : 'Higher tier'} series, counted from the mark schemes. Darker boxes mean more marks. The good news: the pattern is steady from year to year, so the big areas are well worth your time.</p>
   <Heatmap areas={areas} series={series} value={marks} title="Marks by area of maths by series" short={short} />
