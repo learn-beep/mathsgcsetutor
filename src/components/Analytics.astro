@@ -56,6 +56,29 @@ const GA_ID = 'G-DXJWTJVXP0';
       var l = e.target.closest('[data-cookie-settings]');
       if (l) { e.preventDefault(); box.hidden = false; }
     });
+    // Enquiry events (added 30 Dec 2026). window.gtag exists only after the visitor has accepted
+    // analytics cookies, so nothing is sent without consent. Mark whatsapp_click, email_click and
+    // enquiry_form_send as key events in GA4 (Admin > Events).
+    function track(name, params) {
+      if (typeof window.gtag !== 'function') return;
+      params = params || {};
+      params.page_path = location.pathname;
+      params.transport_type = 'beacon';
+      window.gtag('event', name, params);
+    }
+    document.addEventListener('click', function (e) {
+      var a = e.target.closest && e.target.closest('a[href]');
+      if (!a) return;
+      var h = a.getAttribute('href') || '';
+      if (/^https?:\/\/(wa\.me|api\.whatsapp\.com)\//.test(h)) track('whatsapp_click', { link_text: a.textContent.trim().slice(0, 80) });
+      else if (h.indexOf('mailto:') === 0) track('email_click', { link_text: a.textContent.trim().slice(0, 80) });
+    });
+    document.addEventListener('submit', function (e) {
+      var f = e.target;
+      if (!f || f.getAttribute('name') !== 'enquiry') return;
+      var src = f.querySelector('input[name="source"]');
+      track('enquiry_form_send', { form_source: src ? src.value : '' });
+    });
     var c = get();
     if (c === 'yes') load();
     else if (c !== 'no') box.hidden = false;
