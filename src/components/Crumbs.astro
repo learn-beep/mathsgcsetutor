@@ -1,0 +1,21 @@
+---
+// BreadcrumbList structured data, worked out from the page address (added 30 Dec 2026).
+// Every folder above the page gets a step, apart from folders that have no page of their own (SKIP).
+import site from '../data/site.json';
+const { title } = Astro.props;
+const SKIP = new Set(['type', 'spec', 'paper', 'data']);
+const segs = Astro.url.pathname.split('/').filter(Boolean);
+const nice = (s: string) => (s.length <= 3 ? s.toUpperCase() : s.charAt(0).toUpperCase() + s.slice(1).replace(/-/g, ' '));
+const steps = [{ name: site.name, path: '/' }];
+segs.forEach((s, i) => {
+  if (i < segs.length - 1 && !SKIP.has(s)) steps.push({ name: nice(s), path: '/' + segs.slice(0, i + 1).join('/') + '/' });
+});
+if (segs.length) steps.push({ name: title, path: Astro.url.pathname });
+const ld = {
+  '@context': 'https://schema.org',
+  '@type': 'BreadcrumbList',
+  itemListElement: steps.map((s, i) => ({ '@type': 'ListItem', position: i + 1, name: s.name, item: site.domain + s.path })),
+};
+const show = segs.length > 0 && !/^404/.test(segs[0]) && !!title;
+---
+{show && <script type="application/ld+json" set:html={JSON.stringify(ld)} />}

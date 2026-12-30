@@ -12,7 +12,7 @@ const qs = allQuestions.filter((q) => q.statements.includes(st.id)).sort((a, b) 
 const marks = qs.reduce((n, q) => n + q.marks, 0);
 const topics = [...new Set(qs.flatMap((q) => q.topics))].filter((t) => topicByslug.has(t));
 ---
-<Base title={`${st.id} ${st.short}: ${S.label} questions on this part of the specification`} description={`${qs.length} ${S.label} past-paper question parts on specification point ${st.id} (${st.short}), with mark schemes and examiners' comments.`} context={`spec:${st.id}`}>
+<Base title={`${st.id} ${st.short}: ${S.label} questions`} description={`${qs.length} ${S.label} past-paper question parts on specification point ${st.id} (${st.short}), with mark schemes and examiners' comments.`} context={`spec:${st.id}`}>
   <h1>{st.id} {st.short}</h1>
   <div class="where">
     <dl>

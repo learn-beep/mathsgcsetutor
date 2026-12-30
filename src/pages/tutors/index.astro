@@ -3,8 +3,16 @@ import GcsePartner from '../../components/GcsePartner.astro';
 import Base from '../../layouts/Base.astro';
 import { BOARDS } from '../../lib/site';
 import Icon from '../../components/Icon.astro';
+const tutorUrl = 'https://www.mathsgcsetutor.com/tutors/';
+const orgLd = { '@type': 'Organization', name: 'aleveltutors.online Limited', url: 'https://www.aleveltutors.online/' };
+// Structured data from what this page shows: Tania, the service and the fee. No review markup.
+const tutorLd = { '@context': 'https://schema.org', '@graph': [
+  { '@type': 'Service', '@id': tutorUrl + '#service', name: 'Online one-to-one GCSE maths tutoring', serviceType: 'Private tutoring', url: tutorUrl, provider: orgLd, areaServed: { '@type': 'Country', name: 'United Kingdom' }, availableChannel: { '@type': 'ServiceChannel', serviceUrl: tutorUrl, availableLanguage: 'en-GB' }, offers: [{ '@type': 'Offer', price: '75', priceCurrency: 'GBP', description: '£75 for a 45-minute lesson, one-to-one online with Tania', url: tutorUrl }] },
+  { '@type': 'Person', '@id': tutorUrl + '#tania', name: 'Tania', jobTitle: 'GCSE and A-level Maths tutor', worksFor: orgLd },
+] };
 ---
 <Base title="GCSE maths tutor online: Edexcel, AQA and IGCSE (Higher tier)" description="One-to-one online GCSE and IGCSE maths lessons with Tania, an experienced maths teacher. Edexcel, AQA, Edexcel International GCSE and Cambridge IGCSE." context="tutors" leadLine="Tell us the school year, the exam board and the grade you're aiming for, and we'll arrange a first lesson.">
+  <script type="application/ld+json" set:html={JSON.stringify(tutorLd)} />
   <h1>GCSE maths tutor: Edexcel, AQA and IGCSE</h1>
   <p>One-to-one lessons online, for students in Years 9, 10 and 11 and anyone resitting. Lessons are calm, friendly and go at your pace. Whether you want to feel secure at a grade 5 or you're pushing for a 9, the aim is the same: to help maths make sense, so you walk into the exam feeling ready.</p>
   <h2 class="h-ico"><Icon name="users" />Tania</h2>
