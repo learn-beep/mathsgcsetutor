@@ -40,7 +40,7 @@ def get(path, key, params=None):
     """One GET. Waits when the hourly allowance is nearly used. Never prints the key."""
     url = API + path + ('?' + urllib.parse.urlencode({k: v for k, v in (params or {}).items() if v is not None}) if params else '')
     for attempt in range(4):
-        req = urllib.request.Request(url, headers={'Authorization': 'Bearer ' + key, 'Accept': 'application/json'})
+        req = urllib.request.Request(url, headers={'Authorization': 'Bearer ' + key, 'Accept': 'application/json', 'User-Agent': 'oak-import/1.0 (revision site build script)'})  # Oak refuses Python's default User-Agent with 403
         try:
             with urllib.request.urlopen(req, timeout=60) as r:
                 left = r.headers.get('X-RateLimit-Remaining')
@@ -59,16 +59,18 @@ def get(path, key, params=None):
 
 
 def paged(path, key, params=None, size=100):
-    """Follow offset/limit paging until a short page comes back. Lists are joined; objects are merged."""
+    """Follow offset/limit paging until an empty page comes back. Lists are joined; objects are merged.
+    Oak's limit (100 at most) counts lesson rows, not the groups they arrive in, and repeated rows are
+    collapsed, so the length of a page says nothing about whether it was the last one."""
     out, offset = None, 0
     while True:
         page = get(path, key, {**(params or {}), 'offset': offset, 'limit': size})
-        if isinstance(page, dict):
-            out = {**(out or {}), **page}; n = len(page)
-        else:
-            out = (out or []) + page; n = len(page)
-        if n < size:
+        if not page:
             return out if out is not None else []
+        if isinstance(page, dict):
+            out = {**(out or {}), **page}
+        else:
+            out = (out or []) + page
         offset += size
 
 
@@ -88,8 +90,10 @@ def cmd_fetch(args):
             units[u['unitSlug']] = {'title': u['unitTitle'], 'year': y.get('yearSlug', ''), 'boards': [b.get('slug') for b in u.get('examBoards', []) or []]}
     print(f'  {len(units)} units')
     lessons_by_unit = paged(base + '/lessons', key)
+    titles = {l['lessonSlug']: l.get('lessonTitle', l['lessonSlug']) for row in lessons_by_unit for l in row.get('lessons', [])}
     for row in lessons_by_unit:
-        units.setdefault(row['unitSlug'], {'title': row.get('unitTitle', row['unitSlug']), 'year': '', 'boards': []})['lessons'] = [l['lessonSlug'] for l in row.get('lessons', [])]
+        have = units.setdefault(row['unitSlug'], {'title': row.get('unitTitle', row['unitSlug']), 'year': '', 'boards': []}).setdefault('lessons', [])
+        have.extend(l['lessonSlug'] for l in row.get('lessons', []) if l['lessonSlug'] not in have)  # a unit can span pages, and a lesson can be listed twice
     restricted = paged(base + '/check-restricted', key)
     # The reply is keyed by lesson slug; the status is either the value itself or held in a "status"-like field.
     status = {}
@@ -98,6 +102,16 @@ def cmd_fetch(args):
         status[slug] = s
     questions = paged(base + '/questions', key)
     by_lesson = {q['lessonSlug']: q for q in questions}
+    if not by_lesson:
+        # For some subjects (science, Jan 2027) the subject-wide list comes back empty although each lesson's
+        # quiz is there. Ask lesson by lesson, and only for lessons Oak marks as compatible with the licence.
+        wanted = sorted({l for u in units.values() for l in u.get('lessons', []) if status.get(l) == 'ogl-compatible'})
+        print(f'  subject-wide question list is empty; asking for {len(wanted)} lessons one at a time')
+        for slug in wanted:
+            quiz = get(f'/lessons/{slug}/quiz', key)
+            if isinstance(quiz, dict) and (quiz.get('starterQuiz') or quiz.get('exitQuiz')):
+                by_lesson[slug] = {'lessonSlug': slug, 'lessonTitle': titles.get(slug, slug), **quiz}
+            time.sleep(0.2)
     os.makedirs(CACHE, exist_ok=True)
     with open(cache_path(subject), 'w', encoding='utf-8') as f:
         json.dump({'fetched': time.strftime('%Y-%m-%d'), 'keyStage': ks, 'subject': subject, 'board': args.board, 'units': units, 'restriction': status, 'lessons': by_lesson}, f, ensure_ascii=False)
@@ -142,7 +156,7 @@ def cmd_suggest(args):
         mark = 'kept' if t['slug'] in existing else 'guess'
         print(f"{t['slug']:45s} {mark}: {', '.join(out[t['slug']]) or '(none)'}")
     print('\nOak units not used by any topic:')
-    used = {u for v in out.values() for u in v}
+    used = {u.partition('::')[0] for v in out.values() for u in v}
     for slug, u in sorted(units.items()):
         if slug not in used:
             print(f"  {slug:60s} {u['title']}  [{u.get('year','')}] {','.join(b for b in u.get('boards',[]) if b)}")
@@ -176,12 +190,18 @@ def cmd_build(args):
     out, report = {}, []
     for topic, unit_slugs in mapping.items():
         qs, used_lessons, seen = [], [], set()
-        for u in unit_slugs:
+        for entry in unit_slugs:
+            # An entry is an Oak unit slug, or "unit-slug::pattern" to keep only the lessons of that unit whose
+            # title matches the pattern (a regular expression, case ignored). Oak's units are broad: one unit
+            # can hold lessons for several of our topics.
+            u, _, pattern = entry.partition('::')
             if u not in units:
                 print(f'  ! {topic}: unknown Oak unit "{u}"', file=sys.stderr); continue
             for ls in units[u].get('lessons', []):
                 row = lessons.get(ls)
                 if not row or (restriction.get(ls) and restriction[ls] != 'ogl-compatible'):
+                    continue
+                if pattern and not re.search(pattern, row.get('lessonTitle', ''), re.I):
                     continue
                 got = 0
                 # The exit quiz tests the lesson itself; the starter quiz tests what came before it.

@@ -1,0 +1,162 @@
+{
+  "types-of-number": [
+    "arithmetic-procedures-index-laws::LCM and HCF|prime factorisation"
+  ],
+  "fractions-and-decimals": [
+    "arithmetic-procedures-index-laws::fractions and decimals"
+  ],
+  "recurring-decimals": [
+    "arithmetic-procedures-index-laws::recurring decimal"
+  ],
+  "indices": [
+    "arithmetic-procedures-index-laws::indices"
+  ],
+  "surds": [
+    "surds::surd|rationalis"
+  ],
+  "standard-form": [
+    "standard-form-calculations"
+  ],
+  "estimation-and-rounding": [
+    "rounding-estimation-and-bounds::estimating through rounding|rounding and truncating|problem solving with rounding"
+  ],
+  "bounds": [
+    "rounding-estimation-and-bounds::bounds"
+  ],
+  "percentages": [
+    "percentages::percentage"
+  ],
+  "compound-interest-growth-and-decay": [
+    "percentages::interest",
+    "iteration::compound interest"
+  ],
+  "counting-and-listing": [
+    "conditional-probability::combinations"
+  ],
+  "sets-and-venn-diagrams": [
+    "conditional-probability::venn|set notation"
+  ],
+  "ratio": [
+    "ratio"
+  ],
+  "direct-and-inverse-proportion": [
+    "direct-and-inverse-proportion",
+    "compound-measures::direct proportion",
+    "similarity::direct proportion",
+    "linear-graphs::proportion"
+  ],
+  "compound-measures-and-units": [
+    "compound-measures::densit|speed|pressure|compound measures"
+  ],
+  "real-life-graphs": [
+    "real-life-graphs::graphs|journeys|gradient of a curve|rate of change"
+  ],
+  "scale-drawings-and-bearings": [
+    "bearings"
+  ],
+  "expressions-and-substitution": [
+    "algebraic-manipulation::terminology|substitution|simplifying"
+  ],
+  "expanding-and-factorising": [
+    "algebraic-manipulation::^(?!solving).*(factoris|expanding|binomials)"
+  ],
+  "algebraic-fractions": [
+    "algebraic-fractions::^(?!.*changing the subject)"
+  ],
+  "rearranging-formulae": [
+    "algebraic-manipulation::changing the subject",
+    "algebraic-fractions::changing the subject"
+  ],
+  "linear-equations": [
+    "algebraic-manipulation::linear equations"
+  ],
+  "quadratic-equations": [
+    "algebraic-manipulation::quadratic equations"
+  ],
+  "simultaneous-equations": [
+    "simultaneous-equations-2-variables",
+    "inequalities::simultaneous"
+  ],
+  "inequalities": [
+    "inequalities::inequalit|solution set"
+  ],
+  "sequences": [
+    "further-sequences"
+  ],
+  "functions": [
+    "functions-and-proof::function",
+    "transformations-of-graphs::function notation",
+    "iteration::composite functions"
+  ],
+  "algebraic-proof": [
+    "functions-and-proof::proof|logical|generalised|general algebraic|conjecture|proving"
+  ],
+  "iteration": [
+    "iteration::iterat|signs of a solution|approximating"
+  ],
+  "straight-line-graphs": [
+    "linear-graphs::^(?!.*proportion)"
+  ],
+  "graphs-of-functions": [
+    "non-linear-graphs"
+  ],
+  "graph-transformations": [
+    "transformations-of-graphs::transform"
+  ],
+  "angles-and-polygons": [
+    "angles"
+  ],
+  "constructions-and-loci": [
+    "loci-and-construction"
+  ],
+  "congruence-and-similarity": [
+    "similarity::^(?!.*direct proportion)",
+    "further-transformations::congruence and similarity"
+  ],
+  "transformations": [
+    "further-transformations::^(?!.*congruence and similarity)"
+  ],
+  "circle-theorems": [
+    "circle-theorems"
+  ],
+  "area-and-perimeter": [
+    "2d-and-3d-shape-compound-shapes::^(?!.*(scales|metric))"
+  ],
+  "volume-and-surface-area": [
+    "2d-and-3d-shape-surface-area-and-volume-pyramids-spheres-and-cones"
+  ],
+  "pythagoras-and-trigonometry": [
+    "right-angled-trigonometry"
+  ],
+  "sine-and-cosine-rules": [
+    "non-right-angled-trigonometry::rule|area of any triangle|non right-angled|height is not known"
+  ],
+  "trigonometric-graphs-and-equations": [
+    "non-right-angled-trigonometry::graph"
+  ],
+  "vectors": [
+    "vectors::^(?!.*translations)"
+  ],
+  "probability": [
+    "conditional-probability::experimental|exhaustive|from tables|from diagrams|displaying outcomes|frequency trees|involving algebra"
+  ],
+  "tree-diagrams-and-conditional-probability": [
+    "conditional-probability::conditional|tree diagram"
+  ],
+  "averages-and-spread": [
+    "comparisons-of-numerical-summaries-of-data::mean|central tendency|summary statistics|comparing data sets|technology"
+  ],
+  "charts-and-diagrams": [
+    "comparisons-of-numerical-summaries-of-data::chart|stem and leaf|representations",
+    "graphical-representations-of-data-scatter-graphs-and-time-series::time series"
+  ],
+  "scatter-graphs": [
+    "graphical-representations-of-data-scatter-graphs-and-time-series::scatter|correlation|interpolation|outlier"
+  ],
+  "histograms": [
+    "graphical-representations-of-data-cumulative-frequency-and-histograms::histogram"
+  ],
+  "cumulative-frequency-and-box-plots": [
+    "graphical-representations-of-data-cumulative-frequency-and-histograms::cumulative|box plot|interquartile"
+  ]
+}
